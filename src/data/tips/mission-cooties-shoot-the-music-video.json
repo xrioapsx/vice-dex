@@ -1,0 +1,48 @@
+{
+  "id": "mission-cooties-shoot-the-music-video",
+  "title": "Cooties (Shoot the Music Video)",
+  "category": "story",
+  "chapter": 3,
+  "order": 96,
+  "summary": "Help the Dimez film a music video that trashes DWNPLY's car, then escape his crew.",
+  "description": "After Ride Or Die, Dre'Quan contacts you a couple of in-game days later. Go to the marked spot in Crosstown.\n\nMuch of the video shoot is scripted while you play Lucia.",
+  "steps": [
+    "Meet Dre'Quan in Crosstown and help shoot the video. While driving in circles, hold the accelerate prompt and steer.",
+    "When the car stops, pull the guy off Roxy and fight the other man.",
+    "Take swings at the car with the bat and spray paint its side.",
+    "Escape DWNPLY's crew by driving out of the red area until you lose all chasers.",
+    "Deliver the car to the studio."
+  ],
+  "reward": "Bae-Luxe's Bat variant weapon",
+  "location": "Vice City > Crosstown",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dre'quan",
+    "dwnply",
+    "roxy",
+    "bae-luxe",
+    "music video",
+    "bat",
+    "crosstown"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Cooties (Shoot the Music Video) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-cooties-shoot-the-music-video-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "StoryDriven",
+      "title": "GTA 6 - Mission #43 - Cooties | 4K Ultra HD",
+      "url": "https://www.youtube.com/watch?v=nXb3ESiibXE",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "nXb3ESiibXE"
+  }
+}

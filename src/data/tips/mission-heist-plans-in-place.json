@@ -1,0 +1,36 @@
+{
+  "id": "mission-heist-plans-in-place",
+  "title": "Heist Plans in Place",
+  "category": "story",
+  "chapter": 4,
+  "order": 133,
+  "summary": "Wait for the call that starts the airport heist.",
+  "description": "Lucia only. The morning after Fully Catered, Raul messages you and this waiting quest appears in the map's mission list with no marker. It first shows as Heist Planning, then changes to Heist Plans in Place once every VCIA Takedown prep mission is done.\n\nTo trigger the call you must first finish Dre'Quan's questline ending with Headliners. Then play as Lucia and Nate calls the morning after.",
+  "steps": [
+    "Finish Fully Catered and all other VCIA Takedown preparation missions.",
+    "Finish Watch It and Fresh Evidence as Jason.",
+    "Finish Headliners (Help With The Launch Party).",
+    "Play as Lucia until Nate calls the next morning to start VCIA Takedown."
+  ],
+  "reward": "None, but starts the next main mission VCIA Takedown (Start the Airport Heist)",
+  "location": "Anywhere (via Phone Call)",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "raul",
+    "nate",
+    "waiting",
+    "phone call",
+    "heist",
+    "vcia takedown"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Heist Plans in Place Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-heist-plans-in-place-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

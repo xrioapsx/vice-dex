@@ -1,0 +1,43 @@
+{
+  "id": "mission-send-money-to-lorena",
+  "title": "Send Money to Lorena",
+  "category": "story",
+  "chapter": 3,
+  "order": 70,
+  "summary": "Use the BuckMe app to send money to Lucia's aunt Lorena.",
+  "description": "Lorena calls Lucia after Mami Knows Best, and the mission then appears in the map's story list. It has no map marker and can be done anywhere. Only Lucia can start and complete it.\n\nLorena is struggling after her husband lost his job.",
+  "steps": [
+    "Open the BuckMe app on your phone.",
+    "Send $5000 to Lorena from your checking account."
+  ],
+  "reward": "None",
+  "location": "Anywhere",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "lorena",
+    "buckme",
+    "lucia",
+    "phone",
+    "money"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Send Money to Lorena Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-send-money-to-lorena-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "KingAlexHD",
+      "title": "How To Send $5,000 to Lorena in GTA 6! (Complete Send Money to Lorena Mission)",
+      "url": "https://www.youtube.com/watch?v=Ho_GlYuXrro",
+      "platform": "youtube",
+      "published": "2026-11-30"
+    }
+  ],
+  "video": {
+    "id": "Ho_GlYuXrro"
+  }
+}

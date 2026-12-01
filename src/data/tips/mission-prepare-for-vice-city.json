@@ -1,0 +1,45 @@
+{
+  "id": "mission-prepare-for-vice-city",
+  "title": "Prepare for Vice City",
+  "category": "story",
+  "chapter": 2,
+  "order": 59,
+  "summary": "Earn at least $15,000 before the move to Vice City.",
+  "description": "Lucia gives this ongoing objective after Coffee Break, while Dre’Quan arranges a place in Vice City. Reaching $15,000 is required to unlock Checking Out (Move to Vice City). Depositing cash in BuckMe keeps it safer.\n\nHow you earn the money is up to you. Once you have it and clear all other Map > Story missions, your motel room is marked.",
+  "steps": [
+    "Make at least $15,000 any way you like.",
+    "Recommended: do the other marked missions, namely Thrillbillies, Twist Wrist Smash Grab, Hit Avery Pawn, Hit Kingpin Bowling, Impounded Vehicle, Veteran Hunted (Jason only) and Afternoon Delight.",
+    "After reaching $15,000 and clearing the others, your Starlet Motel room becomes the objective."
+  ],
+  "reward": "None, but it is needed to unlock Checking Out (Move to Vice City)",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "money",
+    "$15000",
+    "buckme",
+    "dre'quan",
+    "vice city",
+    "savings"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Prepare for Vice City Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-prepare-for-vice-city-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA 6 | THE ACTION DOJO",
+      "title": "GTA 6 - Hit Avery Pawn (Prepare for Vice City) Full Mission [1080p60 No Commentary]",
+      "url": "https://www.youtube.com/watch?v=vfzucrX2jyM",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "vfzucrX2jyM"
+  }
+}

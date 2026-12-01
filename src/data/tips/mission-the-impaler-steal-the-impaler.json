@@ -1,0 +1,48 @@
+{
+  "id": "mission-the-impaler-steal-the-impaler",
+  "title": "The Impaler (Steal the Impaler)",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Steal a Police Impaler from the Ambrosia impound, shake the cops and park it in a tunnel.",
+  "description": "Billy and Wyman give this quest. Finish Billy's first three side quests (Thrillbillies, Twist Wrist Smash Grab, Mall Rats), wait a few in-game days for Billy's call, then reply to Wyman's text and the Ambrosia police impound is marked.\n\nTaking the car gives a 3-star wanted level.",
+  "steps": [
+    "Climb the impound fence and find the only black-and-white police car at the back.",
+    "Knock out or shoot the two cops in front of it.",
+    "Get in, press the button left of the front gate to open it and drive off.",
+    "Lose the cops by following the train tracks into the train tunnel (north Ambrosia); they won't follow.",
+    "Drive carefully to the marked drop-off and park the car in the tunnel there."
+  ],
+  "reward": "None",
+  "location": "Kelly County > Ambrosia",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "billy",
+    "wyman",
+    "police car",
+    "impound",
+    "ambrosia",
+    "wanted level",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 The Impaler (Steal the Impaler) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-impaler-steal-the-impaler-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GuidingLight",
+      "title": "gta 6 - how to Steal the IMPALER (impaler location)",
+      "url": "https://www.youtube.com/watch?v=_etN7zpD7rE",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "_etN7zpD7rE"
+  }
+}

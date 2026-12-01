@@ -1,0 +1,51 @@
+{
+  "id": "mission-clear-skies-join-donnie-on-a-job",
+  "title": "Clear Skies (Join Donnie On A Job)",
+  "category": "story",
+  "chapter": 1,
+  "order": 27,
+  "summary": "Fly an escort run with Donnie, then rescue him from the Final Chapter biker gang.",
+  "description": "Brian calls after Down to Earth and marks this in Southwind. Approach the sea plane in the afternoon; at other times you can hold a button to wait.\n\nIf Donnie dies during the escape you restart at the checkpoint. The mission flows straight into Building a Life.",
+  "steps": [
+    "Meet Donnie at the sea plane, then find Brian at the nearby tiki bar.",
+    "Taxi the plane off the road into the water and take off.",
+    "Fly to the intercept point in the far south-east ocean and meet Pilot Pete's plane.",
+    "Fly directly above it to hide its radar signature and escort it to the swamp airstrip.",
+    "Fly to the next airstrip in the north-west swamps, land, and meet Donnie's Devil's Dozen contact.",
+    "Fight off the Final Chapter bikers from cover after they take Donnie.",
+    "Clear the building, untie Donnie, and shoot enemies fast on the airstrip so he survives.",
+    "Hold off the gang while Donnie gets into the plane, then take a bike to the meeting point east of Watson Bay and board the plane."
+  ],
+  "reward": "None",
+  "location": "Mariana County > Southwind",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "donnie",
+    "brian",
+    "pilot pete",
+    "final chapter",
+    "seaplane",
+    "southwind"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Clear Skies (Join Donnie On A Job) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-clear-skies-join-donnie-on-a-job-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #15 - Clear Skies (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=HKvWN48ln8A",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "HKvWN48ln8A"
+  }
+}

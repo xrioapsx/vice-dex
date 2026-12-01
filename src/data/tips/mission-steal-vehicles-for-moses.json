@@ -1,0 +1,49 @@
+{
+  "id": "mission-steal-vehicles-for-moses",
+  "title": "Steal Vehicles for Moses",
+  "category": "side",
+  "summary": "Steal six requested vehicles and deliver each to Moses' shop in Port Gellhorn.",
+  "description": "Moses contacts you with more vehicles after you finish Daily Driver. You must steal the earlier ones before he gives further locations, and they come in the order below. Each delivery pays the stated amount plus a bonus if the vehicle is in good condition.\n\nFinishing all of them unlocks Collect Moses' Gift.",
+  "steps": [
+    "Declasse Yosemite 1500 ($1,850): southwest Port Gellhorn, in a driveway being towed; knock out the tow driver and lower the truck.",
+    "Karin Futo ($1,500): south edge of Draper Island, in a garage on the building's west end; enter by the north door and open the garage with the button. Fenced areas have security.",
+    "Annis Hellion ($1,400): in the driveway of the central house in the south Port Gellhorn search area.",
+    "BF Bandito ($3,350): in Buckskin Swamp, the silver car; talk to the driver, take it (one seat only) and expect chasers.",
+    "Declasse Vamos ($4,200): shed east of a house northeast of Grayson; keypad code is 2727 (seen on the trailer's wall signs); open the garage with the button.",
+    "Western Nightblade ($6,310): the orange bike on the lower floor of the central garage in the Final Chapter operation in Ambrosia; bring armor and a long gun."
+  ],
+  "reward": "Dependent on Vehicle + Vehicle Condition Bonus",
+  "location": "Dependent on vehicle",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "moses",
+    "vehicles",
+    "port gellhorn",
+    "stealing",
+    "keycode",
+    "delivery",
+    "money",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Steal Vehicles for Moses Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-steal-vehicles-for-moses-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GuidingLight",
+      "title": "gta 6 - How to steal western nightblade (Western night blade location) | STEAL VEHICLES FOR MOSES",
+      "url": "https://www.youtube.com/watch?v=vVhbjTGm-bI",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "vVhbjTGm-bI"
+  }
+}

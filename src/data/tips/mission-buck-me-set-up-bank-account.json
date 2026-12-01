@@ -1,0 +1,46 @@
+{
+  "id": "mission-buck-me-set-up-bank-account",
+  "title": "Buck Me (Set Up Bank Account)",
+  "category": "story",
+  "chapter": 1,
+  "order": 20,
+  "summary": "Meet Lucia at the Fleeca bank and end up with the BuckMe banking app.",
+  "description": "About half a day after Coming Home, Lucia calls you to the bank, since neither of you has an account. Your credit is too poor, so the manager offers BuckMe instead and $100 is deposited as a welcome gift.\n\nMoney moved to Family Savings is locked permanently but safe. Savings goals unlock price-cut perks and raise your checking limit, and purchases over $1,000 are paid through BuckMe. If you carry $0 cash, purchases come straight from the app, and dying makes you lose pocket cash.",
+  "steps": [
+    "Enter the Fleeca bank in Key Lento and talk to the teller.",
+    "Follow the manager to his office; he offers the BuckMe app.",
+    "After the cutscene at home, open the purple B app on your phone.",
+    "Open Checking Account, then Buck Yourself, to move $100 into Family Savings."
+  ],
+  "reward": "BuckMe app (bank account)",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "bank",
+    "buckme",
+    "fleeca",
+    "savings"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Buck Me (Set Up Bank Account) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-buck-me-set-up-bank-account-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #12 - Buck Me (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=QDgttkhvNGY",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "QDgttkhvNGY"
+  }
+}

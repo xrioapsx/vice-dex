@@ -1,0 +1,47 @@
+{
+  "id": "mission-here-kitty-kitty-speak-with-tyrone",
+  "title": "Here, Kitty Kitty (Speak with Tyrone)",
+  "category": "story",
+  "chapter": 3,
+  "order": 69,
+  "summary": "Track down Tyrone's missing contact Charles through his apartment and a homeless camp in La Perle.",
+  "description": "Jason only. Tyrone gives this at the apartment complex in La Perle once Dubious Provenance Part 1 is done. Completing it unlocks Tyrone as a goods drop-off.\n\nYou can melee any vagrants who attack on the way up instead of shooting them.",
+  "steps": [
+    "Speak with Tyrone at the La Perle apartment complex.",
+    "Go to Charles' apartment in Rockridge. Bribe the man by the door $20 for information, or break in and inspect the Aline's Thrift Store receipt in the bedroom, then ask Tyrone for the address.",
+    "Go to the camp at the northwest edge of La Perle and break open the lower-floor door.",
+    "Chase Charles up the stairs on the far side to the top level.",
+    "After he jumps off, go down and search his body for a bag of Kitty Litter."
+  ],
+  "reward": "Tyrone unlocked as a Drop Off - Goods",
+  "location": "Vice City > La Perle",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "tyrone",
+    "charles",
+    "kitty litter",
+    "la perle",
+    "rockridge",
+    "drop-off"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Here, Kitty Kitty (Speak with Tyrone) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-here-kitty-kitty-speak-with-tyrone-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Here, Kitty Kitty (Speak with Tyrone) - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=b78Xa-Jlsts",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "b78Xa-Jlsts"
+  }
+}

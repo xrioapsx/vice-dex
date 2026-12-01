@@ -1,0 +1,37 @@
+{
+  "category": "weapons",
+  "missable": true,
+  "detail": "video",
+  "sources": [
+    {
+      "creator": "Arekkz Gaming",
+      "title": "GTA 6 - 11 Missable Items, Weapons, Quests & Cars You NEED to Get! (Chapters 1-3)",
+      "url": "https://www.youtube.com/watch?v=XnE5QzxPlkQ",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "dateAdded": "2026-11-29",
+  "id": "monty-1992-gold-pistol",
+  "chapter": 3,
+  "start": "12:40",
+  "title": "Monty’s 1992 Pistol (Gold Pistol)",
+  "summary": "A unique gold pistol you have to grab in Chapter 3.",
+  "description": "Monty’s 1992 Pistol is a gold variant of the pistol. It is a missable Chapter 3 pickup.",
+  "steps": [
+    "Collect it during Chapter 3.",
+    "The video at 12:40 shows where Monty’s pistol is."
+  ],
+  "reward": "Monty’s 1992 Pistol (gold)",
+  "missableBefore": "During Chapter 3",
+  "tags": [
+    "gold",
+    "pistol",
+    "unique weapon",
+    "monty"
+  ],
+  "video": {
+    "id": "XnE5QzxPlkQ",
+    "start": "12:40"
+  }
+}

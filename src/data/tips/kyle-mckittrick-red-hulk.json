@@ -1,0 +1,94 @@
+{
+  "id": "kyle-mckittrick-red-hulk",
+  "title": "Kyle McKittrick Questline & the Secret Red Hulk",
+  "category": "side",
+  "chapter": 2,
+  "location": "Flyer at the Starlet Motel in Kelly County; quests at McKittrick Farm",
+  "summary": "Crop-dust for strawberry farmer Kyle, eat his mutated strawberry for stamina, then choose his fate as the Red Hulk.",
+  "description": "Kyle is a strawberry farmer at McKittrick Farm. You find him through a hand-drawn pilot flyer outside the Starlet Motel reception after Chapter 2 starts. His first job is crop-dusting his field, and his second is fetching chemicals. When he offers you one of his new strawberries, eat it: it permanently raises your max stamina.\n\nIn Chapter 3 Kyle sends a strange text that unlocks “Buddy?”. The farm is surrounded by police and Mutandis agents, and Kyle has mutated into a giant “Red Hulk”. Help the police to earn $5,000, or side with Kyle so he escapes. If you spare him, you can find him again later at the Final Chapter compound in Leonard County, which has a safe with cash.",
+  "steps": [
+    "After Chapter 2 starts, read the pilot flyer on the wall outside the Starlet Motel reception in Kelly County.",
+    "Go to the airstrip at McKittrick Farm, talk to Kyle and fly the crop duster over the marked field. Land safely for $400.",
+    "Do his second job and collect the chemicals.",
+    "When Kyle offers a strawberry, eat it for a permanent max stamina increase.",
+    "In Chapter 3, wait for Kyle’s text, then go back to the farm for “Buddy?”. Help the police ($5,000) or side with Kyle.",
+    "If you spared him, visit the Final Chapter compound in Leonard County, clear it and open the safe. Use Focus or the clue nearby for the code."
+  ],
+  "reward": "$400, a permanent max stamina boost, $5,000 (police ending) or the compound safe (Kyle ending)",
+  "detail": "video",
+  "video": {
+    "id": "jLrnAuNxFzY"
+  },
+  "items": [
+    {
+      "name": "Starlet Motel flyer location",
+      "time": "0:00"
+    },
+    {
+      "name": "Quest 1: Check Out McKittrick Farm",
+      "time": "0:17"
+    },
+    {
+      "name": "Quest 2: Collect Chemicals for Kyle",
+      "time": "4:37"
+    },
+    {
+      "name": "Quest 3: Buddy? / Check on Kyle",
+      "time": "11:13"
+    },
+    {
+      "name": "Secret Red Hulk encounter & Final Chapter compound safe",
+      "time": "15:25"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Perfect Score",
+      "title": "GTA 6 - Secret 'Red Hulk' Kyle McKittrick Questline (Complete Walkthrough)",
+      "url": "https://www.youtube.com/watch?v=jLrnAuNxFzY",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    },
+    {
+      "creator": "rotar",
+      "title": "Get Permanent Stat Boosts in GTA 6",
+      "url": "https://www.youtube.com/watch?v=GGObv0LxSLo",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Side Quest",
+      "title": "Eat Kyle's Giant Strawberry in GTA 6",
+      "url": "https://www.youtube.com/watch?v=SbuiLGBRzSw",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "MasJ",
+      "title": "GTA 6 Side Missions: The Choices That Pay Off",
+      "url": "https://www.youtube.com/watch?v=pC0975Jii-U",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    },
+    {
+      "creator": "ScholarVice",
+      "title": "Where to Find Red Hulk in GTA 6! (Kyle's Secret Mission)",
+      "url": "https://www.youtube.com/watch?v=87qDAyrjgRs",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "tags": [
+    "kyle",
+    "mckittrick farm",
+    "red hulk",
+    "strawberry",
+    "stamina",
+    "buddy?",
+    "mutandis",
+    "strangers and freaks",
+    "crop duster",
+    "starlet motel"
+  ],
+  "dateAdded": "2026-11-29"
+}

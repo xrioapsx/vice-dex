@@ -1,0 +1,47 @@
+{
+  "id": "mission-catch-a-bigger-fish",
+  "title": "Catch A Bigger Fish",
+  "category": "side",
+  "summary": "Catch a stoplight parrotfish larger than 2 lbs in Gambit Bay to beat Cal's challenge.",
+  "description": "Cal texts Jason with this challenge after you finish the Chapter 1 main mission Feng Shui, marking a spot in Gambit Bay. Only Jason can start it.\n\nAfter Chapter 1 you no longer have the boat from Jason's house, but you can steal one anywhere. The note suggests the docks near The Rusty Anchor, which normally have a couple of fishing boats.",
+  "steps": [
+    "Steal a boat, for example from the docks near The Rusty Anchor, and drive to the marked spot in Gambit Bay.",
+    "Hold the vehicle menu button and choose Anchor to stop the boat.",
+    "Equip the fishing rod from the bottom right slot of the weapon inventory.",
+    "Use the basic Small Saltwater Lure, cast and wait for a bite.",
+    "Catch a parrotfish over 2 lbs and send it to Cal to finish."
+  ],
+  "reward": "Focus increase, Baited My Tackle trophy/achievement",
+  "location": "Mariana County > Gambit Bay",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "cal",
+    "fishing",
+    "parrotfish",
+    "gambit bay",
+    "boat",
+    "rusty anchor",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Catch A Bigger Fish Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-catch-a-bigger-fish-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Quick Tips",
+      "title": "Catch A Bigger Fish Quest Guide in Car in GTA 6",
+      "url": "https://www.youtube.com/watch?v=-mxnrUN-q4Y",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "-mxnrUN-q4Y"
+  }
+}

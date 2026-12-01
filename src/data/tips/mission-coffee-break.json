@@ -1,0 +1,48 @@
+{
+  "id": "mission-coffee-break",
+  "title": "Coffee Break",
+  "category": "story",
+  "chapter": 2,
+  "order": 53,
+  "summary": "Buy Lucia a coffee, hear the next plan and unlock switching between the two characters.",
+  "description": "It follows Breakfast Run directly. Jason and Lucia then plan a bigger job so they can move to Vice City and stay with Jason’s friend Dre’Quan.\n\nAfter the plan scene, four missions are marked at once and you can do them in any order, since all are required.",
+  "steps": [
+    "Walk to the motel kitchen straight ahead in the southern corner; Wyman on the way mentions the Mud Club.",
+    "Buy Lucia a coffee for $2 at the machine to start the planning cutscene.",
+    "Return to your car.",
+    "Hold right on the D-pad to interact with your partner; this unlocks free switching between Lucia and Jason.",
+    "Choose from Thrillbillies, Hit Every Pawn, Hit Kingpin Bowling or Impounded Vehicle."
+  ],
+  "reward": "Free switching between Lucia and Jason",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "coffee",
+    "wyman",
+    "dre'quan",
+    "character switch",
+    "vice city",
+    "jason",
+    "lucia"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Coffee Break Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-coffee-break-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #31 - Coffee Break (Chapter 2) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=p_662qX75Ts",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "video": {
+    "id": "p_662qX75Ts"
+  }
+}

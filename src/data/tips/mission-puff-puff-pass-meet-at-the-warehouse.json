@@ -1,0 +1,40 @@
+{
+  "id": "mission-puff-puff-pass-meet-at-the-warehouse",
+  "title": "Puff Puff Pass (Meet at the Warehouse)",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Meet Felix at the Belville warehouse, defend Andy from cultists and confront Cecilia at her mansion.",
+  "description": "Andy and Cecilia give this final quest of Andy's line after Read the Label. Play as Lucia and wait for Cecilia to call you to the warehouse in Belville, which takes a while.\n\nThe warehouse reveals what is really in the Manifesticks, and Cecilia wants Andy dealt with. Finishing it ends Andy's questline, unlocks the trophy, and Andy returns your initiation fee.",
+  "steps": [
+    "Meet Felix at the Belville warehouse and stay close as he walks you through.",
+    "Follow him upstairs to the room where Andy is locked up.",
+    "Defend Andy and defeat all the cultists in the warehouse.",
+    "Take a vehicle outside and drive to Cecilia's mansion.",
+    "In the lobby take the right door, go upstairs and enter the door at the end of the hallway.",
+    "Shoot Cecilia when she charges at you to end the questline."
+  ],
+  "reward": "$10,000, Road to Rehabilitation trophy/achievement",
+  "location": "Leonard County > Cecilia's Mansion",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "andy",
+    "cecilia",
+    "felix",
+    "cellerica",
+    "warehouse",
+    "lucia",
+    "trophy",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Puff Puff Pass (Meet at the Warehouse) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-puff-puff-pass-meet-at-the-warehouse-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

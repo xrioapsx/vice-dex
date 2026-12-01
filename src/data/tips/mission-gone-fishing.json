@@ -1,0 +1,52 @@
+{
+  "id": "mission-gone-fishing",
+  "title": "Gone Fishing",
+  "category": "story",
+  "chapter": 1,
+  "order": 2,
+  "summary": "Collect drug packages from the sea, then rescue pilot Donnie from the Kingfishers and fly him out.",
+  "description": "Cal gives this mission, and it starts straight after the Prologue. Jason must save Donnie, who was captured by the Kingfishers gang during a smuggling run.\n\nGrabbing the cash from the trailer on the way to the plane is optional but gives a professional reputation boost, and you can miss it. The mission also unlocks Jason's house in Key Lento.",
+  "steps": [
+    "Chase the plane by boat and slow down near the packages so Cal can pick them up.",
+    "Follow the pink line to the swamp and use the binoculars to watch the deal on the docks.",
+    "Land at the nearby docks and sneak through the camp, knocking out guards from behind.",
+    "Enter the shack at the far end, untie Donnie, and punch out the brute who comes in.",
+    "Take the Zombix healing item and equip a weapon.",
+    "Fight to the plane; optionally enter the white and red trailer on the left to take your cash.",
+    "Fly the sea plane to the pink marker, land on the water and drive to Brian's Marina."
+  ],
+  "reward": "Jason's House in Key Lento",
+  "location": "Mariana County",
+  "character": "Jason",
+  "missable": true,
+  "missableBefore": "Head to the Plane",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "cal",
+    "donnie",
+    "kingfishers",
+    "brian",
+    "seaplane",
+    "binoculars"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Gone Fishing Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-gone-fishing-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #2 - Gone Fishing (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=ejIdp8axfhY",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "ejIdp8axfhY"
+  }
+}

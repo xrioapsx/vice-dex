@@ -1,0 +1,52 @@
+{
+  "id": "mission-safe-word-steal-the-practice-safe",
+  "title": "Safe Word (Steal the Practice Safe)",
+  "category": "story",
+  "chapter": 3,
+  "order": 92,
+  "summary": "Steal a practice safe from a mansion with a winch truck, then practice safecracking.",
+  "description": "Nicole gives this at Raul's compound in Stockyard after Company Property. Take the large truck outside. The safecracking practice at the end uses the same mechanics as the final heist, and you can repeat it as often as you like.\n\nAvoid hitting cyclists and gravestones with the dragged safe, or you get a Psycho criminal rating. Declining to participate in the pool scene is advised if you do not want Lucia angry.",
+  "steps": [
+    "Take the truck to Gil's mansion in Peacock Estates at the south edge of the city.",
+    "As Jason, crouch in through the gate, go round the right side and blend in when a woman comes out.",
+    "Follow the assistant to the pool and do the shoot scene: skim the pool, look at Samantha, spread lotion on Sasha, and fight Rodney as prompted. Choose not to participate further.",
+    "Enter the house, go through the first double doors, then the right-hand closed doors to Gil's office.",
+    "Check the left desk drawer for the remote, open the window, and attach the winch to the safe.",
+    "As Lucia, pull the safe out and drive away, swinging it to hit chasers.",
+    "Go west to Felipe's garage, avoiding cyclists and gravestones.",
+    "Practice drilling, cable-following and hooking the ring on the safe at Raul's compound."
+  ],
+  "reward": "Gil's Kalinga .50 Pistol and $1,500 if you finish the safecracking practice",
+  "location": "Vice City > Stockyard",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "nicole",
+    "safe",
+    "winch",
+    "gil's mansion",
+    "peacock estates",
+    "safecracking",
+    "kalinga",
+    "felipe"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Safe Word (Steal the Practice Safe) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-safe-word-steal-the-practice-safe-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA VI Galaxy",
+      "title": "GTA 6 Mission 49 – The Cartel Heist – Safe Word (Steal the Practice Safe) 💰 (Chapter 3)",
+      "url": "https://www.youtube.com/watch?v=YLFDQq2m0FU",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    }
+  ],
+  "video": {
+    "id": "YLFDQq2m0FU"
+  }
+}

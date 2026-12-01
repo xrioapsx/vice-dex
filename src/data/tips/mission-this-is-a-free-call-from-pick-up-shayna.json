@@ -1,0 +1,53 @@
+{
+  "id": "mission-this-is-a-free-call-from-pick-up-shayna",
+  "title": "This is a Free Call From… (Pick up Shayna)",
+  "category": "story",
+  "chapter": 4,
+  "order": 127,
+  "optional": true,
+  "summary": "Drive Lucia's released prison friend Shayna home and handle the fallout at her boyfriend's house.",
+  "description": "Lucia only. Early in Chapter 4, after at least Lawyer Up, driving through or near Hamlet as Lucia triggers a message from Shayna asking for a ride; go to the prison to pick her up. The note says it is available for a limited time during Chapter 4 and is not required, so do it soon after it is marked.\n\nYou can talk Raph's gang down for about $1,200 of drugs, or shoot all 3 gang members. Splitting the bag gives the biggest payout.",
+  "steps": [
+    "Pick up Shayna at the prison and drive her to her boyfriend's house in Southside.",
+    "Follow her inside and loot around $1,500 of items (kitchen table, bedroom on the right) while she argues with Raph.",
+    "When Shayna pulls a gun on Raph, talk her down (the note's better option) or tell her to shoot.",
+    "When the gang arrives, either talk them down for about $1,200 of drugs or shoot all 3 of them.",
+    "Split the bag with Shayna; your half is worth about $5,000 to sell.",
+    "Leave the area quickly before cops spot you."
+  ],
+  "reward": "Depends on outcome: up to about $6,500 in sellable items if you kill the gang members and take everything",
+  "location": "Vice-Dale County > Hamlet",
+  "character": "Lucia",
+  "missable": true,
+  "missableBefore": "Do it soon after Shayna's message arrives (limited time in Chapter 4)",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "shayna",
+    "raph",
+    "hamlet",
+    "prison",
+    "southside",
+    "lucia",
+    "drugs",
+    "loot"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 This is a Free Call From… (Pick up Shayna) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-this-is-a-free-call-from-pick-up-shayna-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - This is a Free Call From… - All Key Valuables - Full Stealth Walkthrough",
+      "url": "https://www.youtube.com/watch?v=VFRPwMJp71k",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    }
+  ],
+  "video": {
+    "id": "VFRPwMJp71k"
+  }
+}

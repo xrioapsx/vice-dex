@@ -1,0 +1,47 @@
+{
+  "id": "mission-welcome-to-vice-city",
+  "title": "Welcome to Vice City",
+  "category": "story",
+  "chapter": 3,
+  "order": 63,
+  "summary": "Meet Dre'Quan at the Jack of Hearts, meet Boobie Ike, and move into the Bayside apartment.",
+  "description": "This mission starts on its own right after Checking Out, as you drive into Vice City. You need to have finished Chapter 2.\n\nDre'Quan offers you money to throw at the club's dancers; you can accept or decline. Your owned cars are kept in the covered parking spot at the apartment during this chapter.",
+  "steps": [
+    "Drive to the Jack of Hearts in Crosstown and speak to the bouncer at the front door.",
+    "Walk around to the other entrance and follow Dre'Quan through the club to the stairs.",
+    "Accept or decline his money. If you accept, focus on a dancer and throw it.",
+    "Return to Dre'Quan and follow him upstairs to meet Boobie.",
+    "Drive to the nearby apartment and park in the covered spot.",
+    "Walk around the front, go to the second floor and enter the first door."
+  ],
+  "reward": "Bayside Apartments, 201 (Chapter 3 apartment); Pay 'n' Sprays buy and register cars with Standard Trackers (Moses texts this after the mission); a drug money trophy/achievement",
+  "location": "Automatically started after previous mission",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dre'quan",
+    "boobie ike",
+    "jack of hearts",
+    "bayside",
+    "apartment",
+    "crosstown"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Welcome to Vice City Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-welcome-to-vice-city-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #36 - Welcome to Vice City (Chapter 3) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=O0TGMmuaaUE",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "video": {
+    "id": "O0TGMmuaaUE"
+  }
+}

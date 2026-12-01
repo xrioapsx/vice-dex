@@ -1,0 +1,44 @@
+{
+  "id": "mission-get-the-chop",
+  "title": "Get The Chop",
+  "category": "story",
+  "chapter": 1,
+  "order": 16,
+  "optional": true,
+  "summary": "Get a haircut at Barnacle Beauties.",
+  "description": "Optional, from Lucia, available after Feng Shui. Any style counts. Note that hairstyles cost money every time you switch back, unlike clothes, which stay unlocked.",
+  "steps": [
+    "Enter the hair salon next to the jewelry store.",
+    "Pay for any haircut; you can also change hair color and beard."
+  ],
+  "reward": "Love increase with Lucia",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "haircut",
+    "barber",
+    "optional"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Get The Chop Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-get-the-chop-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - Get The Chop - Full Quest Walkthrough",
+      "url": "https://www.youtube.com/watch?v=zObQ9Xp-cxo",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "zObQ9Xp-cxo"
+  }
+}

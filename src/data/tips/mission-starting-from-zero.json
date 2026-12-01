@@ -1,0 +1,54 @@
+{
+  "id": "mission-starting-from-zero",
+  "title": "Starting From Zero",
+  "category": "story",
+  "chapter": 4,
+  "order": 140,
+  "summary": "Retrieve the hard drive and statue, then meet shipping magnate Giorgio Gallo.",
+  "description": "Starts immediately after Sunset when you regain control. Police are looking for you across the city. If they spot you at any point, Andrea leaves the hard drive for you to pick up. You can buy new outfits at a nearby clothing store to be harder to spot, though it isn't required.\n\nIn Giorgio's penthouse you may shoot Mattia, but the gun is not loaded, so your choice has no effect. Reward is the Top of the World, Ma trophy/achievement.",
+  "steps": [
+    "Leave the junkyard, take the nearby car and drive to Aqua Stadium.",
+    "Run around to the stands and find Andrea toward the southwest end.",
+    "Steal a car in front of the boat storage building south of the stadium, since police arrive at the front.",
+    "Drive carefully to Big House Storage Inc in Crosstown; they grab the drive inside.",
+    "As Lucia, go to the hotel Mattia named and take the elevator, then follow the hostess to the table.",
+    "As Jason, take the elevator to the rooftop terrace.",
+    "At the penthouse, choose whether to pull the trigger on Mattia (the gun is empty).",
+    "Follow Giorgio around, then follow Dardan to the bedroom to finish."
+  ],
+  "reward": "Top of the World, Ma trophy/achievement",
+  "location": "Vice City > Southside",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "andrea",
+    "aqua stadium",
+    "giorgio gallo",
+    "mattia",
+    "dardan",
+    "hard drive",
+    "storage",
+    "penthouse",
+    "trophy",
+    "big house storage"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Starting From Zero Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-starting-from-zero-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "StoryDriven",
+      "title": "GTA 6 - Mission #73 - Starting From Zero | 4K Ultra HD",
+      "url": "https://www.youtube.com/watch?v=PEs382CcjrM",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "PEs382CcjrM"
+  }
+}

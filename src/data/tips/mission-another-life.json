@@ -1,0 +1,47 @@
+{
+  "id": "mission-another-life",
+  "title": "Another Life",
+  "category": "story",
+  "chapter": 4,
+  "order": 102,
+  "summary": "Play a flashback as Lucia on her last morning with her son Tomás.",
+  "description": "Starts straight after Ocean Beach when you switch to Lucia. It is a flashback set in her house before her arrest.\n\nCompleting it earns the Vice City, baby! trophy/achievement.",
+  "steps": [
+    "Pick up the phone on the table.",
+    "Check on Tomás in the room at the end of the hallway.",
+    "Pick him up from the crib.",
+    "Interact with items in the living room to comfort him.",
+    "Turn up the radio on the counter when prompted.",
+    "Dance with Tomás in the living room, then watch the scenes to finish."
+  ],
+  "reward": "Buckme Black Account ($2,000,000 account limit) + Vice City, baby! trophy/achievement",
+  "location": "Vice Beach > Washington Beach",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "lucia",
+    "tomás",
+    "flashback",
+    "trophy",
+    "buckme"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Another Life Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-another-life-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Another Life - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=FD4dJyNYz2Y",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    }
+  ],
+  "video": {
+    "id": "FD4dJyNYz2Y"
+  }
+}

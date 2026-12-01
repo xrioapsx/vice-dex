@@ -1,0 +1,52 @@
+{
+  "id": "mission-coming-home-lucias-release",
+  "title": "Coming Home (Lucia’s Release)",
+  "category": "story",
+  "chapter": 1,
+  "order": 18,
+  "summary": "Pick up Lucia from prison and celebrate her release at the Rusty Anchor bar.",
+  "description": "The morning after Feng Shui, Lucia calls about her release. Before picking her up, you can do five optional errands (groceries, flowers, necklace, haircut, clothes) that boost the relationship. You can also repair Jason's house: bedroom wall and paint, stairs, roof, and balcony railing.\n\nWith all five done you start with a 3/4 romantic rating. Choices at the bar, like helping Cal or joining Donnie's drugs, have no consequences.",
+  "steps": [
+    "Do the optional errands, then sleep until Lucia calls (sleep again if she does not).",
+    "Drive to Hamlet prison with her clothes in the trunk, talk to the guard and meet Lucia.",
+    "Drive to Rusty Anchor bar in north Key Lento and meet Cal, then Donnie.",
+    "Order two Pindayho Beers ($6) and bring them to Lucia.",
+    "Drink the shot at the back bar, talk to friends, and dance with Lucia.",
+    "Offer Mattia a drink outside, then talk to him at the bar and play pool.",
+    "Beat up the army guys who interrupt, blocking when they rotate their shoulders.",
+    "Run with Lucia from the police; the night ends back at home."
+  ],
+  "reward": "None; Lucia is released and lives at Jason's house",
+  "location": "Vice Dale County > Hamlet",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "prison",
+    "rusty anchor",
+    "mattia",
+    "kat",
+    "donnie",
+    "cal"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Coming Home (Lucia’s Release) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-coming-home-lucias-release-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #11 - Coming Home (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=DBI371PR9Us",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "DBI371PR9Us"
+  }
+}

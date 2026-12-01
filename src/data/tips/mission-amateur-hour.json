@@ -1,0 +1,50 @@
+{
+  "id": "mission-amateur-hour",
+  "title": "Amateur Hour",
+  "category": "story",
+  "chapter": 4,
+  "order": 118,
+  "summary": "Help Francisco chase down a camper and get his money back.",
+  "description": "Return to the gym after Blood Sweat and Gear and talk to Francisco (Cisco) on the Trauma Floor. Lucia only. He wants help confronting a director who owes him money.\n\nShooting the camper's tires is the quickest way to stop it.",
+  "steps": [
+    "Talk to Francisco, who is deadlifting on the Trauma Floor stage.",
+    "Change outfit at Lucia's locker, then follow Cisco out the back to his car.",
+    "Drive north to the pick-up spot on Washington Island and park in the marked space.",
+    "Wait on the nearby bench until the camper appears.",
+    "Chase the camper in Cisco's car and shoot its tires to stop it.",
+    "Wait while Cisco gets his money back from Judd.",
+    "Drive Cisco back to the rear of Ajax Gym and park in his spot."
+  ],
+  "reward": "$1,000",
+  "location": "Vice Beach > Washington Beach (Oldby Island)",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "francisco",
+    "cisco",
+    "coochie camper",
+    "judd",
+    "ajax gym",
+    "lucia",
+    "chase"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Amateur Hour Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-amateur-hour-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - VCIA Takedown Amateur Hour (Workout) - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=dalzbDNiotw",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "video": {
+    "id": "dalzbDNiotw"
+  }
+}

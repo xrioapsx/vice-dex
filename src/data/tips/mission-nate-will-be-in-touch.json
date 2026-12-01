@@ -1,0 +1,37 @@
+{
+  "id": "mission-nate-will-be-in-touch",
+  "title": "Nate Will Be in Touch",
+  "category": "story",
+  "chapter": 4,
+  "order": 122,
+  "summary": "Wait for Nate's call about the next job by finishing Jason's outstanding missions.",
+  "description": "Lucia only. Added to the mission list right after Dirty Work, with no map marker. It is just a waiting quest.\n\nTo get the call you must finish Jason's remaining main missions, up to Child's Play (Rescue Rafa from Kidnappers). Until then Nate does not call. The call starts Power Play.",
+  "steps": [
+    "Finish Too Much Baggage (Jason only).",
+    "Finish Watch It (Jason only).",
+    "Finish Adventures in Babysitting (Jason only).",
+    "Finish Rafa's Kidnapping (Jason only), then Fresh Evidence (Jason only).",
+    "Finish Child's Play (Rescue Rafa from Kidnappers).",
+    "Play as Lucia to receive Nate's call."
+  ],
+  "reward": "None, but starts the next main mission Power Play (Help Kordell's Crew)",
+  "location": "Anywhere (via Phone Call)",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "nate",
+    "lucia",
+    "waiting",
+    "kordell",
+    "phone call"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Nate Will Be in Touch Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-nate-will-be-in-touch-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

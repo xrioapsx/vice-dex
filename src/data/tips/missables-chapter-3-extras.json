@@ -1,0 +1,58 @@
+{
+  "id": "missables-chapter-3-extras",
+  "title": "Chapter 3 Missable Extras: Magazines, Pistol, Bat and the Monty Choice",
+  "category": "missables",
+  "chapter": 3,
+  "summary": "Apartment magazines, a pistol in Safe Word, a bat in Cooties and an important Monty decision, all flagged as missable in Chapter 3.",
+  "description": "Jay Dunna’s Chapter 3 100% guide flags a few missables that aren’t in the bigger Chapters 1–3 list: magazines in your new apartment, a pistol during Safe Word, a bat during Cooties, and a Monty decision he marks as important.\n\nThe guide doesn’t say in its chapter list what the Monty decision changes, so watch that part of the video before you choose.",
+  "steps": [
+    "Pick up the magazines in your new apartment as soon as you move in.",
+    "During Safe Word, grab the missable pistol. The video shows where.",
+    "During Cooties, grab the missable bat.",
+    "Watch the Monty decision part of the video before you make that choice."
+  ],
+  "missable": true,
+  "missableBefore": "During Chapter 3",
+  "detail": "video",
+  "video": {
+    "id": "MfcSb8pM4oQ"
+  },
+  "items": [
+    {
+      "name": "Apartment magazines",
+      "time": "1:06"
+    },
+    {
+      "name": "Pistol (Safe Word)",
+      "time": "29:38"
+    },
+    {
+      "name": "Bat (Cooties)",
+      "time": "30:17"
+    },
+    {
+      "name": "Monty decision",
+      "time": "31:40"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Jay Dunna",
+      "title": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+      "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "tags": [
+    "missable",
+    "chapter 3",
+    "magazines",
+    "pistol",
+    "bat",
+    "monty",
+    "safe word",
+    "cooties"
+  ],
+  "dateAdded": "2026-11-29"
+}

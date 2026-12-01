@@ -1,0 +1,120 @@
+{
+  "id": "shooting-range-gold-medals",
+  "title": "All 12 Shooting Range Challenges & 42 Gold Medals",
+  "category": "activities",
+  "summary": "Both shooting ranges, all 12 challenges and every gold medal for The Shootist trophy.",
+  "description": "There are two shooting ranges, Griffin Shooting Range and Rodgers Ranch & Shooting Range, with six challenges each. Griffin’s challenges have three gold medals each and Rodgers Ranch’s have four, for 42 gold medals in total. Earning gold in every challenge unlocks The Shootist trophy.\n\nTo start, talk to the clerk and buy the $5 waiver pass. Rodgers Ranch challenges go up to Master difficulty, so expect the later tiers to take a few tries.",
+  "steps": [
+    "Go to Griffin Shooting Range or Rodgers Ranch & Shooting Range.",
+    "Talk to the clerk and buy the waiver pass for $5.",
+    "Pick a challenge from the checklist and tap ▶ to watch a gold run first.",
+    "Earn gold on every tier of all 12 challenges for The Shootist trophy."
+  ],
+  "reward": "The Shootist trophy",
+  "detail": "video",
+  "video": {
+    "id": "PPlSEsECToo"
+  },
+  "items": [
+    {
+      "group": "Griffin Shooting Range (3 golds each)",
+      "name": "3-Point Range",
+      "time": "0:00"
+    },
+    {
+      "group": "Griffin Shooting Range (3 golds each)",
+      "name": "Hook Range",
+      "time": "2:47"
+    },
+    {
+      "group": "Griffin Shooting Range (3 golds each)",
+      "name": "Loop Range",
+      "time": "5:29"
+    },
+    {
+      "group": "Griffin Shooting Range (3 golds each)",
+      "name": "Maze Range",
+      "time": "8:25"
+    },
+    {
+      "group": "Griffin Shooting Range (3 golds each)",
+      "name": "Compound Range",
+      "time": "11:08"
+    },
+    {
+      "group": "Griffin Shooting Range (3 golds each)",
+      "name": "Villa Range",
+      "time": "14:42"
+    },
+    {
+      "group": "Rodgers Ranch & Shooting Range (4 golds each)",
+      "name": "Market Range",
+      "time": "18:41"
+    },
+    {
+      "group": "Rodgers Ranch & Shooting Range (4 golds each)",
+      "name": "Zombie Range",
+      "time": "20:21"
+    },
+    {
+      "group": "Rodgers Ranch & Shooting Range (4 golds each)",
+      "name": "Hunting Range",
+      "time": "25:33"
+    },
+    {
+      "group": "Rodgers Ranch & Shooting Range (4 golds each)",
+      "name": "Saloon Range",
+      "time": "29:39"
+    },
+    {
+      "group": "Rodgers Ranch & Shooting Range (4 golds each)",
+      "name": "Cops & Robbers Range",
+      "time": "34:27"
+    },
+    {
+      "group": "Rodgers Ranch & Shooting Range (4 golds each)",
+      "name": "Alien Range",
+      "time": "39:38"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 - All Shooting Range Challenge Locations & Gold Medals",
+      "url": "https://www.youtube.com/watch?v=PPlSEsECToo",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    },
+    {
+      "creator": "Horizon Gaming",
+      "title": "GTA 6 How to Finish All Saloon Range Challenges Gold Medal Guide - Grand Theft Auto VI",
+      "url": "https://www.youtube.com/watch?v=JdPNiKBM344",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    },
+    {
+      "creator": "MoreErrlShatter",
+      "title": "Master Gold Medal Completion Hunting Range Rodgers Ranch In GTA 6",
+      "url": "https://www.youtube.com/watch?v=-uptUEQzOq4",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    },
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 - How to Get Military Tank - Challenging Tank Trophy Guide & 6-Star Wanted Level Gameplay",
+      "url": "https://www.youtube.com/watch?v=rmyoDvxiLMw",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "tags": [
+    "shooting range",
+    "gold medal",
+    "the shootist",
+    "trophy",
+    "griffin",
+    "rodgers ranch",
+    "challenge"
+  ],
+  "dateAdded": "2026-11-29"
+}

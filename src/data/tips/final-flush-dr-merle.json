@@ -1,0 +1,97 @@
+{
+  "id": "final-flush-dr-merle",
+  "title": "The Final Flush: Dr. Merle’s No Flushers Mission (Stamina Boost)",
+  "category": "side",
+  "region": "Vice City",
+  "location": "Starts from a “Don’t Flush” QR poster; meet at Frank’s Waffles in Vice City",
+  "summary": "Scan a “Don’t Flush” poster, meet conspiracy doctor Dr. Merle and follow him into the sewage plant for permanent max stamina.",
+  "description": "Dr. Merle and the No Flushers believe the government steals your DNA through the toilet. You get recruited by scanning a “Stop! Don’t Flush” poster with a QR code, which can be found in bathrooms (PhillyBeatzGames uses one on Corsair Key). This leads to the mission The Final Flush.\n\nYou meet Dr. Merle at Frank’s Waffles in Vice City and follow him into a sewage facility. At the end he asks you to flush him. Do it, jump in after him, and you wake up at home with a permanent max stamina increase.",
+  "steps": [
+    "Find a “Don’t Flush” poster with a QR code in a bathroom and scan it with your phone.",
+    "Text back the word “truth” when asked.",
+    "Meet Dr. Merle at Frank’s Waffles in Vice City.",
+    "Drive with him to the sewage plant, get inside and work through the facility.",
+    "Flush Dr. Merle when he asks, then jump in after him.",
+    "You wake up at home with your max stamina raised."
+  ],
+  "reward": "Permanent max stamina increase",
+  "detail": "video",
+  "video": {
+    "id": "1AylNuTwYXw",
+    "start": "0:09"
+  },
+  "items": [
+    {
+      "name": "How to activate the mission",
+      "time": "0:09"
+    },
+    {
+      "name": "Inside Frank’s Waffles",
+      "time": "1:45"
+    },
+    {
+      "name": "The drive",
+      "time": "6:05"
+    },
+    {
+      "name": "Getting in",
+      "time": "8:52"
+    },
+    {
+      "name": "Inside the facility",
+      "time": "11:41"
+    },
+    {
+      "name": "The escape",
+      "time": "15:08"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Badinfos",
+      "title": "GTA VI :: THE FINAL FLUSH :: TRUE Walkthrough [4k PS5 Pro]",
+      "url": "https://www.youtube.com/watch?v=1AylNuTwYXw",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    },
+    {
+      "creator": "rotar",
+      "title": "Get Permanent Stat Boosts in GTA 6",
+      "url": "https://www.youtube.com/watch?v=GGObv0LxSLo",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Tanzoid",
+      "title": "GTA 6 Says DON'T Flush… Here's Why 🚽  #gta6",
+      "url": "https://www.youtube.com/watch?v=ysCmF9jNfK0",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "PhillyBeatzGames",
+      "title": "Side Quests You SKIPPED in GTA 6 (And Shouldn’t Have)",
+      "url": "https://www.youtube.com/watch?v=vjp9QbLZFuE",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    },
+    {
+      "creator": "Nuredin23",
+      "title": "GTA 6 – The Final Flush | Dr. Merle's Crazy Conspiracy",
+      "url": "https://www.youtube.com/watch?v=f_GW_5AKtw0",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "tags": [
+    "dr. merle",
+    "no flushers",
+    "final flush",
+    "don’t flush",
+    "qr code",
+    "frank’s waffles",
+    "stamina",
+    "strangers and freaks"
+  ],
+  "dateAdded": "2026-11-29"
+}

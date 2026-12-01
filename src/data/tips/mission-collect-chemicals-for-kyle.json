@@ -1,0 +1,50 @@
+{
+  "id": "mission-collect-chemicals-for-kyle",
+  "title": "Collect Chemicals for Kyle",
+  "category": "story",
+  "chapter": 2,
+  "order": 50,
+  "optional": true,
+  "summary": "Get a van of chemicals from the Final Chapter gang and deliver it to Kyle’s barn.",
+  "description": "Kyle gives this optional mission. Finish Check Out McKittrick Farm, and about a day later he texts and marks it in Leonard County.\n\nThe gang wants $5000, but paying is a waste since you can steal the van; just be quick to kill them when they turn hostile. Stealing it gives you a 2-star wanted level and a chase.",
+  "steps": [
+    "Talk to the woman at the gate to get in.",
+    "Walk to the end of the area to the white van and speak to the Final Chapter gang.",
+    "Either pay $5000, or refuse and shoot them when they turn hostile.",
+    "If you stole the van, drive to the front gate; if it stays shut, get out and it opens when you are on foot, then block it open with another vehicle.",
+    "Drive the van back to Kyle’s farm and park it in the barn.",
+    "Watch the scene; Kyle offers a mutated strawberry and it makes no difference whether you accept."
+  ],
+  "reward": "$1000 and access to mutated strawberries at Kyle’s Farm (eating one gives a temporary stat buff)",
+  "location": "Leonard County",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "kyle",
+    "chemicals",
+    "van",
+    "final chapter",
+    "strawberry",
+    "leonard county",
+    "farm"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Collect Chemicals for Kyle Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-collect-chemicals-for-kyle-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Collect Chemicals for Kyle - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=Y5ccyz64IPo",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "Y5ccyz64IPo"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "mission-attend-eddie-acostas-party",
+  "title": "Attend Eddie Acosta's Party",
+  "category": "story",
+  "chapter": 4,
+  "order": 112,
+  "optional": true,
+  "summary": "Visit Eddie Acosta's party and avoid his $50,000 crypto scam.",
+  "description": "Eddie invites you to the pool in Pool Day, then texts you a few days later. Go alone as Jason or Lucia, not together. This is a one-off quest and does not count toward the Strangers & Freaks trophy/achievement.\n\nEddie locks you on the rooftop and demands $50,000. Paying only gets you a worthless NFT picture.",
+  "steps": [
+    "Go to the marked Heathcliff Heights location solo; you call Eddie when you enter the lobby.",
+    "Join Eddie when he comes out of the elevator and go up to the rooftop.",
+    "He locks you out and asks for $50,000; paying gets you the NFT picture and he opens the door.",
+    "To refuse, pick the refuse option (shooting him does not kill him).",
+    "To escape, grab the bike and jump it over the solar panels at full speed, then use the elevator on the other roof.",
+    "Find Eddie again in the lobby to intimidate him and chase him, unless you shot at him (then he flees at once)."
+  ],
+  "reward": "None if you refuse to pay; lose $50,000 if you pay",
+  "location": "Vice City > Ocean Beach > Y Hotel",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "eddie acosta",
+    "crypto",
+    "scam",
+    "nft",
+    "heathcliff heights",
+    "y hotel",
+    "solo"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Attend Eddie Acosta’s Party Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-attend-eddie-acostas-party-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 - Eddie Acosta (Crypto Scammer) Quest - Attend Eddie Acosta’s Party",
+      "url": "https://www.youtube.com/watch?v=xctAbHbtnVQ",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "xctAbHbtnVQ"
+  }
+}

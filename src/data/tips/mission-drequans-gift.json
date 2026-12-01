@@ -1,0 +1,36 @@
+{
+  "id": "mission-drequans-gift",
+  "title": "Dre'Quan's Gift",
+  "category": "story",
+  "chapter": 4,
+  "order": 113,
+  "optional": true,
+  "summary": "Collect the race bike Dre'Quan left for you in La Perle.",
+  "description": "A few in-game days after Photo/Shoot, Dre'Quan contacts you and marks the spot on the map.\n\nYou can keep or sell the bike. The note recommends keeping it if you lack a racing bike, since it is extremely fast when upgraded.",
+  "steps": [
+    "Wait a few in-game days after Photo/Shoot for Dre'Quan to contact you.",
+    "Go to the marked spot in La Perle.",
+    "Find the bike in the alley behind the Pay'n'Spray and take it."
+  ],
+  "reward": "KD's SFB 1000 race bike",
+  "location": "Vice City > La Perle",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dre'quan",
+    "sfb 1000",
+    "bike",
+    "la perle",
+    "pay'n'spray",
+    "kd"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Dre’Quan’s Gift Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-drequans-gift-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

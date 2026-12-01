@@ -1,0 +1,54 @@
+{
+  "id": "mission-the-missing-link-meet-andrea",
+  "title": "The Missing Link (Meet Andrea)",
+  "category": "story",
+  "chapter": 3,
+  "order": 93,
+  "summary": "Lucia and Andrea grab cartel enforcer Monty from a cockfight, then the crew interrogates him.",
+  "description": "Lucia goes alone to Sloppy Molly's in Watson Bay after Company Property. Andrea arranges a meet with Monty, an enforcer of La Polilla Negra, who makes you pose for photos.\n\nIn the interrogation you must not lower Monty fully into the water or he dies; getting through every question without that earns a Professional bonus.",
+  "steps": [
+    "Follow Andrea to the warehouse, check in at the north door by the bouncer, then meet Monty in the back room and pose for photos.",
+    "Knock Monty out in melee.",
+    "Before going forward, defeat the first enemy and go back to the photo room to take Monty's 1992 Pistol from the floor.",
+    "Shoot your way out, watching for vehicles from the garage on the right, then get in the car.",
+    "Drive toward Vice City; at the halfway point you switch to Jason.",
+    "As Jason, pull Monty from the trunk, walk him to the backyard and melee him down when prompted.",
+    "Use the loader to raise and lower him over the pool as Raul asks, keeping him out of the water.",
+    "Put him on land or drop him to the gator."
+  ],
+  "reward": "Monty's 1992 Pistol (if picked up during the mission)",
+  "location": "Mariana County > Watson Bay",
+  "character": "Lucia",
+  "missable": true,
+  "missableBefore": "Leaving the photo room, since Monty's 1992 Pistol must be picked up there before moving on",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "andrea",
+    "monty",
+    "raul",
+    "watson bay",
+    "cockfight",
+    "interrogation",
+    "alligator",
+    "pistol"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 The Missing Link (Meet Andrea) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-missing-link-meet-andrea-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - The Cartel Heist The Missing Link (Meet Andrea) - Full Quest Walkthrough",
+      "url": "https://www.youtube.com/watch?v=_Y2RGEFQQDY",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "video": {
+    "id": "_Y2RGEFQQDY"
+  }
+}

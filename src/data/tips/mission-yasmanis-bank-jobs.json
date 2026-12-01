@@ -1,0 +1,51 @@
+{
+  "id": "mission-yasmanis-bank-jobs",
+  "title": "Yasmani's Bank Jobs",
+  "category": "side",
+  "chapter": 4,
+  "summary": "Rob small banks that Yasmani tips you about, using a safe code he sells you.",
+  "description": "Reach Chapter 4 and finish his earlier robbery tips, then pay Yasmani for a bank tip; he gives you a safe code.\n\nThe note says that if you complete That's Where the Money Is... before triggering this quest, it may skip straight to Tail the Security Van. This does not lock out progress or completion.",
+  "steps": [
+    "Pay Yasmani for the bank tip and go to the marked bank.",
+    "Use the Snap Gun on a locked teller door to avoid the alarm.",
+    "If the back door has a keypad, blow it open with a sticky bomb; this sets off the alarm.",
+    "Open the safe with Yasmani's code to save a sticky bomb.",
+    "If there was no keypad, destroy the footage and turn off the alarm if it is not already set off by staff.",
+    "Sell the marked bills to Yasmani."
+  ],
+  "reward": "Dependent on location and how much you steal, typically around $20,000 from each safe",
+  "location": "Vice City > Little Cuba",
+  "character": "Both",
+  "missable": true,
+  "missableBefore": "Finishing the Chapter 4 mission That's Where the Money Is... first",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "yasmani",
+    "bank",
+    "safe code",
+    "sticky bomb",
+    "robbery",
+    "marked bills",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Yasmani’s Bank Jobs Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmanis-bank-jobs-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "LunarGaming",
+      "title": "GTA 6 - How To Do Yasmani's Bank Jobs Like A Pro (No Kills, Max Cash, Clean Getaways)",
+      "url": "https://www.youtube.com/watch?v=hoDsRlvULr0",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "video": {
+    "id": "hoDsRlvULr0"
+  }
+}

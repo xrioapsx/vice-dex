@@ -1,0 +1,53 @@
+{
+  "id": "mission-adventures-in-babysitting-work-security-for-andres",
+  "title": "Adventures in Babysitting (Work Security for Andrés)",
+  "category": "story",
+  "chapter": 4,
+  "order": 123,
+  "summary": "Guard Andrés at The Vault nightclub, then escape a kidnapping attempt by helicopter.",
+  "description": "Jason only. Some time after Making Gainz, Andrés calls Jason; go to his home on Starfish Island and follow Paulo to the back of the house.\n\nAndrés doses you with molly whether you accept drugs or not, so your vision is altered until you leave the club. Watch for fleeing civilians if you want to keep a good Criminal Profile rating. You must take the drink Andrés offers.",
+  "steps": [
+    "Meet Andrés at his house and drive to The Vault; keep him moving past the drunk guy at the entrance.",
+    "Order his drink at the left bartender, bring it to him near the stairs and take the group photo.",
+    "Upstairs, talk to the group of girls on the right, confirm the order with the bartender, and sit on the couch.",
+    "Speak to Donatello's security at the other booth; accept or decline drugs, then take the drink he gives you.",
+    "Follow Andrés to the DJ booth and office, then find him in the last bathroom stall.",
+    "Go out the bottom exit, meet the dealer's car at the end of the alley on the right, and run back to Andrés at the southeast bar.",
+    "Fight off the attackers, using weapons you pick up, and mash the prompt when tackled.",
+    "In the escape car, use the LMG on the chasing vehicles, then follow Paulo through the building, moving Andrés across the train tracks.",
+    "Take the elevator to the roof helipad, put Andrés in the helicopter, and defend it: shoot the enemy helicopters' tail rotors, then lock on and fire the rocket launcher."
+  ],
+  "reward": "None",
+  "location": "Vice Beach > Starfish Island",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "andrés",
+    "the vault",
+    "paulo",
+    "nightclub",
+    "helicopter",
+    "donatello",
+    "molly",
+    "starfish island"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Adventures in Babysitting (Work Security for Andrés) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-adventures-in-babysitting-work-security-for-andres-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Adventures in Babysitting (Work Security for Andrés) - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=P4kDOGa7NPg",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "P4kDOGa7NPg"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mission-ambulance-chaser-move-the-ambulance",
+  "title": "Ambulance Chaser (Move the Ambulance)",
+  "category": "story",
+  "chapter": 2,
+  "order": 46,
+  "summary": "Chase down the stolen ambulance on a quad bike and burn it.",
+  "description": "Lucia starts this after What’s in the Bag?; it appears on the map once you first leave the motel room. The ambulance from the escape is in a barn just east of Starlet Motel.\n\nThe explosion alerts the police, so leave the area right away.",
+  "steps": [
+    "Go up the stairs behind the barn east of the motel; addicts drive off in the ambulance.",
+    "Take the ATV quad bike in the barn and chase it, staying close without crashing.",
+    "The ambulance stops on its own at a tree to the south.",
+    "Pick up the red gas canister behind it and pour the gasoline over the ambulance.",
+    "Ignite it, or throw the canister inside and shoot it if you have a gun.",
+    "Leave quickly before the police arrive."
+  ],
+  "reward": "None",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "ambulance",
+    "quad bike",
+    "atv",
+    "gasoline",
+    "barn",
+    "lucia"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Ambulance Chaser (Move the Ambulance) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-ambulance-chaser-move-the-ambulance-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Ambulance Chaser (Move the Ambulance) - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=_c_9JKtI3YI",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "_c_9JKtI3YI"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mission-brother-to-brother-back-up-yago",
+  "title": "Brother to Brother (Back Up Yago)",
+  "category": "story",
+  "chapter": 3,
+  "order": 95,
+  "optional": true,
+  "summary": "Back Yago up at a drug deal that goes bad, then chase him after his crash.",
+  "description": "Jason only, and the last quest in Yago's line. After his earlier missions, Yago texts you after a delay of a few in-game days. Then interact with the back door of El Rincon Notorio Restaurant to start.\n\nThe ending choice to save or leave Yago does not matter; he dies either way. You can take his car and garage it or sell it at Pay 'n' Spray. It counts toward Strangers & Freaks.",
+  "steps": [
+    "Drive to the deal in the west of Vice City and park next to the race car.",
+    "Follow Yago and Manuel to the Guardia Brother in charge. Yago shoots him and the gang attacks.",
+    "Pick up the bag where the Guardia Brother fell.",
+    "Fight back to the car, staying near Yago. Enemy weapons can be looted for the weapons menu.",
+    "Drive after Yago when he takes the other car.",
+    "Go to his overturned car and choose to save or leave him."
+  ],
+  "reward": "Yago's car; counts toward Strangers & Freaks",
+  "location": "El Rincon Notorio Restaurant",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "yago",
+    "manuel",
+    "guardia brothers",
+    "drug deal",
+    "strangers and freaks",
+    "el rincon notorio"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Brother To Brother (Back up Yago) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-brother-to-brother-back-up-yago-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Brother To Brother (Back up Yago) - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=iqn7xuoTfQU",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "video": {
+    "id": "iqn7xuoTfQU"
+  }
+}

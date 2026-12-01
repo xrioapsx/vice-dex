@@ -1,0 +1,131 @@
+{
+  "id": "bank-robbery-guide",
+  "title": "Bank & Vault Robbery Guide",
+  "category": "money",
+  "chapter": 3,
+  "summary": "Get the Dye Pack Jammer first, use the safe code from the security computer, and save before a vault.",
+  "description": "Leave banks alone until Chapter 3. Their cash comes with dye packs, and you need the Dye Pack Jammer to beat them. Better Meta says the Credit Check story strand gives you the jammer and opens up 14 small banks across Leonida. BennyCentral treats a bank as two jobs: the counter and the safe. A safe-only run can pay $80,000 or more.\n\nBank vaults are the big score. SMAX puts them in Chapter 4 at up to about $200,000, but warns that a vault job gives you four stars instantly, so plan your escape first.",
+  "steps": [
+    "Play Chapter 3 until you have the Dye Pack Jammer before you try any bank.",
+    "Go in through the garage door. Grab the free armour and stun gun inside.",
+    "Get the safe code from the security computer instead of blowing the safe.",
+    "You can’t wipe a bank’s cameras, so keep your mask on the whole time.",
+    "For a vault, save first, go in through the back, take the marked bills first, then use one blast.",
+    "Have two cars ready for the getaway, because a vault gives you four stars straight away.",
+    "Sell the marked bills to Yasmani or take them to a drop-off."
+  ],
+  "reward": "$80,000+ for a safe-only bank run, up to about $200,000 for a vault",
+  "region": "All regions",
+  "detail": "video",
+  "video": {
+    "id": "bcBLntak24g",
+    "start": "16:52"
+  },
+  "items": [
+    {
+      "name": "Bank robbery: the dye pack jammer",
+      "time": "16:52"
+    },
+    {
+      "name": "A bank is two jobs",
+      "time": "17:58"
+    },
+    {
+      "name": "How to rob a bank: the garage door",
+      "time": "18:29"
+    },
+    {
+      "name": "Bank safe code on the security computer",
+      "time": "18:55"
+    },
+    {
+      "name": "Free armour and stun gun inside",
+      "time": "19:20"
+    },
+    {
+      "name": "You can't wipe a bank's cameras",
+      "time": "19:43"
+    },
+    {
+      "name": "The safe-only bank run ($80,000+)",
+      "time": "20:12"
+    },
+    {
+      "name": "How to rob bank vaults",
+      "time": "20:49"
+    },
+    {
+      "name": "Marked bills first, then one blast",
+      "time": "22:51"
+    },
+    {
+      "name": "The vault alarm: save first",
+      "time": "23:41"
+    },
+    {
+      "name": "The two-car getaway",
+      "time": "24:16"
+    },
+    {
+      "name": "The full sweep ($150,000+)",
+      "time": "24:56"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "BennyCentral",
+      "title": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
+      "url": "https://www.youtube.com/watch?v=bcBLntak24g",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    },
+    {
+      "creator": "Better Meta",
+      "title": "Do Chapter 3 in the Wrong Order and You Pay for It. What's the Right Order? (GTA 6 Chapter 3 Guide)",
+      "url": "https://www.youtube.com/watch?v=V5H06btB4Fc",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    },
+    {
+      "creator": "GTA VI Secrets",
+      "title": "GTA 6 Money — Bank Cash Fast Before You Die",
+      "url": "https://www.youtube.com/watch?v=IdYZHvkFB00",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    },
+    {
+      "creator": "SMAX",
+      "title": "GTA 6 Best Money Making Methods: Broke to $2 Million (In Order)",
+      "url": "https://www.youtube.com/watch?v=Vy5NoTpuhh4",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    },
+    {
+      "creator": "CovertMF",
+      "title": "GTA 6 - Make Robberies EASIER & More Profitable! (Chapter 3 Tips & Tricks)",
+      "url": "https://www.youtube.com/watch?v=4HOVj-JcLxI",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    },
+    {
+      "creator": "HarmNone",
+      "title": "The ULTIMATE BANK ROBBERY GUIDE In GTA 6",
+      "url": "https://www.youtube.com/watch?v=ylggSVrjzUw",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "tags": [
+    "bank robbery",
+    "vault",
+    "dye pack jammer",
+    "credit check",
+    "marked bills",
+    "safe",
+    "wanted level",
+    "chapter 3",
+    "chapter 4",
+    "big money"
+  ],
+  "dateAdded": "2026-11-29"
+}

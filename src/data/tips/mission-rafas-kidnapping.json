@@ -1,0 +1,44 @@
+{
+  "id": "mission-rafas-kidnapping",
+  "title": "Rafa's Kidnapping",
+  "category": "story",
+  "chapter": 4,
+  "order": 124,
+  "summary": "Wait for Abe's call about Andrés' kidnapped son Rafa.",
+  "description": "A waiting quest with no objectives and no map marker; it shows in the map's story mission list. Start it by finishing Adventures in Babysitting, then complete all other available main missions for both characters (you may still owe Jason's Watch It and Fresh Evidence).\n\nThe call comes from lawyer Abe Gonzalez, not Andrés as the description suggests. He is upset Rafa was taken and wants him back.",
+  "steps": [
+    "Finish Adventures in Babysitting.",
+    "Check the map's story mission list and finish any remaining missions, such as Watch It and Fresh Evidence as Jason.",
+    "Wait for Abe's call; Child's Play is marked right after it ends."
+  ],
+  "reward": "None, but marks the next main mission Child's Play (Rescue Rafa from Kidnappers)",
+  "location": "Anywhere (via Phone Call)",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "rafa",
+    "abe gonzalez",
+    "andrés",
+    "waiting",
+    "phone call"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Rafa’s Kidnapping Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-rafas-kidnapping-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "CrispyShay",
+      "title": "GTA 6 Child's Play – Rafa's Kidnapping & $25 Million Ransom! 😱 (Full Mission)",
+      "url": "https://www.youtube.com/watch?v=HR8oBBhLGdM",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "HR8oBBhLGdM"
+  }
+}

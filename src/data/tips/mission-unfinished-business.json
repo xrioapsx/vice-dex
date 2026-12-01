@@ -1,0 +1,46 @@
+{
+  "id": "mission-unfinished-business",
+  "title": "Unfinished Business",
+  "category": "story",
+  "chapter": 5,
+  "order": 147,
+  "summary": "Pay Abe's fee to unlock the ending, or spend the time finishing side content first.",
+  "description": "This mission is added to the map's story list after Honest Abe, with no marker. The note calls it the Chapter 5 point of no return: it is your last chance to free-roam before the ending, and you return to this point afterward to clean up remaining missions and collectibles.\n\nPaying Abe's fee is what advances it. The note says reaching the savings target the law firm hints at is not required, and that $500,000 in Family Savings was enough. Money you carry is lost when the ending starts, while Family Savings are kept but cannot be withdrawn until after the story.",
+  "steps": [
+    "Finish any side content you want to do first; you can also do it after the ending.",
+    "Deposit your cash into Family Savings, since held money is lost when the ending starts.",
+    "Pay $150,000 to Lucreatia Law Group through BuckMe to complete Pay Abe's Fee.",
+    "Return to Abe's office to start Protective Custody (Meet with Abe)."
+  ],
+  "reward": "None",
+  "location": "Vice City > Lucretia Law Firm (Abe Gonzalez)",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "abe",
+    "point of no return",
+    "family savings",
+    "buckme",
+    "ending",
+    "money"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Unfinished Business Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-unfinished-business-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "PikaStu",
+      "title": "GTA 6 - How to Complete Unfinished Business & Unlock Abe's Offer (Skip the Call/Message Wait)",
+      "url": "https://www.youtube.com/watch?v=Mabnuzcyn7M",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "Mabnuzcyn7M"
+  }
+}

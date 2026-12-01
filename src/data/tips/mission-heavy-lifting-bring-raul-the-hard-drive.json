@@ -1,0 +1,54 @@
+{
+  "id": "mission-heavy-lifting-bring-raul-the-hard-drive",
+  "title": "Heavy Lifting (Bring Raul the Hard Drive)",
+  "category": "story",
+  "chapter": 4,
+  "order": 106,
+  "summary": "Deliver the hard drive to Raul, then spy on Kordell's bodybuilder crew at Ajax Gym and tail them.",
+  "description": "Raul calls shortly after Lawyer Up. Collect the hard drive from the storage locker to start. Raul wants to rob Kordell Grant's crew and needs intel on their own heist plans.\n\nThe gym section switches between Jason and Lucia. During the night tail, stay far enough back that the arrow over the target stays white; it fills yellow if you are too close.",
+  "steps": [
+    "Take the elevator up at the storage building and pick up the drive.",
+    "Drive to Raul's houseboat in Leonard County and go to the upper deck to meet Karim.",
+    "Take the boat south to Ajax Gym and dock nearby.",
+    "Inside, speak to the receptionist and follow J-Wang on the tour.",
+    "As Lucia, change at the marked locker, then search Raina's backpack in the locker to the left.",
+    "Work out (treadmill as Jason, leg extension as Lucia), then go to the tanning salon.",
+    "Slip past the employee into the second room on the right, trap Nate in the tanning bed with the lifting strap, search his bag and read his WhatUp messages, then let him out.",
+    "Leave the gym and tail the bodybuilders by car at night to the Grand Majestic Aparthotel.",
+    "Follow them in, take the elevator to the top and go out onto the roof."
+  ],
+  "reward": "None",
+  "location": "Vice City > Crosstown",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "raul",
+    "karim",
+    "kordell grant",
+    "ajax gym",
+    "nate",
+    "raina",
+    "j-wang",
+    "tailing",
+    "grand majestic aparthotel"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Heavy Lifting (Bring Raul the Hard Drive) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-heavy-lifting-bring-raul-the-hard-drive-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Game Guides Channel",
+      "title": "Heavy Lifting – GTA 6",
+      "url": "https://www.youtube.com/watch?v=Sb7JpN46cps",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "Sb7JpN46cps"
+  }
+}

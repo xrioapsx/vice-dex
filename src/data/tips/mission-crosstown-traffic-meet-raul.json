@@ -1,0 +1,51 @@
+{
+  "id": "mission-crosstown-traffic-meet-raul",
+  "title": "Crosstown Traffic (Meet Raul)",
+  "category": "story",
+  "chapter": 3,
+  "order": 81,
+  "summary": "Hijack a Guardia Brothers shipment boat on Vice River with Jason and Lucia working together.",
+  "description": "Start as Lucia at the Courtyard Bar in Stockyard to meet Raul, or as Jason at the boatyard in La Perle to meet Karim. Either starts the mission for both.\n\nDefending the boat uses unlimited ammo, so the assault rifles in the boat's back seats are fine.",
+  "steps": [
+    "As Jason, ride a bike along the river paths following the boats.",
+    "As Lucia, chase the train on foot under the tracks to the next station and board the rear train car.",
+    "Go to the front car and intimidate the gangster, push him down, pressure him and make him call.",
+    "As Jason, kill the two dock shooters, take a bike, turn right at the bridge, and use the jump to land on a boat.",
+    "Shoot nearby boat gangsters, then the shooter on the objective boat, and jump aboard.",
+    "As Lucia, melee the gang members in the train, then hit the Stop button at the back.",
+    "Defend the boat: grab an assault rifle and armor from the back seats, shoot seashark and boat drivers, and the Coast Guard helicopter's pilot, until containers block the pursuers."
+  ],
+  "reward": "$3,000",
+  "location": "Lucia: Vice City > Stockyard; Jason: Vice City > La Perle",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "raul",
+    "karim",
+    "guardia brothers",
+    "boat",
+    "metro",
+    "stockyard",
+    "la perle",
+    "vice river"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Crosstown Traffic (Meet Raul) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-crosstown-traffic-meet-raul-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ZaFrostPet",
+      "title": "Crosstown Traffic FULL QUEST GTA 6",
+      "url": "https://www.youtube.com/watch?v=zZY22KupWK0",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "zZY22KupWK0"
+  }
+}

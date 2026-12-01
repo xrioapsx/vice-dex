@@ -1,0 +1,49 @@
+{
+  "id": "mission-help-kirk-find-mr-mangrove",
+  "title": "Help Kirk Find Mr. Mangrove",
+  "category": "side",
+  "chapter": 2,
+  "summary": "Hunt Mr. Mangrove from Kirk's helicopter, then decide at the end whether to shoot him, shoot Kirk or shoot nobody.",
+  "description": "Kirk gives this night-only quest after Search for Tree Effigies; wait a few days for his text. The note says it can only be played as the character who did Kirk's earlier quests, and also that you must be far enough in the story to play as Lucia (Chapter 2 onward). Those two statements do not fully match.\n\nThe ending choice decides the outcome and every option completes the mission. Shoot Mr. Mangrove: you carry him to Kirk's helicopter and Kirk pays $10,000 via BuckMe, then Mr. Mangrove wakes and downs the helicopter, killing everyone. Shoot nobody: Mr. Mangrove kills Kirk and drags him off, with no $10,000. Shoot Kirk: Mr. Mangrove carries Kirk off without beheading him, also with no $10,000.",
+  "steps": [
+    "Get in Kirk's helicopter; he gives you the Mister Mangrove Laird 350 tranquilizer rifle.",
+    "Watch where the spotlight points and shoot at Mr. Mangrove when Kirk spots him; he always flees to an abandoned shack.",
+    "Land, then enter the shack on the right of the search area and find Mr. Mangrove.",
+    "Pick up his body and breathe in the spores.",
+    "As a frog, eat the flies over the dead boar, under the lantern, and near the boar carcass below the docks.",
+    "As a fly, head east to Kirk's helicopter and overhear that Mr. Mangrove is Harry Sherrick, a man missing for 10 years.",
+    "Choose to shoot Mr. Mangrove, shoot Kirk, or shoot nobody."
+  ],
+  "reward": "Unique Weapon Variant \"Mister Mangrove Laird 350\" (Tranquilizer Rifle); $10,000 if you shoot Skunk Ape at the end; no extra reward if you don't shoot him",
+  "location": "Mariana County > Cottonmouth Lake",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "kirk",
+    "mr mangrove",
+    "cottonmouth lake",
+    "night",
+    "choice",
+    "tranquilizer rifle",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Help Kirk Find Mr. Mangrove Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-help-kirk-find-mr-mangrove-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "Help Kirk Find Mr. Mangrove FULL QUEST GTA 6",
+      "url": "https://www.youtube.com/watch?v=yuPAmlZisG4",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "yuPAmlZisG4"
+  }
+}

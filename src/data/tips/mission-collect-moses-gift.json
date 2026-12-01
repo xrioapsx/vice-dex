@@ -1,0 +1,45 @@
+{
+  "id": "mission-collect-moses-gift",
+  "title": "Collect Moses' Gift",
+  "category": "side",
+  "summary": "Pick up Moses' Sultan from the small garage beside his shop.",
+  "description": "Moses texts you after you have delivered all requested vehicles in Steal Vehicles for Moses.\n\nThe Sultan can be sold or registered if you want to keep it.",
+  "steps": [
+    "Wait for Moses' text after the last delivery.",
+    "Go to his shop in Port Gellhorn.",
+    "Open the smaller garage beside his main one.",
+    "Take the Street Racer Moses' Sultan; sell it or register it."
+  ],
+  "reward": "Moses' Sultan unique vehicle",
+  "location": "Kelly County > Port Gellhorn",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "moses",
+    "sultan",
+    "port gellhorn",
+    "unique vehicle",
+    "reward",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Collect Moses’ Gift Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-collect-moses-gift-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ZaFrostPet",
+      "title": "Collect Moses' Gift FULL QUEST GTA 6",
+      "url": "https://www.youtube.com/watch?v=q-na6KIwRRM",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "q-na6KIwRRM"
+  }
+}

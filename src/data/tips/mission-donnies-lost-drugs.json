@@ -1,0 +1,47 @@
+{
+  "id": "mission-donnies-lost-drugs",
+  "title": "Donnie’s Lost Drugs",
+  "category": "story",
+  "chapter": 1,
+  "order": 31,
+  "summary": "Dive to a sunken boat off Corsair Key and recover the cocaine on board.",
+  "description": "This optional mission starts right after Swamped. Brian says Donnie sank his boat, and the mission is marked in the Atlantic off north Key Lento.\n\nArrive by boat since swimming takes too long. Selling the bag to Brian pays $1200.",
+  "steps": [
+    "Steal a boat near the coast and drive to the marker north of Key Lento.",
+    "In the pink search area, dive in the south-east part and find the boat on the sea floor.",
+    "Open the compartment on the back of the boat and take the bag.",
+    "Drop the bag off at Brian's Lockup for $1200."
+  ],
+  "reward": "$1200 for fencing the drugs to Brian",
+  "location": "Leonida Straits Ocean, north-east of Mariana County",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "brian",
+    "donnie",
+    "diving",
+    "cocaine",
+    "corsair key",
+    "boat"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Donnie’s Lost Drugs Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-donnies-lost-drugs-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Donnie’s Lost Drugs - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=GNKOnXHox0g",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "GNKOnXHox0g"
+  }
+}

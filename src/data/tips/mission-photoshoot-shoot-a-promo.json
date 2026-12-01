@@ -1,0 +1,49 @@
+{
+  "id": "mission-photoshoot-shoot-a-promo",
+  "title": "Photo/Shoot (Shoot a Promo)",
+  "category": "story",
+  "chapter": 4,
+  "order": 110,
+  "summary": "Photograph the Dimez from a helicopter, then chase and rescue Dre'Quan.",
+  "description": "Dre'Quan calls after Party Hard asking for help with a music video for the Dimez. Go to the marked place in Tequesta, follow him to the elevator and out to the roof.\n\nThe rewards are $6,000 plus two W-10 weapon variants.",
+  "steps": [
+    "Follow Dre'Quan up to the roof.",
+    "As Lucia in the helicopter, raise the phone camera and take photos of the Dimez posing.",
+    "As Jason, fly the helicopter after Dre'Quan's car.",
+    "When the car enters a building, switch to Lucia on a bike on the ground and keep following it (you cannot shoot that car).",
+    "After the second jump, more cars join; shoot back at these.",
+    "Fight up to Dre'Quan under the highway, watching for cars on the right and garage doors on the left, and reach the car at the end of the alley."
+  ],
+  "reward": "$6,000 + Roxy's W-10 SMG weapon variant + Bae-Luxe's W-10 weapon variant",
+  "location": "Vice City > Tequesta",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dre'quan",
+    "dimez",
+    "helicopter",
+    "photo",
+    "tequesta",
+    "w-10",
+    "cash city"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Photo/Shoot (Shoot a Promo) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-photoshoot-shoot-a-promo-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophygamers",
+      "title": "GTA 6 - Photo/Shoot - Shoot a Promo - Walkthrough Part 90",
+      "url": "https://www.youtube.com/watch?v=JEuQ-674xjM",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "JEuQ-674xjM"
+  }
+}

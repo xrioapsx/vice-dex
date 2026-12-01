@@ -1,0 +1,50 @@
+{
+  "id": "mission-yasmani-steal-the-gold-blammer",
+  "title": "Steal the Gold Blammer",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Find a necklace in one of four Rockridge stores and sell it to Yasmani.",
+  "description": "Complete Yasmani's Payday Loan Jobs at least once, then ask for more tips and he may say he wants a necklace from one of 4 Rockridge stores.\n\nThe note says that if you finish the Chapter 4 optional mission That's Where the Money Is... before triggering this, it may skip straight to Tail the Security Van. It does not lock out any progress or completion, and doing his tips at the earliest chance usually gets this mission.",
+  "steps": [
+    "Ask Yasmani for a tip and head to the Rockridge stores.",
+    "The necklace is at Vice City Gun & Pawn, although you can search all 4 stores.",
+    "Deal with the security to reach the back room.",
+    "Take the necklace from the locked box on the desk.",
+    "Sell the Gold Blammer to Yasmani at his shop."
+  ],
+  "reward": "$15,000",
+  "location": "Vice City > Little Cuba",
+  "character": "Both",
+  "missable": true,
+  "missableBefore": "Finishing the Chapter 4 mission That's Where the Money Is... first",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "yasmani",
+    "gold blammer",
+    "necklace",
+    "rockridge",
+    "vice city gun and pawn",
+    "robbery",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Yasmani Steal the Gold Blammer Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmani-steal-the-gold-blammer-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "LunarGaming",
+      "title": "GTA 6 – How To Steal The Gold Blammer 100% Stealth (No Cops, No Alarms, No Kills)",
+      "url": "https://www.youtube.com/watch?v=YmHHM89wpq8",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "YmHHM89wpq8"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "id": "fishing-guide",
+  "title": "Fishing Guide: Controls, Bigger Lures and Beating Cal",
+  "category": "activities",
+  "character": "Jason",
+  "summary": "Start fishing early as Jason, unlock the medium and large saltwater lures and beat Cal for the Baited My Tackle trophy.",
+  "description": "You can fish early on as Jason. Head to a dock in Key Lento, equip the fishing rod and cast. You start with a small saltwater lure; to catch bigger fish you need the medium and then the large saltwater lure, which tie in with Cal’s fishing missions. Beating Cal in a fishing challenge unlocks the Baited My Tackle trophy.\n\nFishing is catch and release, so it is for relaxing and trophies rather than money. If the controls feel fiddly, you can change them in the settings.",
+  "steps": [
+    "As Jason, walk to a dock in Key Lento and equip the fishing rod.",
+    "Cast. When a fish bites, press R2 / RT to hook it.",
+    "Fight the fish with the left stick and rotate the right stick to reel it in.",
+    "Get the medium saltwater lure, then do Cal’s second fishing mission to unlock the large one.",
+    "Beat Cal in a fishing challenge for the Baited My Tackle trophy."
+  ],
+  "reward": "Baited My Tackle trophy",
+  "location": "Docks in Key Lento",
+  "detail": "full",
+  "video": {
+    "id": "iiquBKFyuwQ"
+  },
+  "items": [
+    {
+      "name": "Fishing rod location and how to fish",
+      "time": "0:21"
+    },
+    {
+      "name": "How to get the medium saltwater lure",
+      "time": "1:58"
+    },
+    {
+      "name": "Cal’s second fishing mission",
+      "time": "2:38"
+    },
+    {
+      "name": "Unlock the large saltwater lure",
+      "time": "2:52"
+    },
+    {
+      "name": "Change fishing controls to make it easier",
+      "time": "3:01"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "GosuNoob",
+      "title": "How to Fish in GTA 6 Tips - Catch Bigger Fish with Medium and Large Lures",
+      "url": "https://www.youtube.com/watch?v=iiquBKFyuwQ",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    },
+    {
+      "creator": "GTA 6 Quick Tips",
+      "title": "How to Go Fishing in GTA 6 (First Hour)",
+      "url": "https://www.youtube.com/watch?v=ESTLfKz6WLE",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Clip City 6",
+      "title": "Best GTA 6 Side Activities: Fishing, Hunting and Races Explained",
+      "url": "https://www.youtube.com/watch?v=Ds3Ew3HBOr0",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    },
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 - How to Get Military Tank - Challenging Tank Trophy Guide & 6-Star Wanted Level Gameplay",
+      "url": "https://www.youtube.com/watch?v=rmyoDvxiLMw",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "tags": [
+    "fishing",
+    "cal",
+    "lure",
+    "key lento",
+    "baited my tackle",
+    "trophy",
+    "catch and release"
+  ],
+  "dateAdded": "2026-11-29"
+}

@@ -1,0 +1,99 @@
+{
+  "id": "missables-chapter-2-optional-missions",
+  "title": "Chapter 2 Optional Missions (Missable)",
+  "category": "missables",
+  "chapter": 2,
+  "summary": "Ten optional Chapter 2 jobs for Linda and Lucia, including two Jason-and-Lucia robberies, that vanish when you leave for Vice City.",
+  "description": "GTA Series Videos recorded every optional mission in Chapter 2, “Paradise Lost”. There are jobs for Linda, tasks for Lucia, and three Jason-and-Lucia jobs: Hit Kingpin Bowling, Hit Avery Pawn and Impounded Vehicle.\n\nThey disappear once you reach certain points in the story. The creator says they are not needed for 100% completion. The “Pay Your Rent” necklace job has its own tip.",
+  "steps": [
+    "Do Linda’s jobs (Overnight Charges and Behind on Payments) when they show up.",
+    "Do Lucia’s tasks: Got Pills? / Play Nurse, Pick Up a Gun, New Look and How Do I Look?",
+    "Once Jason and Lucia team up, rob Kingpin Bowling and Avery Pawn and get the impounded vehicle.",
+    "Finish them all before Checking Out, the last mission of Chapter 2."
+  ],
+  "missable": true,
+  "missableBefore": "Before the end of Chapter 2",
+  "detail": "video",
+  "video": {
+    "id": "7ntQkk94so8"
+  },
+  "items": [
+    {
+      "name": "Overnight Charges",
+      "time": "0:00",
+      "note": "Linda"
+    },
+    {
+      "name": "Got Pills? / Play Nurse",
+      "time": "2:50",
+      "note": "Lucia"
+    },
+    {
+      "name": "Pick Up a Gun",
+      "time": "3:55",
+      "note": "Lucia"
+    },
+    {
+      "name": "New Look",
+      "time": "5:03",
+      "note": "Lucia"
+    },
+    {
+      "name": "How Do I Look?",
+      "time": "6:26",
+      "note": "Lucia"
+    },
+    {
+      "name": "Behind on Payments",
+      "time": "8:32",
+      "note": "Linda"
+    },
+    {
+      "name": "Play Nurse",
+      "time": "10:00",
+      "note": "Lucia"
+    },
+    {
+      "name": "Hit Kingpin Bowling",
+      "time": "13:43",
+      "note": "Jason + Lucia"
+    },
+    {
+      "name": "Hit Avery Pawn",
+      "time": "18:33",
+      "note": "Jason + Lucia"
+    },
+    {
+      "name": "Impounded Vehicle",
+      "time": "21:31",
+      "note": "Jason + Lucia"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 - Chapter 2 - All Optional Missions (Missable) [PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=7ntQkk94so8",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    },
+    {
+      "creator": "Perfect Score",
+      "title": "GTA 6 Gameplay Walkthrough Full Chapter 2: Paradise Lost (No Commentary)",
+      "url": "https://www.youtube.com/watch?v=PONwxNK7Hss",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "tags": [
+    "missable",
+    "chapter 2",
+    "optional missions",
+    "linda",
+    "lucia",
+    "kingpin bowling",
+    "avery pawn",
+    "impounded vehicle"
+  ],
+  "dateAdded": "2026-11-29"
+}

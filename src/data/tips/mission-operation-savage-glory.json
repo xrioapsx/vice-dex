@@ -1,0 +1,54 @@
+{
+  "id": "mission-operation-savage-glory",
+  "title": "Operation Savage Glory",
+  "category": "story",
+  "chapter": 5,
+  "order": 145,
+  "summary": "Run a long multi-part heist to blow up the rival cocaine ship and steal Giorgio's cargo back from the coast guard.",
+  "description": "Vinny gives this mission, which starts automatically at the penthouse once Doggie Bag and VC Baby are done. You switch between Lucia and Jason across several stages.\n\nVinny and Liz are killed but the operation succeeds. Afterward you are back at the penthouse with everything from before Chapter 5 returned, and leaving through an elevator completes the mission and starts the next one immediately.",
+  "steps": [
+    "Talk to Vinny upstairs, then as Lucia boat to the bridge and plant explosives on both sides of the pillar.",
+    "As Jason, snipe everyone on the cargo ship from the helicopter, then land and follow Rocco.",
+    "Cut open the container Rocco stops at and plant explosives on the crate, then plant charges on two more containers and the last one.",
+    "Board the helicopter when it arrives on the left and detonate the explosives.",
+    "As Lucia, raise the bridge from the control building, destroy the controls, then dive off and plant explosives under the boat.",
+    "Unscrew the tunnel grate, take out guards around the Coast Guard offices and open the garage shutter.",
+    "As Jason, snipe from the helicopter, then shoot the RPG operator on the roof.",
+    "As Lucia, hook the winch to the cargo, defend it, and detonate the boat explosives when prompted.",
+    "Use the grenade launcher on pursuers; move to the right side of the net to dodge the tower and the train.",
+    "Leave the penthouse by an elevator to finish."
+  ],
+  "reward": "$50,000 + Pegassi Residences penthouse + all weapons/equipment/outfits etc are returned to you + Snow Storm trophy/achievement",
+  "location": "Vice City > Tequesta Retreat",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "vinny",
+    "rocco",
+    "kevin",
+    "helicopter",
+    "bridge",
+    "cargo ship",
+    "heist",
+    "penthouse"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Operation Savage Glory Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-operation-savage-glory-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Boss Fight Database",
+      "title": "GTA 6  - Mission: Operation Savage Glory Walkthrough Gameplay (4K PS5 PRO)",
+      "url": "https://www.youtube.com/watch?v=nIWz0Ac3zJY",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "nIWz0Ac3zJY"
+  }
+}

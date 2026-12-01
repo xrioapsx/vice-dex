@@ -1,0 +1,46 @@
+{
+  "id": "mission-pay-the-cellerica-fee",
+  "title": "Pay the Cellerica Fee",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Send Andy the $5,000 Cellerica initiation fee through BuckMe.",
+  "description": "Andy gives this quest in Chapter 3, after you finish Climbing the Cellerichain and wait for her call. Only Lucia gets the call. Find it under Map > Story; it has no set location.\n\nAfter paying, it takes a while before the next quest, Peach!, appears.",
+  "steps": [
+    "Wait for Andy's call while playing as Lucia.",
+    "Open the BuckMe app.",
+    "Pay Andy the $5,000 fee."
+  ],
+  "reward": "None (costs -$5000 to pay the fee)",
+  "location": "Anywhere via phone message from Andy",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "andy",
+    "cellerica",
+    "buckme",
+    "fee",
+    "lucia",
+    "money",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Pay the Cellerica Fee Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-pay-the-cellerica-fee-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "PanyapiN Gaming ปัญญพินจ์ เกมมิ่ง",
+      "title": "Pay the Cellerica Fee: Pay Andy the initiation fee to join Cellerica via BuckMe – SM | GTA 6 PS5",
+      "url": "https://www.youtube.com/watch?v=01CAN_agQbE",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "01CAN_agQbE"
+  }
+}

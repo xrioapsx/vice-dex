@@ -1,0 +1,48 @@
+{
+  "id": "mission-retest-freddies-defenses",
+  "title": "Retest Freddie's Defenses",
+  "category": "side",
+  "summary": "Break into prepper Freddie's compound a second time past mines and drones.",
+  "description": "Freddie's compound is on the north side of Lake Leonida. You must first break in once on your own, with no mission marker, then after a few in-game days he texts you to try again; that starts the mission.\n\nCompleting it unlocks hurricane weather and counts toward the 8 Strangers for Strangers & Freaks. At the end you can stay in the bunker or leave, either way it completes.",
+  "steps": [
+    "First visit: on the east side, use the loader to push the single container aside, revealing a staircase tunnel into the compound.",
+    "Avoid or shoot the proximity mines (red light and beeping), shoot the two explosive drones, then talk to Freddie on the intercom at the bunker.",
+    "Wait for his text and return with an automatic weapon.",
+    "Climb the water tower in the northeast corner to the first level and jump down into the compound.",
+    "Dodge the mines and shoot the drones (a group of 2, then 3), then interact with the bunker door.",
+    "Follow Freddie inside, answer the podcast caller, then choose to leave or stay as the hurricane starts."
+  ],
+  "reward": "$10,000, and this mission does count toward the Strangers & Freaks trophy / achievement.",
+  "location": "Leonard County > North Leonard County",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "freddie",
+    "bunker",
+    "drones",
+    "mines",
+    "lake leonida",
+    "hurricane",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Retest Freddie’s Defenses Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-retest-freddies-defenses-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - Retest Freddie's Defenses - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=ZhamzcK1Fzo",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    }
+  ],
+  "video": {
+    "id": "ZhamzcK1Fzo"
+  }
+}

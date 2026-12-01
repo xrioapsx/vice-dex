@@ -1,0 +1,51 @@
+{
+  "id": "mission-too-much-baggage-scope-out-the-airport",
+  "title": "Too Much Baggage (Scope Out the Airport)",
+  "category": "story",
+  "chapter": 4,
+  "order": 116,
+  "summary": "Work as an airport baggage handler while planting a bug for Karim.",
+  "description": "After Making Gainz, go to VCIA and meet Andrea to start. Jason only. You work under head baggage handler Omar while secretly spotting points of interest and planting a bug.\n\nWhen throwing bags, hold the button to fill the bar and release just before it reaches about halfway, since the bar overshoots slightly.",
+  "steps": [
+    "Speak to the guard and park in the parking lot, then meet Andrea at the nearby office.",
+    "Ride with Omar into the airport; in first person, look at highlighted white boxes until they turn green.",
+    "Follow Omar, then drive the baggage tug and reverse it to hook up both trailers.",
+    "Drive the tug southeast to the plane and throw bags to Omar until all are loaded.",
+    "Leave the bay, go south along the wall and enter the last double doors on the left.",
+    "Follow the left wall down the hallway into the blue office door on the right, then enter the restroom on your right.",
+    "Plant the bug behind the toilet.",
+    "Return to Omar and say you want the job."
+  ],
+  "reward": "None",
+  "location": "Vice-Dale County > VCIA",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "vcia",
+    "airport",
+    "omar",
+    "andrea",
+    "karim",
+    "baggage",
+    "bug"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Too Much Baggage (Scope Out the Airport) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-too-much-baggage-scope-out-the-airport-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - VCIA Takedown Too Much Baggage (Scope Out the Airport) - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=CQmru5JUAMU",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "video": {
+    "id": "CQmru5JUAMU"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mission-company-cars-speak-to-the-concierge",
+  "title": "Company Cars (Speak to the Concierge)",
+  "category": "story",
+  "chapter": 4,
+  "order": 104,
+  "summary": "Pick new cars for Jason and Lucia at a dealership, then race back to the hotel.",
+  "description": "Santino, the concierge, starts this after Pool Day. The mission may show a lock icon, but you can still talk to him. Choose to go to the dealership now and the hotel's free car service takes you there.\n\nYou effectively own both cars you pick, so you can upgrade or sell them. Damaging them in the race does not matter. The Pfister Comet S2 has the highest base stats.",
+  "steps": [
+    "Speak to Santino in the lobby and choose to go now.",
+    "Inside the dealership, talk to the salesman arguing near the red car (you can scan cars with the WAiNK app here).",
+    "Follow Rob to the group of cars.",
+    "Pick a car for Jason by getting in the driver's seat and confirming.",
+    "Pick a car for Lucia.",
+    "Chase Lucia, then race her back to the Y Hotel."
+  ],
+  "reward": "New cars for Jason and Lucia",
+  "location": "Vice Beach > Washington Beach",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "santino",
+    "dealership",
+    "status auto imports",
+    "pfister comet s2",
+    "waink",
+    "rob"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Company Cars (Speak to the Concierge) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-company-cars-speak-to-the-concierge-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "UR PLAYZ",
+      "title": "GTA 6 Chapter 4 Walkthrough 3 – Company Cars | 4K No Commentary",
+      "url": "https://www.youtube.com/watch?v=GTVNA_b-t2A",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "video": {
+    "id": "GTVNA_b-t2A"
+  }
+}

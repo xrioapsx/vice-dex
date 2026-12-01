@@ -1,0 +1,48 @@
+{
+  "id": "mission-caught-slipping",
+  "title": "Caught Slipping",
+  "category": "story",
+  "chapter": 3,
+  "order": 89,
+  "summary": "Chase down two thieves at your apartment, then stash the Visitor Center bag at Big House Storage.",
+  "description": "This starts by itself during Chapter 3 when you try to enter the Bayside apartment, once Boobie Time and First Impressions are done. The burglars only took the old tenant's underwear and the hard drive is safe.\n\nShoot the thieves' legs with Focus to stop them.",
+  "steps": [
+    "As Jason, chase the first thief through the neighboring construction site and shoot his legs.",
+    "Search his bag.",
+    "As Lucia, chase the second thief and shoot his legs, then search the dropped bag.",
+    "Meet out front and drive to Big House Storage to the south.",
+    "Follow Jason inside and up the elevator to the storage unit he bought."
+  ],
+  "reward": "None",
+  "location": "Vice City > Bayside",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "thief",
+    "bayside",
+    "apartment",
+    "big house storage",
+    "hard drive",
+    "jason",
+    "lucia"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Caught Slipping Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-caught-slipping-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Game Guides Channel",
+      "title": "Caught Slipping – GTA 6",
+      "url": "https://www.youtube.com/watch?v=gDMv90ZmJ2E",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "gDMv90ZmJ2E"
+  }
+}

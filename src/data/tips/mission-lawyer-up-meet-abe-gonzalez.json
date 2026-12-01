@@ -1,0 +1,45 @@
+{
+  "id": "mission-lawyer-up-meet-abe-gonzalez",
+  "title": "Lawyer Up (Meet Abe Gonzalez)",
+  "category": "story",
+  "chapter": 4,
+  "order": 105,
+  "summary": "Meet lawyer Abe Gonzalez at his Downtown office.",
+  "description": "Valentina calls after Pool Day to set up the meeting. Abe will help with your legal problems in return for a favor.\n\nIn the scene, Abe tells Lucia it would be easier to solve her problems if she gave Jason up, but she declines.",
+  "steps": [
+    "Head to Abe's office in Downtown.",
+    "Talk to the receptionist.",
+    "Go to the back and speak with Abe's assistant Sandy.",
+    "Go upstairs into Abe's office and watch the scene."
+  ],
+  "reward": "None",
+  "location": "Vice City > Downtown",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "abe gonzalez",
+    "valentina",
+    "lawyer",
+    "sandy",
+    "downtown"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Lawyer Up (Meet Abe Gonzalez) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-lawyer-up-meet-abe-gonzalez-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Open GAMING - The OGs",
+      "title": "GTA 6 Mission #42 - Lawyer Up (Chapter 4) [Full Gameplay - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=Y6wZjabOZvk",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "Y6wZjabOZvk"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mission-check-out-mckittrick-farm",
+  "title": "Check Out McKittrick Farm",
+  "category": "story",
+  "chapter": 2,
+  "order": 47,
+  "optional": true,
+  "summary": "Fly Kyle’s crop duster and spray his field, then land it back on the airstrip.",
+  "description": "Kyle gives this optional mission through one of his flyers. Read the flyer on the wall outside the reception at Starlet Motel to mark it on the map.\n\nKyle adds himself to your contacts and calls later with two follow-up quests, though it takes a while.",
+  "steps": [
+    "Read Kyle’s flyer outside the Starlet Motel reception.",
+    "Go to the airstrip just east of the motel, wait for Kyle to land, talk to him and accept.",
+    "Get in the crop duster and take off by going straight down the strip and pulling back.",
+    "Equip Spray Chemicals from the weapon wheel and spray over Kyle as he drives to the marked field.",
+    "Land safely and park the plane where you found it.",
+    "Talk to Kyle to collect your pay."
+  ],
+  "reward": "$400",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "kyle",
+    "crop duster",
+    "plane",
+    "mckittrick farm",
+    "airstrip",
+    "flyer"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Check Out McKittrick Farm Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-check-out-mckittrick-farm-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Check Out McKittrick Farm - Full Walkthrough (Kyle Quest 1)",
+      "url": "https://www.youtube.com/watch?v=Z91J2bRVRGI",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "Z91J2bRVRGI"
+  }
+}

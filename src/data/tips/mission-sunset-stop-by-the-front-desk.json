@@ -1,0 +1,50 @@
+{
+  "id": "mission-sunset-stop-by-the-front-desk",
+  "title": "Sunset (Stop by the Front Desk)",
+  "category": "story",
+  "chapter": 4,
+  "order": 139,
+  "summary": "Find Raul's houseboat after a mysterious letter, then escape the police by boat.",
+  "description": "After VCIA Takedown, wait for time to pass (or call Valentina) until a message is waiting at the Y Hotel front desk, not Santino's desk. Pick it up to start.\n\nPoint of no return: starting this mission moves the game into Chapter 5, and you must complete most Chapter 5 missions before the open world returns. Finish what you want to do first.",
+  "steps": [
+    "Pick up the message at the Y Hotel front desk.",
+    "Drive to the marina on the south side of Vice Beach and walk to the houseboat.",
+    "Go in the second door on the left and into the small bathroom to find Raul.",
+    "Fight through the police to the end of the dock, swapping between Jason and Lucia to cover each other; take out the helicopter if you can.",
+    "Get in the boat at the end of the dock.",
+    "Defend the boat against boats and helicopters; you switch characters when the assault rifle runs out of ammo."
+  ],
+  "reward": "None",
+  "location": "Vice Beach > Washington Beach",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "raul",
+    "houseboat",
+    "marina",
+    "y hotel",
+    "chapter 5",
+    "point of no return",
+    "méndez",
+    "police"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Sunset (Stop by the Front Desk) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-sunset-stop-by-the-front-desk-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GameRiot",
+      "title": "GTA 6 Gameplay Walkthrough Part 38 - SUNSET (PS5 Pro 4K)",
+      "url": "https://www.youtube.com/watch?v=gOxbjz6y7_o",
+      "platform": "youtube",
+      "published": "2026-11-30"
+    }
+  ],
+  "video": {
+    "id": "gOxbjz6y7_o"
+  }
+}

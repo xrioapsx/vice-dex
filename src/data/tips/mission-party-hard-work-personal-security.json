@@ -1,0 +1,53 @@
+{
+  "id": "mission-party-hard-work-personal-security",
+  "title": "Party Hard (Work Personal Security)",
+  "category": "story",
+  "chapter": 4,
+  "order": 108,
+  "summary": "Guard telenovela star Andrés at a network HQ opening that turns into a hostage situation.",
+  "description": "Valentina offers this job after Lawyer Up; meet her at VCIA to start. The work is to earn your lawyer's services. The mission switches between Jason and Lucia.\n\nAs Lucia on the party floor you have a silenced pistol but no spare ammo, so make your shots count. If you are spotted or fire an unsilenced gun, all enemies start searching for you, and watch out for hostages.",
+  "steps": [
+    "Drive Andrés, following the lead car out of the airport.",
+    "Detour to the marked spot in Little Cuba to pick up his drink order.",
+    "Drive to the Megamundo offices in Downtown and follow Andrés and Petra up to the conference room.",
+    "After Andrés is taken, melee the gunman, then fight through the hallway and pick up the radio from the marked body.",
+    "As Lucia, crouch-walk down the left side to the stairwell and win the struggle, then fight on as Jason chasing Andrés and go up the stairs.",
+    "As Lucia, shoot the man in the elevator, climb to the wall hole and crawl through the vent.",
+    "Take out every gunman on the party floor, go to the lower floor and untie Valentina, then check on the Navarros behind the marked door.",
+    "As Jason, jump onto the taking-off helicopter, fight the kidnappers and pull Andrés back in.",
+    "Fly the helicopter back and land on the Megamundo HQ helipad."
+  ],
+  "reward": "None",
+  "location": "Vice-Dale County > VCIA",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "valentina",
+    "andrés",
+    "megamundo",
+    "petra",
+    "hostages",
+    "helicopter",
+    "vcia",
+    "little cuba"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Party Hard (Work Personal Security) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-party-hard-work-personal-security-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Boss Fight Database",
+      "title": "GTA 6 - Mission: Party Hard Walkthrough Gameplay (4K PS5 PRO)",
+      "url": "https://www.youtube.com/watch?v=cnMIzdc828g",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "cnMIzdc828g"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "mission-peach-join-the-cellerica-initiation",
+  "title": "Peach! (Join the Cellerica Initiation)",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Go through the Cellerica initiation, then meet its leader Cecilia at her mansion.",
+  "description": "Andy gives this quest in Chapter 3 after you pay the initiation fee and she texts that she is ready; only Lucia gets the text. The quest is marked in Belville, and you interact with the bench at the start to meet Andy.\n\nDuring the initiation you may use the vape sticks and defuse the situation or not. The note says it makes no difference and the questline always progresses the same way, with no negative effects. If you accept every vape and defuse every time, Cecilia is impressed at the end.",
+  "steps": [
+    "Interact with the bench at the marked spot in Belville and follow Andy through the compound.",
+    "In the yoga mat room, go through the white side door and interact with the box of clothes in the changing room.",
+    "Take part in the initiation, choosing whether to vape and whether to defuse.",
+    "Ride with Andy by golf cart to Cecilia's mansion in Belville.",
+    "Go inside alone (Andy waits outside), sit on the lobby sofa and talk to Cecilia over the TV video chat.",
+    "Leave and return to Andy; Lucia gives her the Cloud Manifestick Cecilia left as payment."
+  ],
+  "reward": "None, but Lucia becomes a member of Cellerica",
+  "location": "Leonard County > Belville",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "andy",
+    "cecilia",
+    "cellerica",
+    "belville",
+    "initiation",
+    "lucia",
+    "felix",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Peach! (Join the Cellerica Initiation) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-peach-join-the-cellerica-initiation-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Levas",
+      "title": "GTA 6 - Peach! Mission Walkthrough",
+      "url": "https://www.youtube.com/watch?v=aYwat-nzYDM",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "aYwat-nzYDM"
+  }
+}

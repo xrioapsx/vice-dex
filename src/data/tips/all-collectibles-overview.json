@@ -1,0 +1,133 @@
+{
+  "id": "all-collectibles-overview",
+  "title": "Every Collectible Type & How Many There Are",
+  "category": "collectibles",
+  "region": "All regions",
+  "summary": "A quick count of the main collectible types, and how many of each you need for trophies and 100%.",
+  "description": "Leonida has a lot of things to collect, and not all of them are needed for 100% completion. This list only gives counts that more than one source agrees on, or says clearly when only one guide gives a number.\n\nEarly guides are still settling, so a few numbers differ. For example, card guides say 480 or 481 cards, and magazine counts range from 27 to 34. Go by the progress screen in your own game.",
+  "steps": [
+    "Open the progress / collections screen in your game to see your own counts.",
+    "Start with cards and WAiNK scans. They also unlock trophies (“Don’t Touch My Deck” for 3 card sets, “You WAiNKer!” for 100 WAiNK scans).",
+    "For 100%, guides say you need 15 of the 18 card sets and 100 of the 125 cocaine flamingos, not all of them.",
+    "Sell cards at a pawn shop as you go. Sold cards still count towards your sets.",
+    "Use the other Collectibles tips for full checklists."
+  ],
+  "detail": "full",
+  "video": {
+    "id": "d19TOHEAhdA"
+  },
+  "items": [
+    {
+      "name": "Collectible cards: 480 in 18 sets",
+      "note": "Some guides (IGN, GTA Series Videos) say 481. 15 of 18 sets needed for 100%.",
+      "time": "1:01"
+    },
+    {
+      "name": "Cocaine flamingos: 125",
+      "note": "100 of 125 needed for 100%, per GTA 6 Unlocked.",
+      "time": "2:25"
+    },
+    {
+      "name": "WAiNK scan locations: 108",
+      "note": "Landmarks, curiosities, sculptures, No Flusher tags and Peewee billboards. The trophy needs 100.",
+      "time": "2:59"
+    },
+    {
+      "name": "Underwater discoveries: 33",
+      "note": "Count from one guide only.",
+      "time": "3:40"
+    },
+    {
+      "name": "Animals to study: 100 of 255",
+      "note": "Count from one guide only.",
+      "time": "4:16"
+    },
+    {
+      "name": "Magazines, books & comics",
+      "note": "Maka91Productions counts 34 (including book swaps); another walkthrough’s tracker shows 27.",
+      "time": "5:14"
+    },
+    {
+      "name": "Meteorite chunks",
+      "note": "Not needed for 100%, per GTA 6 Unlocked. Some pawn shops buy them.",
+      "time": "6:16"
+    },
+    {
+      "name": "Luxury watches: 34",
+      "note": "See the luxury watches tip."
+    },
+    {
+      "name": "Bret’s Target Decks: 15",
+      "note": "Hunting quests for Jason, unlocked after “Veteran Hunted” in Chapter 2. Needed for 100%."
+    },
+    {
+      "name": "No Flusher tags: 10 to scan",
+      "note": "See the No Flusher tags tip."
+    }
+  ],
+  "sources": [
+    {
+      "creator": "GTA 6 Unlocked",
+      "title": "GTA 6 Collectibles Guide: Everything You Need For 100% Completion",
+      "url": "https://www.youtube.com/watch?v=d19TOHEAhdA",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    },
+    {
+      "creator": "GTA6 Daily",
+      "title": "Sell a Collectible Card in GTA 6 and It Still Counts for Your Set",
+      "url": "https://www.youtube.com/watch?v=AKSQNf1n1SQ",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Kamo Game",
+      "title": "GTA 6 100% Walkthrough Part 5 - Chapter 1 Finale | All Collectibles & Missables",
+      "url": "https://www.youtube.com/watch?v=kzcD4GhI-B0",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Maka91Productions",
+      "title": "GTA 6 - All 108 Waink Locations - Collectibles Guide (Required for 100%) - \"You WAiNKer!\"",
+      "url": "https://www.youtube.com/watch?v=57iO1H57hMU",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    },
+    {
+      "creator": "Maka91Productions",
+      "title": "GTA 6 - All 34 Magazines, Books, Comics, and Book Swaps Locations - Collectibles (Required for 100%)",
+      "url": "https://www.youtube.com/watch?v=RCpMjCbTGo0",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    },
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 - All Bret's Target Decks - All Animal Locations for Bret's Hunting Missions",
+      "url": "https://www.youtube.com/watch?v=fLnYD-Lxhfo",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 - All 36 Jack of Hearts Dancers Card Locations (Collectibles Guide)",
+      "url": "https://www.youtube.com/watch?v=LTbw8B0DQHA",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "tags": [
+    "collectibles",
+    "100%",
+    "completion",
+    "cards",
+    "flamingos",
+    "waink",
+    "watches",
+    "magazines",
+    "underwater",
+    "meteorite",
+    "trophy"
+  ],
+  "dateAdded": "2026-11-29"
+}

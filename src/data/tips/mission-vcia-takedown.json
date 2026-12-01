@@ -1,0 +1,50 @@
+{
+  "id": "mission-vcia-takedown",
+  "title": "VCIA Takedown",
+  "category": "story",
+  "chapter": 4,
+  "order": 135,
+  "summary": "Carry out the airport vault heist, double-cross Kordell's crew and escape with the cash.",
+  "description": "The heist mission of Chapter 4. Go to the planning room as Jason or Lucia once all preparation missions and Dre'Quan's Headliners are done. It pays $250,000, plus Francisco's LMG-6 variant if you pick it up, and the Hi-Jacked trophy/achievement.\n\nThe Jason rooftop section has a 5 minute time limit. Shooting Omar in the leg or knocking him out at the truck gives a Professional bonus.",
+  "steps": [
+    "As Lucia, follow Nate through the airport; as Jason, drive the catering truck to the cargo terminal.",
+    "As Lucia, follow Janice into the bathroom and knock her out from behind.",
+    "Follow the vault manager into the vault, inspect the crate and knock him out when Kordell prompts.",
+    "As Jason on the rooftop (5 minute limit), reach the marked terminal in the caged area, using the silenced pistol or melee on guards.",
+    "As Lucia, press the two buttons to open the vault doors, then grab bags and follow the group.",
+    "As Jason, knock out Omar and hide him in the marked container.",
+    "As Lucia, drive the baggage to the south terminal plane and load the bags.",
+    "Fight through the police to the plane, then chase it by truck and get close to the landing gear.",
+    "Fight Raina to get inside the plane, and chase the truck as Jason, shooting Cisco when he throws items.",
+    "Fight through Raul's hired gang to the front, then shoot Kordell out of the plane door.",
+    "As Jason, defend Andrea against NOOSE (Francisco's LMG-6 is on the ground), get in the van, then steady the plane for landing."
+  ],
+  "reward": "$250,000 + Francisco's LMG-6 weapon variant (if you pick it up during the mission) + Hi-Jacked trophy/achievement",
+  "location": "Vice City > Stockyard",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "heist",
+    "raul",
+    "kordell",
+    "raina",
+    "nate",
+    "omar",
+    "vault",
+    "airport",
+    "vcia",
+    "hi-jacked",
+    "lmg-6",
+    "trophy",
+    "andrea"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 VCIA Takedown Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-vcia-takedown-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

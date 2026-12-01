@@ -1,0 +1,41 @@
+{
+  "id": "mission-spin-on-this-shut-down-the-labs",
+  "title": "Spin On This (Shut Down the Labs)",
+  "category": "side",
+  "summary": "Raid a motel's hidden synthetics lab with Tyrone, blow up the vats and chase down Rocky.",
+  "description": "Tyrone gives this quest once you have destroyed enough Kitty Litter Labs; only Jason can start it. Equip body armor and a long gun before approaching the marked diner outside Grayson, because Tyrone and Dook put you in the car as soon as you arrive.\n\nIn the note's experience, Rocky dies whatever you shoot.",
+  "steps": [
+    "Approach the diner near Grayson and ride to the motel to the east.",
+    "Take the stairs on the left to the green door; take out the guard outside quietly, then investigate the large wooden door on the floor.",
+    "If you were noticed, go through the kitchen and upstairs and loot the clerk for the key to the floor door.",
+    "Open the floor door and go down; kill the enemies in the lab.",
+    "Plant explosives on the two vats on the upper area, then clear the next group.",
+    "Meet Tyrone at the pipe and drop in; run to the end, as shooting Rocky in the pipe does nothing.",
+    "Chase Rocky outside and shoot him, then regroup with Tyrone."
+  ],
+  "reward": "$10,000, Spin On This! trophy/achievement",
+  "location": "Lummox County > Grayson",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "tyrone",
+    "kitty litter labs",
+    "grayson",
+    "motel",
+    "synthetics",
+    "rocky",
+    "jason",
+    "trophy",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Spin On This (Shut Down the Labs) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-spin-on-this-shut-down-the-labs-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

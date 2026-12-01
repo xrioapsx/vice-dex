@@ -1,0 +1,49 @@
+{
+  "id": "mission-the-final-flush-meet-at-franks-waffles",
+  "title": "The Final Flush (Meet at Frank's Waffles)",
+  "category": "side",
+  "summary": "Ride with Dr. Merle to a Gloriana Key sewage plant and find a hidden tracker underground.",
+  "description": "Scan a No Flusher Poster, found near bathrooms across the map (one is in the campground on the east side of Watson Bay). Reply \"TRUTH\" to the text, then meet Dr. Merle at Frank's Waffles. You play it solo as either Lucia or Jason, in any chapter.\n\nIt ends the No Flushers questline and counts as one of the 8 Strangers for the Strangers & Freaks trophy.",
+  "steps": [
+    "Scan a No Flusher Poster, reply \"TRUTH\" and go to Frank's Waffles in Vice City.",
+    "Get in Dr. Merle's van and drive south, east at the intersection he names, then along the highway.",
+    "Park at the spot he points to on the southwest corner of the Gloriana Key sewage plant.",
+    "Follow him to the fence and use Defuse on the worker who drives by.",
+    "Sneak to the southwest corner of the marked building and enter the door.",
+    "Climb to the upper walkway, turn all lights green with the left buttons, then pull the right lever to open the floor.",
+    "Follow Merle underground, press the button to send him out of the chamber, then get in before security arrives."
+  ],
+  "reward": "Permanent Stamina Increase, and this mission does count toward the Strangers & Freaks trophy / achievement.",
+  "location": "Vice City > Tequesta",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dr merle",
+    "no flusher",
+    "sewage plant",
+    "gloriana key",
+    "stamina",
+    "strangers and freaks",
+    "poster",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 The Final Flush (Meet at Frank’s Waffles) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-final-flush-meet-at-franks-waffles-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Hype Check 4 Games & AI",
+      "title": "GTA 6: The Final Flush Mission Walkthrough",
+      "url": "https://www.youtube.com/watch?v=uyQhJ9dpJ8o",
+      "platform": "youtube",
+      "published": "2026-12-01"
+    }
+  ],
+  "video": {
+    "id": "uyQhJ9dpJ8o"
+  }
+}

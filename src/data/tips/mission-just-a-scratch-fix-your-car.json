@@ -1,0 +1,45 @@
+{
+  "id": "mission-just-a-scratch-fix-your-car",
+  "title": "Just a Scratch (Fix Your Car)",
+  "category": "story",
+  "chapter": 1,
+  "order": 5,
+  "summary": "Take Jason's car to Coastal Auto Care for a free engine repair and respray.",
+  "description": "Jason starts this after Gone Fishing by driving his '70 Ganado to the marker. If you wrecked the car, manually save and reload to respawn at your house with it parked outside.\n\nThis is a short tutorial for Pay 'N' Spray shops. You keep this personal vehicle for the rest of Chapter 1, and you can only register new ones from Chapter 2.",
+  "steps": [
+    "Drive the '70 Ganado from Jason's house to the marker.",
+    "Talk to Joey outside the garage, then drive in.",
+    "Choose Full Engine for the free repair.",
+    "Open Cosmetics > Respray and pick any color."
+  ],
+  "reward": "Free engine repair and repaint",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "joey",
+    "ganado",
+    "pay n spray",
+    "car upgrades"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Just a Scratch (Fix Your Car) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-just-a-scratch-fix-your-car-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #5 - Just a Scratch (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=A_UeksX3Is0",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "A_UeksX3Is0"
+  }
+}

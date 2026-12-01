@@ -1,0 +1,49 @@
+{
+  "id": "mission-sisters-of-the-sea-help-free-the-orca",
+  "title": "Sisters of the Sea (Help Free the Orca)",
+  "category": "side",
+  "summary": "Help Rosebud sneak into the Oceanarium at night and steal a truck carrying the orca.",
+  "description": "Talk to Rosebud outside the Vice City Oceanarium in Catalan Key and agree to give her your details. She contacts you within a day; play solo as Jason or Lucia.\n\nThere is no reward, but you can take Rosebud's Speedo van while leaving, to keep or sell. You will have police after you when it ends.",
+  "steps": [
+    "Go to the marked spot south of the buildings and wait for night, then follow Rosebud inside.",
+    "Melee the guards who spot you and crouch through the bushes where she points.",
+    "When she asks you to dive in the tank for her crystal, accept or decline; it is on the tank floor almost straight below the jump-in spot.",
+    "Follow Rosebud, crouch-walking behind the guard at the vending machines.",
+    "Fire a gun in the air to scare off the workers and steal the orca truck.",
+    "Drive to the marked drop-off in Corsair Key and leave the police behind."
+  ],
+  "reward": "None",
+  "location": "Vice City > Catalan Key",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "rosebud",
+    "dodos rising",
+    "orca",
+    "oceanarium",
+    "catalan key",
+    "truck",
+    "speedo van",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Sisters of the Sea (Help Free the Orca) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-sisters-of-the-sea-help-free-the-orca-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "BaSeMiJe Games",
+      "title": "GTA 6 Sisters of the Sea & Check Out the Protest | Walkthrough",
+      "url": "https://www.youtube.com/watch?v=LeZbsV45VPE",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "LeZbsV45VPE"
+  }
+}

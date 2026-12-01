@@ -1,0 +1,53 @@
+{
+  "id": "mission-dubious-provenance-visit-the-antique-store",
+  "title": "Dubious Provenance (Visit the Antique Store)",
+  "category": "story",
+  "chapter": 3,
+  "order": 65,
+  "summary": "Take the statue to an antique store in Capri, then track down the dealer Halifax in two follow-up parts.",
+  "description": "Part 1 starts from the bag in the closet of the Bayside apartment and is needed for the story. Evelyn refuses to appraise the statue, but her colleague Halifax offers to. If you accept, he leaves his watch as collateral, the Crowex Octane \"Bobby Ambrose\".\n\nIf you decline, you get an optional objective to call Halifax later. Parts 2 and 3 only unlock if you give him the statue; if you ignore the call, the objective disappears at the end of Chapter 3 and you lose the extra money.",
+  "steps": [
+    "Part 1: Go to the antique store in Capri on the far west of the map and enter through the front door.",
+    "Choose whether to give Halifax the statue. If you do, he hands over his watch.",
+    "Part 2: Return to the store after waiting. Go around the back, climb the stairs to the lower roof, and enter the window above the air conditioner.",
+    "Open the door for Jason, then check the desk drawer in the north corner for the statue.",
+    "Go to the motel next door and speak to a resident, then take the upper west room to find Halifax. Choose to trust him to unlock Part 3.",
+    "Part 3: Go to the house in the northwest of Capri, then chase Halifax by seashark, on foot and by bike.",
+    "As Lucia, focus and shoot him in the leg, call Jason, then shoot or spare Halifax.",
+    "Loot the storage container for jewelry and cash. A '32 Hustler car is there too."
+  ],
+  "reward": "Part 1: Crowex Octane \"Bobby Ambrose\" watch (if you agree to give Halifax the statue). Part 2: none. Part 3: about $2,500 in jewelry and cash from the storage container",
+  "location": "Vice City > Bayside (Part 1), Mariana County > Capri (Parts 2 & 3)",
+  "character": "Both",
+  "missable": true,
+  "missableBefore": "Calling Halifax about the statue before the end of Chapter 3 (needed for Parts 2 and 3)",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "halifax",
+    "evelyn",
+    "statue",
+    "capri",
+    "antique",
+    "watch",
+    "'32 hustler"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Dubious Provenance (Visit the Antique Store) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-dubious-provenance-visit-the-antique-store-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #39 - Dubious Provenance (Chapter 3) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=PfBzX_pe6Pk",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    }
+  ],
+  "video": {
+    "id": "PfBzX_pe6Pk"
+  }
+}

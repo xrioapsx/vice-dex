@@ -1,0 +1,44 @@
+{
+  "id": "mission-overnight-charges-see-linda-the-manager",
+  "title": "Overnight Charges (See Linda, The Manager)",
+  "category": "story",
+  "chapter": 2,
+  "order": 38,
+  "summary": "Ask the motel manager how much you owe for the room.",
+  "description": "Linda gives this mission after What’s in the Bag?. The reception is just to the left of your room.\n\nIf Jason bought Lucia the necklace in the optional mission Buy Lucia a Necklace, Lucia hands it over as collateral and the mission ends at once. Even if you let the prompt time out, she still hands it over. You get the necklace back later when you pay with money.",
+  "steps": [
+    "Leave the motel room and enter the reception on your left.",
+    "Talk to Linda at the front desk.",
+    "If you own the necklace, it is given automatically and the mission finishes."
+  ],
+  "reward": "None",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "linda",
+    "motel",
+    "necklace",
+    "lucia",
+    "reception"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Overnight Charges (See Linda, The Manager) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-overnight-charges-see-linda-the-manager-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Overnight Charges (See Linda, The Manager), Just Moved In - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=MAjq6Xzu740",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "MAjq6Xzu740"
+  }
+}

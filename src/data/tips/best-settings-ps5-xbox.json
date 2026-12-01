@@ -1,0 +1,126 @@
+{
+  "id": "best-settings-ps5-xbox",
+  "title": "Best Settings to Change First (PS5 & Xbox)",
+  "category": "beginner",
+  "summary": "The controller, camera and display settings creators change first, with two full setups to start from.",
+  "description": "Default aiming and camera settings feel rough to a lot of players. Two creators share the exact values they use. They don’t agree on everything (for example, one likes an Aggressive aim response curve and the other Linear), so treat these as starting points and change one setting at a time.\n\nThe settings almost everyone changes: turn motion blur and camera shake off or down, set movement to Fast Walk or Run, lower your dead zones (but check for stick drift), and calibrate brightness or HDR for your TV. Content creators can mute licensed music under Settings > Audio.",
+  "steps": [
+    "In the controller settings, set movement to Run or Fast Walk.",
+    "Set your aim mode (Lock-On is easiest; Free Aim if you want a challenge) and pick an aim response curve.",
+    "Raise look and aim sensitivity to taste and lower the dead zones until just before your stick drifts.",
+    "Turn off motion blur and camera shake, and reduce camera bob.",
+    "Calibrate brightness (SDR) or peak brightness and paper white (HDR) in the Display menu.",
+    "Turn subtitles on and consider Reduced Vehicle Damage and Simplified Mini Games under Gameplay."
+  ],
+  "detail": "full",
+  "video": {
+    "id": "FuJsfeiDCgk"
+  },
+  "items": [
+    {
+      "group": "HelloItsVG (PS5)",
+      "name": "Aim: Lock-On, Lock-On Time 7, Shooting Assist On, Aim Response Curve Aggressive",
+      "time": "1:26"
+    },
+    {
+      "group": "HelloItsVG (PS5)",
+      "name": "Sensitivity: Look 8/7, Aim 5/5, Look Accel 6, Aim Accel 9, Dead zones 4/4",
+      "time": "2:00"
+    },
+    {
+      "group": "HelloItsVG (PS5)",
+      "name": "Movement: Run, Combat Movement Fast Walk, Stand & Sprint Off",
+      "time": "0:48"
+    },
+    {
+      "group": "HelloItsVG (PS5)",
+      "name": "Driving camera: Height Medium, Follow Speed 0/0 (or 2/2), Follow Delay 2",
+      "time": "3:07"
+    },
+    {
+      "group": "HelloItsVG (PS5)",
+      "name": "Camera Shake Off, Motion Blur 0",
+      "time": "3:49"
+    },
+    {
+      "group": "HelloItsVG (PS5)",
+      "name": "Adaptive Triggers On, Speed Limiter On",
+      "time": "4:11"
+    },
+    {
+      "group": "HelloItsVG (PS5)",
+      "name": "Reduced Vehicle Damage On, Simplified Mini Games On, Minimap On, Compass Off",
+      "time": "6:01"
+    },
+    {
+      "group": "Doctor Glitch (PS5 & Xbox)",
+      "name": "Look sensitivity 12, Aim sensitivity 10, Look & aim acceleration 10"
+    },
+    {
+      "group": "Doctor Glitch (PS5 & Xbox)",
+      "name": "Aim response curve Linear, Dead zones 1 (check for stick drift)"
+    },
+    {
+      "group": "Doctor Glitch (PS5 & Xbox)",
+      "name": "Touchpad / Select button: Map; Movement speed: Fast Walk"
+    },
+    {
+      "group": "Doctor Glitch (PS5 & Xbox)",
+      "name": "Auto Equip Helmet On, Subtitles On, Controller speaker Off"
+    },
+    {
+      "group": "Doctor Glitch (PS5 & Xbox)",
+      "name": "Visual effects (player status, hit, awareness) 1, Motion blur Off, Camera bob 2"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "HelloItsVG",
+      "title": "GTA 6: Best Settings You NEED To Change (PS5 Guide)",
+      "url": "https://www.youtube.com/watch?v=FuJsfeiDCgk",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    },
+    {
+      "creator": "Doctor Glitch",
+      "title": "12 GTA 6 Settings You Need to Change Right Now (PS5 & Xbox)",
+      "url": "https://www.youtube.com/watch?v=j1FTuPDJkos",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    },
+    {
+      "creator": "TheXclusiveAce",
+      "title": "The Best Settings & Tips to Improve your Aim in GTA 6!",
+      "url": "https://www.youtube.com/watch?v=1pvns_nU4xM",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    },
+    {
+      "creator": "Global Gaming Lounge",
+      "title": "GTA 6 Best Settings for PS5: Controller, Aim & Beginner Guide",
+      "url": "https://www.youtube.com/watch?v=JqNeNP08xyQ",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    },
+    {
+      "creator": "NIXNE",
+      "title": "GTA 6 - Best Settings Guide 24 Things to Change Now!",
+      "url": "https://www.youtube.com/watch?v=ldrj5hTraFY",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "tags": [
+    "settings",
+    "controller",
+    "sensitivity",
+    "aim",
+    "dead zone",
+    "motion blur",
+    "hdr",
+    "ps5",
+    "xbox",
+    "camera"
+  ],
+  "dateAdded": "2026-11-29"
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mission-the-last-mile-passing-the-torch-recover-petes-plane",
+  "title": "The Last Mile: Passing the Torch (Recover Pete's Plane)",
+  "category": "side",
+  "chapter": 4,
+  "summary": "Collect Pete's plane, loot his stash and drop off cocaine packages before returning the plane.",
+  "description": "Pilot Pete phones early in Chapter 4, shortly after the main mission Pool Day. Only Jason can play it.\n\nIn the hangar's back room, pick up Pete's unique collectible weapon, Pete's KZ-59 Assault Rifle. After this, Pete offers more delivery quests paying $20,000 each. The note says there are 3 drop-off locations but does not list them.",
+  "steps": [
+    "Go to the marked airfield in Leonard County.",
+    "Enter the hangar's back room through the red door.",
+    "Take Pete's KZ-59 Assault Rifle from the table, and open the safe with code 3718.",
+    "Get in the plane and fly over the marked drop sites, dropping a package at each.",
+    "Land at the marked airstrip south of Port Gellhorn and park near the hangar; Pete sends $12,000."
+  ],
+  "reward": "$12,000",
+  "location": "Leonard County > Sundown Private Airfield",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "pilot pete",
+    "plane",
+    "sundown airfield",
+    "safe code",
+    "kz-59",
+    "cocaine",
+    "jason",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 The Last Mile: Passing the Torch (Recover Pete’s Plane) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-last-mile-passing-the-torch-recover-petes-plane-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophygamers",
+      "title": "GTA 6 - The Last Mile: Passing the Torch - Recover Pete’s Plane - Walkthrough Part 92",
+      "url": "https://www.youtube.com/watch?v=T8MHe2CI9XM",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "T8MHe2CI9XM"
+  }
+}

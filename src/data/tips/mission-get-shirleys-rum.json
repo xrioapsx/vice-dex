@@ -1,0 +1,48 @@
+{
+  "id": "mission-get-shirleys-rum",
+  "title": "Get Shirley’s Rum",
+  "category": "story",
+  "chapter": 1,
+  "order": 8,
+  "optional": true,
+  "summary": "Buy rum for neighbor Shirley from the liquor store and bring it back.",
+  "description": "Shirley appears after you unlock Pipework and calls out when you are near her house in Key Lento. It needs Gear Up, Lab Fees, Just a Scratch and Unwanted Attention done first.\n\nThis side mission disappears for good once you start Tourist Trap in Chapter 1. It is not needed for trophies or completion.",
+  "steps": [
+    "Talk to Shirley and agree to fetch rum.",
+    "Go to Three Sheets Liquor to the south.",
+    "Look at the clerk and ask for the rum; asking about the bird noises marks an exotic animals front for later.",
+    "Return to Shirley and give her the rum."
+  ],
+  "reward": "Focus increase, professional criminal rating increase",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "missable": true,
+  "missableBefore": "Tourist Trap (Take Up Mattia’s Offer)",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "shirley",
+    "rum",
+    "side mission",
+    "liquor store"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Get Shirley’s Rum Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-get-shirleys-rum-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Dmaniax Gaming",
+      "title": "GTA 6 Mission 7 – Get Shirley's Rum | Full Gameplay Walkthrough",
+      "url": "https://www.youtube.com/watch?v=2b0y3FKlxJA",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "2b0y3FKlxJA"
+  }
+}

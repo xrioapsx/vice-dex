@@ -1,0 +1,47 @@
+{
+  "id": "mission-save-for-the-future",
+  "title": "Save for the Future",
+  "category": "story",
+  "chapter": 1,
+  "order": 23,
+  "summary": "Keep moving cash into Family Savings to hit goals that raise your limit and give price perks.",
+  "description": "This is a story-long repeat quest that begins in Chapter 1 after Buck Me. It has no map marker; find it in the quest list and use the BuckMe app to move money from checking to Family Savings anywhere.\n\nEach goal unlocks the next as the story advances. The $1M and $2M goals are optional, and the maximum checking limit is $2 million.",
+  "steps": [
+    "Reach $5,000 saved (Buckin' Broke): checking limit $15,000, no perk.",
+    "Reach $10,000 (BuckeDry): limit $100,000 and 20% off RydeMe journeys.",
+    "Reach $100,000 (BuckMe Gold): limit $500,000 and 20% off garage purchases.",
+    "Get BuckMe Premium at $500,000, or automatically at the start of Chapter 4: limit $2,000,000 and 10% off liveries.",
+    "Optionally reach $1,000,000 (Rich as Buck) and $2,000,000 (Final Tier); no new perks, but the final tier returns $200,000 interest."
+  ],
+  "reward": "BuckMe upgrades at each savings level (higher checking limits and price-cut perks)",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "buckme",
+    "savings",
+    "bank",
+    "perks",
+    "limits"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Save for the Future Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-save-for-the-future-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ZaFrostPet",
+      "title": "Save for the Future FULL QUEST GTA 6",
+      "url": "https://www.youtube.com/watch?v=wERN-1vNZiY",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "wERN-1vNZiY"
+  }
+}

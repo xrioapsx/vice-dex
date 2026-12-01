@@ -1,0 +1,105 @@
+{
+  "id": "yago-street-race-questline",
+  "title": "Yago’s Street Race Questline (Timed Race Warning)",
+  "category": "side",
+  "chapter": 3,
+  "character": "Jason",
+  "region": "Vice City",
+  "location": "Race meet in Salton, Vice City",
+  "summary": "Four optional Jason missions in Chapter 3. “Race Against Yago” is on a timer and disappears if you wait.",
+  "description": "Yago’s questline has four parts: Join a Street Race, Bumper to Bumper, Race Against Yago and Brother to Brother. They are Jason missions and the race meet is in Salton, Vice City. Finishing one street race is enough to meet Yago, even if you don’t win.\n\nA few in-game days after Bumper to Bumper, Yago texts you and Race Against Yago shows up on the map with an hourglass. That hourglass is a timer: when it runs out, the race is gone. Do it right away, in a fast, tuned car. First place pays up to $3,800. The questline ends with Brother to Brother, and the walkthrough finishes with Yago’s Elegy, a unique street racer.",
+  "steps": [
+    "In Chapter 3, as Jason, go to the race meet in Salton and finish one street race to meet Yago.",
+    "Play Bumper to Bumper: apply the pro build and nitrous at the mod shop, win the race and lose the cops.",
+    "Save, then watch for Yago’s text a few in-game days later. A marker with an hourglass appears.",
+    "Do Race Against Yago straight away: talk to Santiago, pick Freeway Run and rent a car if you need one. First place pays up to $3,800.",
+    "Finish Brother to Brother to wrap up Yago’s story."
+  ],
+  "reward": "Up to $3,800 for first place, and Yago’s Elegy at the end of the questline",
+  "missable": true,
+  "missableBefore": "When the hourglass timer on Race Against Yago runs out (Chapter 3)",
+  "detail": "full",
+  "video": {
+    "id": "a9C7lPFasBY"
+  },
+  "items": [
+    {
+      "name": "Join a Street Race",
+      "time": "0:00"
+    },
+    {
+      "name": "Bumper to Bumper (Mentor Yago)",
+      "time": "5:38"
+    },
+    {
+      "name": "Race Against Yago (timed)",
+      "time": "16:31"
+    },
+    {
+      "name": "Brother to Brother (Back Up Yago)",
+      "time": "20:21"
+    },
+    {
+      "name": "Yago’s Elegy",
+      "time": "31:16"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Sixty Second Vice",
+      "title": "GTA 6 Yago Street Races: Chapter 3 Side Missions Guide",
+      "url": "https://www.youtube.com/watch?v=EuM9V6rlRg4",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    },
+    {
+      "creator": "ZaFrostPet",
+      "title": "GTA 6 Yago FULL Questline WALKTHROUGH",
+      "url": "https://www.youtube.com/watch?v=a9C7lPFasBY",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    },
+    {
+      "creator": "Grand Theft Guides",
+      "title": "GTA 6: this race DISAPPEARS (Yago)",
+      "url": "https://www.youtube.com/watch?v=3ZSMoCTOiBA",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Better Meta",
+      "title": "Do Chapter 3 in the Wrong Order and You Pay for It. What's the Right Order? (GTA 6 Chapter 3 Guide)",
+      "url": "https://www.youtube.com/watch?v=V5H06btB4Fc",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    },
+    {
+      "creator": "Afroteka",
+      "title": "Start Yago’s Race Quest Before Leaving GTA 6 Chapter 3",
+      "url": "https://www.youtube.com/watch?v=DlrjUK4d-3o",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Output Lag",
+      "title": "GTA 6: best side missions worth doing (Strangers & Freaks)",
+      "url": "https://www.youtube.com/watch?v=PIYo0aKsSSU",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "tags": [
+    "yago",
+    "street race",
+    "race against yago",
+    "bumper to bumper",
+    "brother to brother",
+    "salton",
+    "santiago",
+    "freeway run",
+    "elegy",
+    "missable",
+    "strangers and freaks"
+  ],
+  "dateAdded": "2026-11-29"
+}

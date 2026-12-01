@@ -1,0 +1,50 @@
+{
+  "id": "mission-ride-or-die-meet-drequan",
+  "title": "Ride Or Die (Meet Dre'Quan)",
+  "category": "story",
+  "chapter": 3,
+  "order": 84,
+  "summary": "Pose as a fan to steal rapper DWNPLY's car from the Eris store and escape his bodyguards.",
+  "description": "About a day after Credit Check, Dre'Quan messages Jason to meet at the Jack of Hearts; go alone as Jason.\n\nYou can buy DWNPLY sneakers for $1,580 but can get them free. After the theft, gang members chase you, so lose them before reaching the shop.",
+  "steps": [
+    "Meet Dre'Quan at the Jack of Hearts and go to the Eris store in Downtown.",
+    "Upstairs, find the man with the bag. Haggle, then throw a basketball from the outdoor stand at him to make him drop it, and take the shoes.",
+    "Return to Dre'Quan and go to the VIP lounge. Choose Show Shoes with the bouncer.",
+    "Give DWNPLY the shoes, and while he signs, hold the prompt to take his keys.",
+    "Run down with Dre'Quan and use the horn in the lot to find the car in the east VIP spots.",
+    "Drive to the Stockyard Speedshop, swerving to shake off the gangster on the hood.",
+    "Leave the red search area to lose pursuers, then finish at the shop."
+  ],
+  "reward": "None",
+  "location": "Vice City > Crosstown",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dre'quan",
+    "dwnply",
+    "eris store",
+    "sneakers",
+    "stockyard",
+    "speedshop",
+    "cash city"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Ride Or Die (Meet Dre’Quan) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-ride-or-die-meet-drequan-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "UR PLAYZ",
+      "title": "GTA 6 Walkthrough 15 – Ride or Die | Chapter 3",
+      "url": "https://www.youtube.com/watch?v=t_IhLrN_Z_M",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "t_IhLrN_Z_M"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mission-hometown-heroes",
+  "title": "Hometown Heroes",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Join Billy's big job: a raceway robbery that turns into a shootout and escape from a sugar factory.",
+  "description": "Billy texts you after you finish The Impaler and wait a few in-game days. It needs both Lucia and Jason; if you arrive alone, your partner is called in during the cutscene.\n\nSara always dies in this mission. It ends Billy's questline and unlocks The Lone Rider, but does not count as a Stranger for Strangers & Freaks.",
+  "steps": [
+    "Follow Billy's bikers to the raceway in the police car he modified.",
+    "Drive over the hill onto the track and ram other drivers until the game switches to Lucia.",
+    "As Lucia, follow Billy on a dirt bike, then loot the cash from the already open safe in the office.",
+    "Shoot the Final Chapter gang members who show up with Ricky.",
+    "Ride with Billy and Sam, then defend Billy while he helps Sara.",
+    "As Jason, drive the police car to the sugar factory and go upstairs to Lucia, shooting enemies on the way.",
+    "Fight out of the factory protecting Billy and your partner, take any vehicle and drive away until the cutscene.",
+    "Billy lets you take $10,000 from the stolen cash."
+  ],
+  "reward": "$10,000 cash & The Lone Rider trophy/achievement (finished Billy's questline)",
+  "location": "Kelly County > Thrillbilly Mud Club",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "billy",
+    "thrillbilly mud club",
+    "raceway",
+    "sugar factory",
+    "sara",
+    "final chapter",
+    "lone rider",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Hometown Heroes Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-hometown-heroes-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ZaFrostPet",
+      "title": "Hometown Heroes FULL QUEST GTA 6",
+      "url": "https://www.youtube.com/watch?v=zkr7w0SDGCs",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    }
+  ],
+  "video": {
+    "id": "zkr7w0SDGCs"
+  }
+}

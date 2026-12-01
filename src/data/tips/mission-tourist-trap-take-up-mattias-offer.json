@@ -1,0 +1,54 @@
+{
+  "id": "mission-tourist-trap-take-up-mattias-offer",
+  "title": "Tourist Trap (Take Up Mattia’s Offer)",
+  "category": "story",
+  "chapter": 1,
+  "order": 33,
+  "summary": "Fetch a bag for Mattia, get arrested in a trap, and escape with a wounded Jason by boat.",
+  "description": "Starts in the far south of Key Lento after Recalibration. When ready, talk to Lucia picking up trash on the south beach.\n\nThis is the final chance to free-roam Chapter 1. Make a permanent save beforehand and put at least $5,000 into Family Savings: pocket cash is lost, Jason's Key Lento home is gone for good, and the Shirley side missions vanish. Other side quests return later.",
+  "steps": [
+    "Talk to Lucia on the south beach and accept Mattia's job.",
+    "Take the ramp to the lockers at the end of the Visitor Center walkway and get the bag.",
+    "Return to the car; police arrest you in a trap.",
+    "Follow the cop; Captain Mendez wants the bag and his men turn on the good cops.",
+    "As Jason is shot, play Lucia and shoot the attacker.",
+    "Shoot through the cops and follow Jason to the docks; killing them here does not hurt your criminal profile.",
+    "Carry Jason to the boat while holding off cops with a pistol.",
+    "Drive out to open water and on to Cal's house."
+  ],
+  "reward": "None",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "missable": true,
+  "missableBefore": "Starting this mission",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "mattia",
+    "captain mendez",
+    "bag",
+    "locker",
+    "point of no return",
+    "cal"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Tourist Trap (Take Up Mattia’s Offer) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-tourist-trap-take-up-mattias-offer-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #20 - Tourist Trap (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=K24cuLXKr5c",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "K24cuLXKr5c"
+  }
+}

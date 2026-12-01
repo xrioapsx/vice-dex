@@ -1,0 +1,208 @@
+{
+  "id": "story-chapter-1-missions",
+  "title": "Chapter 1: Just Like Paradise – All Missions in Order",
+  "category": "story",
+  "chapter": 1,
+  "summary": "Every Chapter 1 mission in order, from the Prologue to Discharge Time, with a timestamp for each one.",
+  "description": "Chapter 1 is called “Just Like Paradise”. This checklist follows Perfect Score’s full Chapter 1 walkthrough, which has the most detailed mission list we found. BeardBear’s walkthrough lists 20 missions in nearly the same order, but it leaves out the short ones (Gear Up, Just a Scratch, Pipework) and the optional tasks.\n\nMissions marked “Optional” are on GTA Series Videos’ list of Chapter 1 optional missions. You can skip them, but they disappear once the story moves on. Jay Dunna calls Tourist Trap the final point of no return for the chapter.",
+  "steps": [
+    "Play the missions in the order below. Tap a timestamp to jump to that mission in the video.",
+    "Do the missions marked “Optional” when they appear. They are missable.",
+    "Make a manual save and finish your Chapter 1 missables before you start Tourist Trap.",
+    "Finishing Gone Fishing unlocks the “Just Like Paradise” trophy, and finishing the chapter unlocks “Paradise Lost”."
+  ],
+  "reward": "“Just Like Paradise” and “Paradise Lost” trophies",
+  "detail": "video",
+  "video": {
+    "id": "ubomimJd6eY"
+  },
+  "items": [
+    {
+      "name": "Prologue",
+      "time": "3:47",
+      "tipId": "mission-prologue"
+    },
+    {
+      "name": "Gone Fishing",
+      "time": "14:45",
+      "note": "Unlocks the “Just Like Paradise” trophy",
+      "tipId": "mission-gone-fishing"
+    },
+    {
+      "name": "Gear Up",
+      "time": "44:07",
+      "tipId": "mission-gear-up-pick-up-another-gun"
+    },
+    {
+      "name": "Just a Scratch",
+      "time": "50:07",
+      "tipId": "mission-just-a-scratch-fix-your-car"
+    },
+    {
+      "name": "Lab Fees",
+      "time": "54:12",
+      "tipId": "mission-lab-fees-collect-brians-rent"
+    },
+    {
+      "name": "Pipework",
+      "time": "1:01:13",
+      "tipId": "mission-pipework-collect-mandys-rent"
+    },
+    {
+      "name": "Unwanted Attention",
+      "time": "1:07:01",
+      "tipId": "mission-unwanted-attention-go-see-cal"
+    },
+    {
+      "name": "Hey Arnold!",
+      "time": "1:22:03",
+      "tipId": "mission-hey-arnold-meet-brian"
+    },
+    {
+      "name": "Island Dreams",
+      "time": "1:37:50",
+      "tipId": "mission-island-dreams-work-for-kenton"
+    },
+    {
+      "name": "Feng Shui",
+      "time": "1:54:50",
+      "tipId": "mission-feng-shui-meet-cal"
+    },
+    {
+      "name": "Optional Lucia Tasks",
+      "time": "2:10:15",
+      "note": "Optional (missable)"
+    },
+    {
+      "name": "Coming Home",
+      "time": "2:33:13",
+      "tipId": "mission-coming-home-lucias-release"
+    },
+    {
+      "name": "Buck Me",
+      "time": "3:16:10",
+      "tipId": "mission-buck-me-set-up-bank-account"
+    },
+    {
+      "name": "Clean Up After Donnie",
+      "time": "3:26:10",
+      "tipId": "mission-clean-up-after-donnie-donnies-drop"
+    },
+    {
+      "name": "Down to Earth",
+      "time": "3:34:04",
+      "note": "The first meditation becomes available after this mission",
+      "tipId": "mission-down-to-earth"
+    },
+    {
+      "name": "Clock Out",
+      "time": "3:51:29",
+      "note": "Optional (missable)",
+      "tipId": "mission-clock-out"
+    },
+    {
+      "name": "Clear Skies",
+      "time": "3:59:55",
+      "tipId": "mission-clear-skies-join-donnie-on-a-job"
+    },
+    {
+      "name": "Building a Life",
+      "time": "4:21:50",
+      "note": "Optional (missable)",
+      "tipId": "mission-building-a-life"
+    },
+    {
+      "name": "Day Release",
+      "time": "4:31:20",
+      "tipId": "mission-day-release-meet-mattia-kat"
+    },
+    {
+      "name": "Swamped",
+      "time": "4:56:51",
+      "tipId": "mission-swamped"
+    },
+    {
+      "name": "Don Gone",
+      "time": "5:18:55",
+      "tipId": "mission-don-gone-head-to-donnies-trailer"
+    },
+    {
+      "name": "Donnie’s Lost Drugs",
+      "time": "5:25:41",
+      "note": "Optional (missable)",
+      "tipId": "mission-donnies-lost-drugs"
+    },
+    {
+      "name": "Recalibration",
+      "time": "5:28:41",
+      "tipId": "mission-recalibration-talk-to-lucia"
+    },
+    {
+      "name": "Tourist Trap",
+      "time": "5:51:12",
+      "note": "Final point of no return for Chapter 1 (Jay Dunna)",
+      "tipId": "mission-tourist-trap-take-up-mattias-offer"
+    },
+    {
+      "name": "Home Sweet Home",
+      "time": "6:09:34",
+      "tipId": "mission-home-sweet-home"
+    },
+    {
+      "name": "Discharge Time",
+      "time": "6:15:58",
+      "note": "Last mission of the chapter",
+      "tipId": "mission-discharge-time"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Perfect Score",
+      "title": "GTA 6 Gameplay Walkthrough Full Chapter 1: Just Like Paradise (No Commentary)",
+      "url": "https://www.youtube.com/watch?v=ubomimJd6eY",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    },
+    {
+      "creator": "BeardBear",
+      "title": "GTA 6 - Chapter 1 FULL GAME Walkthrough (No Commentary Gameplay)",
+      "url": "https://www.youtube.com/watch?v=ou4vff0wxhM",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 - Chapter 1 - All Optional Missions (Missable) [PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=VitS3_-HmBQ",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    },
+    {
+      "creator": "Jay Dunna",
+      "title": "GTA 6 Chapter 1 COMPLETE WALKTHROUGH (All Missions & Missables)",
+      "url": "https://www.youtube.com/watch?v=dTXD4m4qomY",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    },
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 - All Meditation Spot Locations (Meditations) - Positive Mental Attitude Trophy / Achievement",
+      "url": "https://www.youtube.com/watch?v=uIQRGbXrQGM",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "tags": [
+    "chapter 1",
+    "just like paradise",
+    "mission list",
+    "walkthrough",
+    "story",
+    "jason",
+    "lucia",
+    "brian",
+    "donnie",
+    "tourist trap"
+  ],
+  "dateAdded": "2026-11-29"
+}

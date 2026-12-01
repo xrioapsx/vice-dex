@@ -1,0 +1,49 @@
+{
+  "id": "mission-mansion-thrax-steal-the-truffade-thrax",
+  "title": "Mansion Thrax (Steal the Truffade Thrax)",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Sneak into a Dalton Island club, steal a Truffade Thrax and get it to the garage via the ferry.",
+  "description": "Randy calls about a day after you complete Randy's Wish List and Dale Mamba. Reach Dalton Island by ferry, boat or helicopter.\n\nMen in black suits are the owner's security; if they spot you, security and police come after you, and police wait at the ferry dock on the way back. Knock out nearby ones first if you can.",
+  "steps": [
+    "Travel to Dalton Island and search the marked club area.",
+    "Find the Thrax in the parking lot on the western side, near the entrance arch reading SPA SPLENDIDO.",
+    "Knock out nearby security, then take the car.",
+    "Drive to the ferry on the north of the island; if spotted, ignore the roadblock and shooters.",
+    "Cross the city to the marked garage, losing any police first."
+  ],
+  "reward": "$31,510",
+  "location": "Vice Beach > Dalton Island",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "randy",
+    "thrax",
+    "dalton island",
+    "club",
+    "ferry",
+    "security",
+    "vice beach",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Mansion Thrax (Steal the Truffade Thrax) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-mansion-thrax-steal-the-truffade-thrax-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophygamers",
+      "title": "GTA 6 - Truffade Thrax - Mansion Thrax on Dalton Island - Extreme Rare Hyper Car Randy’s Wish List",
+      "url": "https://www.youtube.com/watch?v=KzrrEzAWBvE",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "KzrrEzAWBvE"
+  }
+}

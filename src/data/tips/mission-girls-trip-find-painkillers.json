@@ -1,0 +1,51 @@
+{
+  "id": "mission-girls-trip-find-painkillers",
+  "title": "Girl’s Trip (Find Painkillers)",
+  "category": "story",
+  "chapter": 2,
+  "order": 40,
+  "summary": "Track down real painkillers for Jason with Vicki’s help, ending with a car wash confrontation.",
+  "description": "Vicki gives this mission. You need to finish Overnight Charges and Just Moved In first; it shows as a pink search area at Starlet Motel.\n\nAt the car wash you face the Kolts gang. Choosing Defuse twice in a row earns professional reputation and avoids a fight. Provoke or attacking is the alternative. Vicki repays the $50 later via BuckMe.",
+  "steps": [
+    "Talk to Zach near your room, then knock on Room 10 and pay Vicki $50 for pills.",
+    "Take the pills to Jason; they turn out to be ordinary over-the-counter Zombix, so go back and press Vicki.",
+    "Ride with Vicki to Delights strip club in Port Gellhorn, follow her inside and then back to her car.",
+    "Visit Dunk’s trailer, then the boatyard; his friends say he is at the car wash.",
+    "At the car wash, choose Defuse twice with the Kolts, then raise the shutter door.",
+    "Chase Dunk to the farm where he crashes, then drive him home to his trailer.",
+    "Watch the cutscene; Dunk mentions his supplier, Doctor Bill, and the mission ends."
+  ],
+  "reward": "$50 via BuckMe (Vicki repays the pill money)",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "vicki",
+    "dunk",
+    "zach",
+    "kolts",
+    "painkillers",
+    "delights",
+    "car wash",
+    "port gellhorn"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Girl’s Trip (Find Painkillers) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-girls-trip-find-painkillers-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Girl’s Trip (Find Painkillers) - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=LrCH4W8bsgY",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "LrCH4W8bsgY"
+  }
+}

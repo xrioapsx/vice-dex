@@ -1,0 +1,49 @@
+{
+  "id": "mission-dealers-choice-go-see-drequan",
+  "title": "Dealer's Choice (Go See Dre'Quan)",
+  "category": "story",
+  "chapter": 3,
+  "order": 64,
+  "summary": "Help Dre'Quan pick up and sell a bag of product for Boobie, then drive him to Southside.",
+  "description": "Dre'Quan gives this mission after Welcome to Vice City. Boobie says Jason owes him a favor for the apartment, so Jason goes on a drug deal.\n\nYou can pick Cut or Pure product, but it has no lasting effect and you get no extra money either way. If you take Cut, the buyer notices, and you can offer it at half price to get the money and the product back. Settling the deal peacefully earns a Professional bonus.",
+  "steps": [
+    "Meet Dre'Quan in the studio at the Jack of Hearts, then follow him upstairs to Boobie.",
+    "Ride with Dre'Quan to the apartment and collect the product from Tyrone, choosing Cut or Pure.",
+    "Follow Dre'Quan through the park, where you can pass a football back to kids.",
+    "Drive to the deal spot just south, near the club, and hand the bag to the buyer.",
+    "Take the backpack with the money back after the product is tested.",
+    "When a man claims the bag is his, knock him out with melee and get in the car.",
+    "Drive Dre'Quan to a shop in Southside; a cutscene ends the mission about halfway."
+  ],
+  "reward": "$1,500 (for selling Pure product)",
+  "location": "Vice City > Crosstown",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dre'quan",
+    "tyrone",
+    "boobie",
+    "drug deal",
+    "crosstown",
+    "southside"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Dealer’s Choice (Go See Dre’Quan) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-dealers-choice-go-see-drequan-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #37 - Dealer's Choice (Chapter 3) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=NQqzjetNjoA",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "video": {
+    "id": "NQqzjetNjoA"
+  }
+}

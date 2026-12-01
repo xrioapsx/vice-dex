@@ -1,0 +1,86 @@
+{
+  "id": "missables-chapter-1-optional-missions",
+  "title": "Chapter 1 Optional Missions (Missable)",
+  "category": "missables",
+  "chapter": 1,
+  "summary": "Lucia’s errands and Brian’s side job in Chapter 1 that you lose once the story moves on.",
+  "description": "GTA Series Videos recorded every optional mission in Chapter 1, “Just Like Paradise”. Most are errands for Lucia, such as groceries, flowers and her clothes, plus a BuckMe savings task and one job for Brian. They disappear once you reach certain points in the story, but the creator says they are not needed for 100% completion.\n\nShirley’s two missions (Get Shirley’s Rum, Steal the Scooter) and Buy Lucia a Necklace are on the same list. They are covered in the 11 Missables and Shirley’s Secret Questline tips, so they’re left out here.",
+  "steps": [
+    "Do Lucia’s errands as they come up during Chapter 1.",
+    "Do the errands below before you start Tourist Trap. Tap a timestamp to see each one.",
+    "Do the BuckMe tasks too: Deposit Cash Into BuckMe and Save for the Future.",
+    "Do Donnie’s Lost Drugs for Brian before the chapter ends."
+  ],
+  "missable": true,
+  "missableBefore": "Before the end of Chapter 1",
+  "detail": "video",
+  "video": {
+    "id": "VitS3_-HmBQ"
+  },
+  "items": [
+    {
+      "name": "Pick Up Groceries",
+      "time": "10:50"
+    },
+    {
+      "name": "Buy Flowers",
+      "time": "14:09"
+    },
+    {
+      "name": "Get The Chop",
+      "time": "16:44"
+    },
+    {
+      "name": "Get Lucia's Clothes",
+      "time": "17:39"
+    },
+    {
+      "name": "Deposit Cash Into BuckMe",
+      "time": "21:55"
+    },
+    {
+      "name": "Save for the Future",
+      "time": "22:24"
+    },
+    {
+      "name": "Building a Life",
+      "time": "22:58"
+    },
+    {
+      "name": "Clock Out",
+      "time": "28:06"
+    },
+    {
+      "name": "Donnie's Lost Drugs",
+      "time": "30:15",
+      "note": "For Brian Heder"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 - Chapter 1 - All Optional Missions (Missable) [PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=VitS3_-HmBQ",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    },
+    {
+      "creator": "Perfect Score",
+      "title": "GTA 6 Gameplay Walkthrough Full Chapter 1: Just Like Paradise (No Commentary)",
+      "url": "https://www.youtube.com/watch?v=ubomimJd6eY",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "tags": [
+    "missable",
+    "chapter 1",
+    "optional missions",
+    "lucia",
+    "brian",
+    "buckme",
+    "groceries",
+    "flowers"
+  ],
+  "dateAdded": "2026-11-29"
+}

@@ -1,0 +1,47 @@
+{
+  "id": "mission-discharge-time",
+  "title": "Discharge Time",
+  "category": "story",
+  "chapter": 1,
+  "order": 35,
+  "summary": "Break Jason out of Vice City Hospital and fend off pursuers in an ambulance.",
+  "description": "This follows Home Sweet Home automatically, with Lucia arriving at the hospital. Dirty cops and masked men are there for the couple.\n\nThe mission ends the chapter: you wake in a motel, which starts Chapter 2 and leads into What's in the Bag?.",
+  "steps": [
+    "Go left and up the stairs, follow the pink line to Jason's room (203).",
+    "Wheel Jason out and shoot attackers as Jason.",
+    "When an enemy with a shotgun enters, take it and kill the reinforcements; recoil pushes the wheelchair.",
+    "After a gas canister blast, crawl to the gun until Lucia crashes an ambulance into the enemy.",
+    "In the ambulance, shoot the pursuing police vehicles."
+  ],
+  "reward": "None",
+  "location": "Vice City Hospital",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "lucia",
+    "jason",
+    "hospital",
+    "vice city",
+    "ambulance",
+    "chapter 2"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Discharge Time Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-discharge-time-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #22 - Discharge Time (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=dckQ56Ro5_0",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "dckQ56Ro5_0"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "mission-whats-in-the-bag",
+  "title": "What’s in the Bag?",
+  "category": "story",
+  "chapter": 2,
+  "order": 36,
+  "summary": "Wake up in the motel as Lucia and look through the bag taken from the locker.",
+  "description": "This opens Chapter 2 and starts right after Discharge Time, so you need to have finished Chapter 1. Lucia has hidden Jason at a motel while he recovers.\n\nIt is a very short scene-style mission. From here you can play Lucia in the open world.",
+  "steps": [
+    "Control Lucia in the motel room and look at the contents of the stolen bag.",
+    "Pick up the small statue of a woman and flip it over.",
+    "Read the note underneath.",
+    "Look at the hard drive; they have no computer to plug it into, which ends the mission."
+  ],
+  "reward": "Paradise Lost trophy/achievement; Lucia becomes playable in the open world",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "lucia",
+    "jason",
+    "motel",
+    "statue",
+    "hard drive",
+    "chapter 2"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 What’s in the Bag? Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-whats-in-the-bag-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #23 - What's in the Bag? (Chapter 2) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=YuS9EunFmrs",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    }
+  ],
+  "video": {
+    "id": "YuS9EunFmrs"
+  }
+}

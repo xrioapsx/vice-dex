@@ -1,0 +1,47 @@
+{
+  "id": "mission-race-against-yago",
+  "title": "Race Against Yago",
+  "category": "story",
+  "chapter": 3,
+  "order": 86,
+  "optional": true,
+  "summary": "Race Yago in the Freeway Run.",
+  "description": "Jason only. After Bumper to Bumper, Yago messages you after several in-game days and the quest shows as a pink optional mission in Vice City. It has a Limited Time hourglass icon, so do it promptly.\n\nFirst place pays $3800.",
+  "steps": [
+    "Talk to Santiago at the race meetup.",
+    "Pick the second race, Freeway Run.",
+    "Rent a car and finish the race."
+  ],
+  "reward": "Varies by placement ($3800 for 1st)",
+  "location": "Vice City",
+  "character": "Jason",
+  "missable": true,
+  "missableBefore": "Doing it soon after Yago's message arrives (it is time-limited)",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "yago",
+    "santiago",
+    "freeway run",
+    "street race",
+    "limited time"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Race Against Yago Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-race-against-yago-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "VIStation",
+      "title": "GTA 6 - Chapter 3: Yago Side Mission \"Race Against Yago\" Walkthrough  Freeway Run) | No Commentary",
+      "url": "https://www.youtube.com/watch?v=0YiSdRsdkU8",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "video": {
+    "id": "0YiSdRsdkU8"
+  }
+}

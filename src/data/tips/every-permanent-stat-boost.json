@@ -1,0 +1,183 @@
+{
+  "id": "every-permanent-stat-boost",
+  "title": "Every Permanent Stat Boost (Health, Stamina & Focus)",
+  "category": "side",
+  "region": "All regions",
+  "summary": "A checklist of every confirmed way to permanently raise max health, stamina and focus, ranked by how much they give.",
+  "description": "GTA VI hides a lot of permanent stat boosts in side quests, secrets and random events. This checklist collects every one we could confirm from at least two creators. The percentages come from Obsidian VI Guides, who measured the bars on Jason before and after each one, so treat them as a rough guide.\n\nMost boosts only go to the character who earns them, so decide who you want to power up first. The Fountain of Youth in Capri is not on this list: guides agree its buff is only temporary.",
+  "steps": [
+    "Start with the alien abduction. It is the only boost that raises all three stats.",
+    "For health, raid the Mill Station Radar Base for the Experimental Drug and beat Satan in the Circles of Hell.",
+    "For focus, do every meditation spot, Project Rumba and the iguana shooting contest. Do Shirley’s questline before Chapter 1 ends.",
+    "For stamina, do the mushroom trip, the Final Flush and eat Kyle’s strawberry.",
+    "Keep training at the gym. Higher Strength also raises max health."
+  ],
+  "reward": "Higher max health, stamina and focus for the rest of the game",
+  "detail": "video",
+  "video": {
+    "id": "Tkwig4hWCIs"
+  },
+  "items": [
+    {
+      "group": "Health",
+      "name": "Experimental Drug, Mill Station Radar Base",
+      "note": "About +14% max health. In the corner room of the underground lab (Grassrivers)."
+    },
+    {
+      "group": "Health",
+      "name": "Defeat Satan (Circles of Hell)",
+      "note": "About +6% max health. Northern Port Gellhorn, midnight to 4 AM, from Chapter 2."
+    },
+    {
+      "group": "Health",
+      "name": "Gym Strength training",
+      "note": "Each Strength level raises max health. Keep up your workout windows or it slowly drops."
+    },
+    {
+      "group": "Focus",
+      "name": "All meditations, ending with Ascent Mountain",
+      "note": "About +14% max focus. Each meditation raises Focus; do them with both characters."
+    },
+    {
+      "group": "Focus",
+      "name": "Project Rumba (President Russo’s bunker)",
+      "note": "About +6% max focus. Also gives the Brainwasher 1922 pistol."
+    },
+    {
+      "group": "Focus",
+      "name": "Iguana shooting contest (Ecologists random event)",
+      "note": "About +4% max focus. A random event in the woods; win the bet."
+    },
+    {
+      "group": "Focus",
+      "name": "Shirley’s secret questline",
+      "note": "Missable: Chapter 1 only."
+    },
+    {
+      "group": "All three",
+      "name": "Alien abduction easter egg",
+      "note": "About +8% health, +7% stamina, +7% focus. From Chapter 2, Starlet Motel at night."
+    },
+    {
+      "group": "Stamina",
+      "name": "Mushroom trip (Lake Tallaloko container)",
+      "note": "About +7% max stamina, plus a tattoo."
+    },
+    {
+      "group": "Stamina",
+      "name": "The Final Flush (Dr. Merle)",
+      "note": "About +4% max stamina."
+    },
+    {
+      "group": "Stamina",
+      "name": "Kyle’s mutated strawberry",
+      "note": "About +4% max stamina. Eat the first one he offers."
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Obsidian VI Guides",
+      "title": "EVERY Permanent Stat Boost in GTA 6 (RANKED)",
+      "url": "https://www.youtube.com/watch?v=QgRyyFOIHlE",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    },
+    {
+      "creator": "Hazard",
+      "title": "GTA 6 - How to PERMANENTLY Upgrade ALL Your Stats!",
+      "url": "https://www.youtube.com/watch?v=Tkwig4hWCIs",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "rotar",
+      "title": "Get Permanent Stat Boosts in GTA 6",
+      "url": "https://www.youtube.com/watch?v=GGObv0LxSLo",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "PhillyBeatzGames",
+      "title": "Side Quests You SKIPPED in GTA 6 (And Shouldn’t Have)",
+      "url": "https://www.youtube.com/watch?v=vjp9QbLZFuE",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    },
+    {
+      "creator": "Maxemilio Gaming",
+      "title": "GTA 6 – Mill Station Radar Base Guide | ALL Valuables & Health Buff Location (Experimental Drugs)",
+      "url": "https://www.youtube.com/watch?v=pLGm-TSALdA",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    },
+    {
+      "creator": "D3VASTATOR",
+      "title": "GTA 6 Mill Station Radar Base: Permanent Max Health and the Hostile Super400",
+      "url": "https://www.youtube.com/watch?v=K7IScnIiOQ0",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    },
+    {
+      "creator": "Lee Prophet",
+      "title": "GTA VI — Project Rumba: The Secret Brainwashing Mission 🔥",
+      "url": "https://www.youtube.com/watch?v=4Ya_hckqvOI",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Getaway Brief",
+      "title": "GTA 6 Rednecks Bet You $250 on an Iguana Shooting Contest",
+      "url": "https://www.youtube.com/watch?v=960ymx62nmE",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "MasJ",
+      "title": "GTA 6 Has 18 Meditations — One Is Missable",
+      "url": "https://www.youtube.com/watch?v=4mOFOQSgYiA",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "GTA VI DAILY",
+      "title": "GTA 6: Work Out Like This and Jason Gets Bigger (+Max Health) 💪",
+      "url": "https://www.youtube.com/watch?v=XfzdOtajFyQ",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Arekkz Gaming",
+      "title": "GTA 6 - 11 Missable Items, Weapons, Quests & Cars You NEED to Get! (Chapters 1-3)",
+      "url": "https://www.youtube.com/watch?v=XnE5QzxPlkQ",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    },
+    {
+      "creator": "Koalageddon",
+      "title": "GTA 6 Has a Real Fountain of Youth",
+      "url": "https://www.youtube.com/watch?v=xWLivfDo7r0",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "tags": [
+    "stat boost",
+    "permanent",
+    "health",
+    "stamina",
+    "focus",
+    "alien",
+    "satan",
+    "mill station",
+    "experimental drug",
+    "meditation",
+    "project rumba",
+    "iguana",
+    "shirley",
+    "mushroom",
+    "final flush",
+    "kyle",
+    "gym"
+  ],
+  "dateAdded": "2026-11-29"
+}

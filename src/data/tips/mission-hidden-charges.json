@@ -1,0 +1,49 @@
+{
+  "id": "mission-hidden-charges",
+  "title": "Hidden Charges (Meet at the Planning Room / Prepping the Explosives)",
+  "category": "story",
+  "chapter": 3,
+  "order": 97,
+  "summary": "Plant explosives on three cell towers in Vice City to prepare for the bank heist.",
+  "description": "After Company Property the mission shows as Prepping the Explosives. Once you have done most other missions including Cooties, Karim calls you to the planning room. You also tell Raul about Tomas and the hard drive here.\n\nYou have up to 3 charges depending on how much cargo you kept in Company Property. Fewer charges mean less time during the heist.",
+  "steps": [
+    "Talk to Karim and Raul, then take the van and drive to the marked downtown garage.",
+    "Plant the East Cell Tower charge (directly above the van): use the west building's elevator, climb to the helipad and cross the walkway to the tower roof.",
+    "Plant at the South Cell Tower: take the elevator past the pool and climb the roof ladder.",
+    "Plant at the West Cell Tower via the north building's door (workers will report you), the elevator on the left, then the ladder opposite the grey tower.",
+    "Parachute off (a box on the roof has one) and leave the police search area."
+  ],
+  "reward": "A longer time limit in The Cartel Heist, depending on how many bombs are planted",
+  "location": "Vice City > Stockyard",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "karim",
+    "raul",
+    "explosives",
+    "cell towers",
+    "van",
+    "downtown",
+    "parachute",
+    "planning room"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Hidden Charges Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-hidden-charges-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "FP Good Game",
+      "title": "GTA 6 Chapter 3: The Cartel Heist - Hidden Charges Walkthrough",
+      "url": "https://www.youtube.com/watch?v=gmCBLaCY0vY",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "gmCBLaCY0vY"
+  }
+}

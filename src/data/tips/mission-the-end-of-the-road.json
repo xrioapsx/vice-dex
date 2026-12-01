@@ -1,0 +1,53 @@
+{
+  "id": "mission-the-end-of-the-road",
+  "title": "The End of the Road",
+  "category": "story",
+  "chapter": 5,
+  "order": 149,
+  "summary": "Assault Giorgio's penthouse to retrieve the hard drive, then make the final choice that sets the ending.",
+  "description": "This is the final main mission and starts automatically after Protective Custody. Jason and Lucia attack Giorgio's penthouse to recover the hard drive. At Brian's hangar, take any weapons you like and be sure to pick up body armor and explosives.\n\nAt the end you make the final choice. \"Swim for It\" (good ending): Jason tricks Lucia into jumping off the bridge, she takes the plea deal and Jason goes to prison; both survive and the credits show Tommy with Lucia. \"No Surrender\" (bad ending): they drive through the police barricade and are shot dead in their car; the credits show Tommy alone.",
+  "steps": [
+    "Pick weapons, body armor and explosives at Brian's hangar, then leave the pink area.",
+    "As Lucia on the turret, shoot enemies on the balconies, then as Jason fight to Giorgio's office and use the desk to plug in Cal's equipment.",
+    "Shoot the enemy helicopter as Lucia, then cover Jason from the enemies approaching.",
+    "Return to the office as Jason by climbing the collapsed floor and going around the elevators, and pick up the hard drive.",
+    "As Lucia, run to the end of the crane and jump into the penthouse when it falls.",
+    "As Jason, go down the elevator shaft to the garage, clear enemies and free Lucia from the rubble.",
+    "Cross the garage with both characters and climb into the blue car; hold accelerate around the building, then shoot the two enemies in the helicopter after the jump.",
+    "Take the construction site elevator, then drive to Cal's house and south to Fleming Key.",
+    "Make the final choice when the car stops."
+  ],
+  "reward": "100% Checklist unlocked + You Gott Know When to Get Off trophy/achievement",
+  "location": "Mariana County > Key Lento",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "ending",
+    "giorgio",
+    "hard drive",
+    "penthouse",
+    "swim for it",
+    "no surrender",
+    "cal",
+    "tommy"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 The End of the Road Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-end-of-the-road-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Boss Fight Database",
+      "title": "GTA 6 - Last Mission: The End of the Road Walkthrough Gameplay (4K PS5 PRO)",
+      "url": "https://www.youtube.com/watch?v=qHoSGF92Kvs",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "qHoSGF92Kvs"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "missables-chapter-1-extras",
+  "title": "Chapter 1 Missable Extras: Books, Cigars and Meditation",
+  "category": "missables",
+  "chapter": 1,
+  "summary": "Five books in Jason’s house, cigars in Pipework, Lucia’s meditation and Cal’s missable content, all in Chapter 1.",
+  "description": "Jay Dunna’s Chapter 1 walkthrough flags some small missables that the bigger missables lists don’t cover: five books in Jason’s house, cigars during Mandy’s mission Pipework, a meditation with Lucia, and missable content at the Rusty Anchor with Cal.\n\nAbout the meditation: the first one is available after Down to Earth. Some guides worried that skipping it locks you out of the “Positive Mental Attitude” trophy. PowerPyx says a meditation marker appears later in Chapter 2 in Kelly County if you miss it, so the trophy isn’t lost. Doing it in Chapter 1 is still the easy option.",
+  "steps": [
+    "Pick up all five books in Jason’s house. The video shows where they are.",
+    "Grab the cigars during Pipework.",
+    "After Down to Earth, accept the meditation with Lucia.",
+    "Do Cal’s missable content at the Rusty Anchor before Tourist Trap."
+  ],
+  "missable": true,
+  "missableBefore": "Before the end of Chapter 1",
+  "detail": "video",
+  "video": {
+    "id": "dTXD4m4qomY"
+  },
+  "items": [
+    {
+      "name": "5 books in Jason’s house",
+      "time": "2:25"
+    },
+    {
+      "name": "Cigars (Pipework)",
+      "time": "3:05"
+    },
+    {
+      "name": "Meditation with Lucia",
+      "time": "10:29",
+      "note": "Not missable for the trophy, says PowerPyx: a backup spot appears in Chapter 2"
+    },
+    {
+      "name": "Rusty Anchor & Cal’s missable content",
+      "time": "15:53"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Jay Dunna",
+      "title": "GTA 6 Chapter 1 COMPLETE WALKTHROUGH (All Missions & Missables)",
+      "url": "https://www.youtube.com/watch?v=dTXD4m4qomY",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    },
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 - All Meditation Spot Locations (Meditations) - Positive Mental Attitude Trophy / Achievement",
+      "url": "https://www.youtube.com/watch?v=uIQRGbXrQGM",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Vice City Decoded",
+      "title": "GTA 6: The Only Meditation You Can Miss Forever",
+      "url": "https://www.youtube.com/watch?v=Rqr_RgiT1E0",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "tags": [
+    "missable",
+    "chapter 1",
+    "books",
+    "cigars",
+    "meditation",
+    "lucia",
+    "cal",
+    "rusty anchor",
+    "positive mental attitude"
+  ],
+  "dateAdded": "2026-11-29"
+}

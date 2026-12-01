@@ -1,0 +1,49 @@
+{
+  "id": "mission-doggie-bag-meet-vinny",
+  "title": "Doggie Bag (Meet Vinny)",
+  "category": "story",
+  "chapter": 5,
+  "order": 143,
+  "summary": "Sneak aboard a cruise ship as Lucia, drug the coast guard's sniffer dog Rocco and escape by helicopter.",
+  "description": "Talk to Vinny on the balcony by the pool to start, after finishing Taking Liberties. The crew needs Rocco, the coast guard's top drug dog, for the next operation.\n\nYou play as Lucia with a silenced gun that fires non-lethal ammunition, so headshots knock guards out instead of killing them.",
+  "steps": [
+    "Enter the open garage, take the left hallway and use the Snap Gun on the blue Storage door.",
+    "Knock out the worker in the next room, then wait for guards to leave the bridge and walk into the ship.",
+    "Follow the path to the upper deck and take the elevator to the top deck.",
+    "Head southeast outside, using the lower stairs to stay away from guards, until you see Rocco near the pool.",
+    "Wait for Rocco to come close, focus on him and feed him the drugged biscuit.",
+    "Pick him up once he falls asleep and carry him to the landing zone at the far southeast end.",
+    "Get in the helicopter to escape."
+  ],
+  "reward": "None",
+  "location": "Vice City > Tequesta Retreat",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "vinny",
+    "rocco",
+    "lucia",
+    "cruise ship",
+    "stealth",
+    "dog"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Doggie Bag (Meet Vinny) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-doggie-bag-meet-vinny-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ConCon",
+      "title": "How to Find Rocco in the \"Doggie Bag\" Mission (Stealth) ► GTA 6",
+      "url": "https://www.youtube.com/watch?v=J1gXoKFsJEI",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "video": {
+    "id": "J1gXoKFsJEI"
+  }
+}

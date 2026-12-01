@@ -1,0 +1,51 @@
+{
+  "id": "mission-slam-dunk",
+  "title": "Slam Dunk (Find Painkillers)",
+  "category": "story",
+  "chapter": 2,
+  "order": 49,
+  "summary": "Help Dunk get real painkillers from Dr. Bill and the Kolts gang, which turns into a shootout.",
+  "description": "Dunk gives this mission. Finish the other Chapter 2 main missions and wait for Dunk to call twice; it is then marked at his trailer in Port Gellhorn.\n\nThe next day Dunk pays you via BuckMe and marks two robbery locations on the map. Looting Bill’s body is optional and gives about $1000.",
+  "steps": [
+    "Follow Dunk behind a dumpster and wait for Dr. Bill at the convenience store; Dunk then forces him into the car.",
+    "Drive to the docks where the Kolts wait, and follow the man walking ahead of your car through the gate.",
+    "When the Kolts open fire, reverse out and escape the compound, then lose them.",
+    "Bill runs off and knocks himself out; pick him up and he goes in the trunk.",
+    "Drive to the meeting spot at the airstrip south-west of Port Gellhorn.",
+    "The Kolts shoot Bill and then you: kill them all, including those in buildings, using cover and Zombix to heal.",
+    "Enter the central main building to find Dunk with the pills, then drive him back to his trailer."
+  ],
+  "reward": "Painkillers for Jason, Dunk unlocked as a fence, $1700 via BuckMe next day (plus about $1000 from Bill’s body, optional)",
+  "location": "Kelly County > Port Gellhorn > Dunk’s Trailer",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dunk",
+    "dr bill",
+    "kolts",
+    "painkillers",
+    "docks",
+    "airstrip",
+    "fence",
+    "shootout"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Slam Dunk Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-slam-dunk-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #29 - Slam Dunk (Chapter 2) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=sad_2h4bqTU",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "video": {
+    "id": "sad_2h4bqTU"
+  }
+}

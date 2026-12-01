@@ -1,0 +1,53 @@
+{
+  "id": "mission-randys-wish-list-car-locations",
+  "title": "Randy's Wish List",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Steal 16 high-end cars on Randy's wish list and deliver each to his showroom.",
+  "description": "Randy introduces the list after the Chapter 3 main mission Clonin' Keys, Makin' Gs, whose delivery of the first car (Granforma Zorrusso) unlocks the Key Cloner. Track the list under Map > Robberies > Randy's Wish List. Randy hands out locations one at a time, but you can take these cars from fixed open-world spots without waiting; most also roam around Ocean Beach.\n\nThe cars usually carry Advanced Trackers, so deliver quickly to avoid police. Payout drops with damage and rises for good condition; the gas station directly north of the showroom can repair cars first. The note spells one car both Jagular and Jugular.",
+  "steps": [
+    "Pegassi Vitello ($17,150): right-side garage of a mansion on the southeastern tip of Waning Sands.",
+    "Pegassi Infernus ($15,600): 7th floor of the Crosstown police-lockup car park; use door code 5270 on the south stairwell.",
+    "Bayside dealership west of Dynamix Fitness: Windsor Drop ($7,100), Paragon ($14,755), Jubilee ($15,650), Itali RSX ($16,600) inside, Dubstas ($5,650) outside on the left.",
+    "Southside hexagonal showrooms (northeast corner): Toros ($13,250, reload the save if missing), Growlers ($12,100), Banshee ($3,150, also unlocks the Capitol Offense trophy).",
+    "Vespucci Island: Tempesta ($16,300) four houses north of the central road; Furia ($20,200) two north, in a driveway shared with a Jubilee.",
+    "Casanova Island: Baller ST-D ($20,200) in a driveway two north of the central road.",
+    "Belville: Jugular ($9,650) in a locked garage north of Peewees.",
+    "Capri: Gauntlet Hellfire ($9,200) in a hotel's covered parking, southwest of Hair by Clair."
+  ],
+  "reward": "Dependent on vehicle + condition bonus",
+  "location": "Vice City > Balsero",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "randy",
+    "cars",
+    "wish list",
+    "balsero",
+    "delivery",
+    "key cloner",
+    "vehicles",
+    "trophy",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Randy’s Wish List Car Locations Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-randys-wish-list-car-locations-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Kibbles Gaming",
+      "title": "GTA 6 Pegassi Tempesta Location Guide, Steal Car From Tallaloko Resort Randy's Wish list Walkthrough",
+      "url": "https://www.youtube.com/watch?v=PnZXBWO9lDA",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "video": {
+    "id": "PnZXBWO9lDA"
+  }
+}

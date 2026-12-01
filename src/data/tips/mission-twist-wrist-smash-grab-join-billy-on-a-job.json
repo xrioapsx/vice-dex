@@ -1,0 +1,50 @@
+{
+  "id": "mission-twist-wrist-smash-grab-join-billy-on-a-job",
+  "title": "Twist Wrist, Smash, Grab (Join Billy on a Job)",
+  "category": "story",
+  "chapter": 2,
+  "order": 55,
+  "optional": true,
+  "summary": "Ride with Billy’s crew to stop an armored truck, blow its doors and grab the cash.",
+  "description": "Billy gives this optional mission. Finish Thrillbillies and wait a few in-game hours for his text, which marks the start in Port Gellhorn. Interact with the bench there and Billy arrives.\n\nThe Highwayman Sanchez bike is great for off-road stunt jumps, so park it in a garage and register it with Moses to keep it.",
+  "steps": [
+    "Interact with the bench at the start, then get on the Highwayman Sanchez dirt bike Billy brings.",
+    "Follow Billy until the cutscene showing the armored truck.",
+    "Chase the truck with the crew; it crashes into a tree by itself, so just keep driving.",
+    "Plant an explosive on the rear doors and detonate it.",
+    "Deal with the security guard however you like, or ignore him.",
+    "Grab the bag behind the truck, get on your bike and follow Billy up the mountain to finish."
+  ],
+  "reward": "$2000",
+  "location": "Kelly County > Port Gellhorn",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "billy",
+    "armored truck",
+    "dirt bike",
+    "bomb",
+    "sanchez",
+    "stunt jump",
+    "bench"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Twist Wrist, Smash, Grab (Join Billy on a Job) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-twist-wrist-smash-grab-join-billy-on-a-job-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #34 - Twist Wrist, Smash, Grab (Chapter 2) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=3Lgp-3jKklQ",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "3Lgp-3jKklQ"
+  }
+}

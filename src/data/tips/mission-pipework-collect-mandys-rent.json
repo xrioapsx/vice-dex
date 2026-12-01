@@ -1,0 +1,47 @@
+{
+  "id": "mission-pipework-collect-mandys-rent",
+  "title": "Pipework (Collect Mandy’s Rent)",
+  "category": "story",
+  "chapter": 1,
+  "order": 7,
+  "summary": "Fix Mandy's sink to settle her rent, and grab the cigar she tosses out.",
+  "description": "Brian and Mandy give this one. It needs the four earlier Chapter 1 missions done: Gear Up, Lab Fees, Just a Scratch and Unwanted Attention. Talk to Mandy outside her house.\n\nMandy's talk can be skipped or heard out, but the result is the same: Jason refuses her advances and she throws the cigar into the street. Pick it up on the way out to get the reward.",
+  "steps": [
+    "Talk to Mandy outside her house.",
+    "Follow her inside.",
+    "Pick up the plunger from the bathroom floor across from the bedroom.",
+    "Go to the kitchen sink, use the plunger, then the wrench on the pipe.",
+    "Leave the house and pick up the cigar from the street."
+  ],
+  "reward": "Macizo Cigar (pick up from the street)",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "mandy",
+    "brian",
+    "plunger",
+    "cigar",
+    "rent"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Pipework (Collect Mandy’s Rent) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-pipework-collect-mandys-rent-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #7 - Pipework (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=gyGEkYIcpYY",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "gyGEkYIcpYY"
+  }
+}

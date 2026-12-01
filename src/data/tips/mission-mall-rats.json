@@ -1,0 +1,48 @@
+{
+  "id": "mission-mall-rats",
+  "title": "Mall Rats",
+  "category": "story",
+  "chapter": 3,
+  "order": 94,
+  "optional": true,
+  "summary": "Ride dirt bikes with Billy's crew to rob a jewelry store in a mall and escape in a van.",
+  "description": "Billy's third quest. Finish Thrillbillies and Twist Wrist, Smash, Grab first; Billy then reaches out after a very long delay during Chapter 3 and marks the job in Ocean Beach, behind the Malibu. It can only be started solo, not with your partner.\n\nGoing in well armed is advised.",
+  "steps": [
+    "Meet Billy in Ocean Beach and follow his crew on dirt bikes through a parking garage and the mall to the jewelry store.",
+    "Park the bike, go inside, smash the display cases and loot the back safe, using an explosive or waiting for Billy to get the code from staff.",
+    "Escape the mall by bike, staying close to Billy while the cops chase you.",
+    "Drive your bike into the back of the van; a cutscene follows and Billy drops you off and pays you."
+  ],
+  "reward": "$12,000",
+  "location": "Vice City > Ocean Beach (behind the Malibu)",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "billy",
+    "jewelry store",
+    "dirt bike",
+    "mall",
+    "ocean beach",
+    "solo",
+    "van"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Mall Rats Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-mall-rats-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA 6 Mission Guides",
+      "title": "GTA 6 Mall Rats Walkthrough — Mall Robbery and Dirt Bike Getaway",
+      "url": "https://www.youtube.com/watch?v=zaVXizvH6-o",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "video": {
+    "id": "zaVXizvH6-o"
+  }
+}

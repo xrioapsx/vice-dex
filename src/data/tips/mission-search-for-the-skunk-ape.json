@@ -1,0 +1,51 @@
+{
+  "id": "mission-search-for-the-skunk-ape",
+  "title": "Search for the Skunk Ape",
+  "category": "side",
+  "chapter": 1,
+  "summary": "Follow Kirk's drone through the swamp at night to search for Mr. Mangrove.",
+  "description": "Kirk gives this quest. Read one of his skunk ape flyers (the note says one is in Hamlet at Skeeter's bar), which adds him as a phone contact, then call him to mark the quest in the Mariana County swamps. It can only be started at night; sleeping in your bed advances time.\n\nThis is the first quest in the Kirk questline, followed by Search for Tree Effigies and Help Kirk Find Mr. Mangrove.",
+  "steps": [
+    "Read a Skunk Ape flyer and call Kirk from your contacts.",
+    "Go to the marker in the swamps at night and meet Kirk at his truck.",
+    "Follow Kirk and the drone through the woods; use the flashlight from the weapon wheel's bottom right slot.",
+    "At the nesting site, talk to Kirk; then check the feeding site at the center of the search circle and the claw marks on the tree slightly east.",
+    "Chase Mr. Mangrove when Kirk spots him.",
+    "Inspect the effigy on the tree at the woods' edge, then run back to Kirk's truck.",
+    "The boar rams you near the truck, Kirk rescues you and pays $1000."
+  ],
+  "reward": "$1000",
+  "location": "Any Skunk Ape flyer",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "kirk",
+    "skunk ape",
+    "mr mangrove",
+    "swamp",
+    "night",
+    "hamlet",
+    "flyer",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Search for the Skunk Ape Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-search-for-the-skunk-ape-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - Search for the Skunk Ape FULL QUEST",
+      "url": "https://www.youtube.com/watch?v=QLdvdiFAd70",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "QLdvdiFAd70"
+  }
+}

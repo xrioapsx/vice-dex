@@ -1,0 +1,52 @@
+{
+  "id": "mission-credit-check-meet-rauls-crew",
+  "title": "Credit Check (Meet Raul's Crew)",
+  "category": "story",
+  "chapter": 3,
+  "order": 82,
+  "summary": "Meet Raul's crew, then rob three Fleeca banks as practice for a bigger job.",
+  "description": "Raul calls after Crosstown Traffic. Play as both characters and go to the marked spot near the Vice Vinyl mod shop; use the wall intercom.\n\nThe Dye Pack Jammer you pick up lets you steal Marked Bills from banks and payday loan places. Bank Jobs, Big Bank Jobs and Payday Loans then show as robbery targets on the map. Threaten guards first at every bank.",
+  "steps": [
+    "Talk to Andrea upstairs and pick a mask set, then talk to Karim and take the Dye Pack Jammer (Stick Bombs are on the desk to his right). Equip a mask before each robbery.",
+    "Take Felipe's car to Fleeca - Washington Beach. Threaten the guards, then loot the 4 marked drawers behind the counters.",
+    "At the second bank (called Fleeca - Ocean Beach), tell your partner to wait in the car and go in alone.",
+    "Go through the back door (Snap Gun or break it), threaten the teller for the safe code, take cash, plant an explosive on the door, and open the small safe by code or explosive.",
+    "At the third bank, threaten the guards again, loot all 4 marked drawers, and leave when the alarm sounds rather than crack the safe.",
+    "Use the split-up prompt to divide police attention and lose the cops.",
+    "Return to the Bayside apartment and answer the door."
+  ],
+  "reward": "$6,000; Dye Pack Jammer (steal Marked Bills); Bank Jobs, Big Bank Jobs and Payday Loans marked as robbery targets on the map",
+  "location": "Vice City > Crosstown",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "raul",
+    "andrea",
+    "karim",
+    "felipe",
+    "fleeca",
+    "bank robbery",
+    "dye pack jammer",
+    "masks",
+    "stockyard"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Credit Check (Meet Raul’s Crew) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-credit-check-meet-rauls-crew-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GosuNoob",
+      "title": "GTA 6 Fleeca Bank Safe Codes - Credit Check Mission",
+      "url": "https://www.youtube.com/watch?v=qTJ9s-QtCZs",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "qTJ9s-QtCZs"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mission-hey-arnold-meet-brian",
+  "title": "Hey Arnold! (Meet Brian)",
+  "category": "story",
+  "chapter": 1,
+  "order": 10,
+  "summary": "Track down Brian's ghosting broker Arnold, chase him, and decide his fate.",
+  "description": "Finish Pipework, wait a few minutes, and Brian calls to mark this mission. Talk to Brian at the pool bar in south Key Lento.\n\nAt the end you can kill Arnold or let him go. Either way he leaves the game for good, and Brian is satisfied.",
+  "steps": [
+    "Talk to Brian at the pool bar and get in his car.",
+    "Drive to the liquor store to pick up Cal.",
+    "Head to the pink area in Maroon Key; Arnold is in front of a small building on the first left after entering Key Lento.",
+    "After the meeting turns into a shootout, chase Arnold's car; shoot at motorcycle henchmen as you go.",
+    "Catch him on foot at the docks.",
+    "Choose to kill Arnold or let him swim away."
+  ],
+  "reward": "None",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "brian",
+    "cal",
+    "arnold",
+    "car chase",
+    "stunt jump"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Hey Arnold! (Meet Brian) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-hey-arnold-meet-brian-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #8 - Hey Arnold! (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=eFMv_LH_k8M",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "eFMv_LH_k8M"
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": "whistler-street-racing-cars",
+  "title": "Hidden Street Racing Cars at Whistler Motorsport",
+  "category": "vehicles",
+  "location": "Whistler Motorsport racetrack, south of Port Gellhorn",
+  "summary": "A racetrack south of Port Gellhorn hides custom drag cars, a drift-spec Annis Elegy and more in its garages and a shipping container.",
+  "description": "The Whistler Motorsport racetrack, south of Port Gellhorn, hides several custom street racing cars. CovertMF shows the drift-spec Annis Elegy, the Darkling Dominator, the ’77 Imponte Phoenix, the Blue Drake Penumbra and custom drag cars, spread across the garages and a hidden shipping container.\n\nKeeping them depends on story progress. You can register untracked cars after you meet Moses in Chapter 2. The Elegy and Darkling have standard trackers, and the Penumbra needs the Cut-Off Tool from Chapter 3.",
+  "steps": [
+    "Drive to the Whistler Motorsport racetrack, south of Port Gellhorn.",
+    "Check the garages and the hidden shipping container shown in the video.",
+    "Scan each car with WAiNK to see its tracker.",
+    "Register untracked cars with Moses (from Chapter 2). The Elegy and Darkling have standard trackers.",
+    "Come back for the Blue Drake Penumbra once you have the Cut-Off Tool in Chapter 3."
+  ],
+  "detail": "video",
+  "video": {
+    "id": "18PWqFgCQ4U"
+  },
+  "items": [
+    {
+      "name": "Annis Elegy (drift spec)",
+      "note": "Standard tracker"
+    },
+    {
+      "name": "Darkling Dominator",
+      "note": "Standard tracker"
+    },
+    {
+      "name": "’77 Imponte Phoenix"
+    },
+    {
+      "name": "Blue Drake Penumbra",
+      "note": "Needs the Cut-Off Tool (Chapter 3)"
+    },
+    {
+      "name": "Custom drag cars"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "CovertMF",
+      "title": "GTA 6 - SECRET Street Racing Car Locations! (Custom 'Standout' Cars)",
+      "url": "https://www.youtube.com/watch?v=18PWqFgCQ4U",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "tags": [
+    "street racer",
+    "whistler motorsport",
+    "racetrack",
+    "port gellhorn",
+    "elegy",
+    "dominator",
+    "phoenix",
+    "penumbra",
+    "drift",
+    "standout"
+  ],
+  "dateAdded": "2026-11-29"
+}

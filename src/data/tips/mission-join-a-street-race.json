@@ -1,0 +1,45 @@
+{
+  "id": "mission-join-a-street-race",
+  "title": "Join a Street Race",
+  "category": "story",
+  "chapter": 3,
+  "order": 68,
+  "optional": true,
+  "summary": "Rent a car and finish your first street race with the Hit 'n' Run VC racers in Salton.",
+  "description": "Manuel texts you shortly after Dealer's Choice and adds you to a group chat with Yago, which marks the race on the map. It serves as an introduction to street races.\n\nYago talks to you after the race and unlocks three follow-up quests that count toward Strangers & Freaks.",
+  "steps": [
+    "Rent one of the 3 cars for $600-$900. The priciest has the best stats.",
+    "Finish the race. First place pays $3,000.",
+    "Talk to Yago afterwards to unlock Bumper to Bumper, Race Against Yago and Brother to Brother."
+  ],
+  "reward": "Varies by placement ($3,000 for 1st)",
+  "location": "Salton",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "street race",
+    "yago",
+    "manuel",
+    "salton",
+    "racing"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Join a Street Race Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-join-a-street-race-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ZaFrostPet",
+      "title": "Join a Street Race QUEST GUIDE GTA 6",
+      "url": "https://www.youtube.com/watch?v=fqXlb3BScAY",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    }
+  ],
+  "video": {
+    "id": "fqXlb3BScAY"
+  }
+}

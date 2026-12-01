@@ -1,0 +1,48 @@
+{
+  "id": "mission-clean-up-after-donnie-donnies-drop",
+  "title": "Clean Up After Donnie (Donnie’s Drop)",
+  "category": "story",
+  "chapter": 1,
+  "order": 19,
+  "summary": "Track down a lost cocaine package in Hamlet and deliver it to Donnie's trailer.",
+  "description": "Donnie calls the morning after Coming Home and marks the mission in the swamps in south-west Hamlet.\n\nThe $600 reward does not arrive right away; it shows up later in the mailbox at Jason's house.",
+  "steps": [
+    "Go to the pink search area and ask the fisherman on the dock.",
+    "Inspect the package under the roof beside him.",
+    "Take the boat next to the package to the marked shack downriver.",
+    "Defeat the 3 Kingfisher members and enter the shack door for the cocaine.",
+    "Drive the boat to Donnie's trailer in Key Lento (a fence with a green icon) and put the bag in the container.",
+    "Check the mailbox at Jason's house later for $600."
+  ],
+  "reward": "$600",
+  "location": "Vice Dale County > Hamlet",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "donnie",
+    "cocaine",
+    "kingfishers",
+    "hamlet",
+    "boat"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Clean Up After Donnie (Donnie’s Drop) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-clean-up-after-donnie-donnies-drop-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #13 - Clean Up After Donnie (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=XYMogXWZuUk",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "XYMogXWZuUk"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "id": "story-chapter-5-missions",
+  "title": "Chapter 5: Top of the World, Ma – All Missions in Order",
+  "category": "story",
+  "chapter": 5,
+  "summary": "The final chapter’s missions in order, from Bird in the Hand to The End of the Road, plus the best-ending prep.",
+  "description": "Chapter 5, “Top of the World, Ma”, is the last chapter. This checklist follows Perfect Score’s full Chapter 5 walkthrough. It lists mission names only, so there are no story spoilers here, but the video itself shows everything.\n\nPerfect Score’s list includes a “True Ending Preparation” section and ends with the “True Ending (Best Version)”. We don’t know exactly what decides the ending, so watch that section of the video before you play the last missions.",
+  "steps": [
+    "Play the missions in the order below. Tap a timestamp to jump to that mission in the video.",
+    "Operation Savage Glory unlocks the “Snow Storm” trophy.",
+    "Make a manual save before Protective Custody, and watch the “True Ending Preparation” part of the video first.",
+    "Finishing the final mission unlocks “You Gotta Know When to Get Off”."
+  ],
+  "reward": "“Snow Storm” and “You Gotta Know When to Get Off” trophies",
+  "detail": "video",
+  "video": {
+    "id": "OgZi0oMCq3A"
+  },
+  "items": [
+    {
+      "name": "Bird in the Hand",
+      "time": "0:00",
+      "tipId": "mission-bird-in-the-hand"
+    },
+    {
+      "name": "Taking Liberties",
+      "time": "24:48",
+      "tipId": "mission-taking-liberties"
+    },
+    {
+      "name": "Doggie Bag",
+      "time": "31:26",
+      "note": "Meet Vinny",
+      "tipId": "mission-doggie-bag-meet-vinny"
+    },
+    {
+      "name": "VC Baby",
+      "time": "41:41",
+      "note": "Talk to Mattia",
+      "tipId": "mission-vc-baby-talk-to-mattia"
+    },
+    {
+      "name": "Operation Savage Glory",
+      "time": "50:53",
+      "note": "Unlocks “Snow Storm”",
+      "tipId": "mission-operation-savage-glory"
+    },
+    {
+      "name": "Honest Abe",
+      "time": "1:37:51",
+      "note": "Negotiate a Deal with Abe",
+      "tipId": "mission-honest-abe-negotiate-a-deal-with-abe"
+    },
+    {
+      "name": "Unfinished Business",
+      "time": "1:44:26",
+      "tipId": "mission-unfinished-business"
+    },
+    {
+      "name": "True Ending Preparation",
+      "time": "1:47:58",
+      "note": "Not a mission – the walkthrough’s prep for the best ending"
+    },
+    {
+      "name": "Pay Abe’s Fee",
+      "time": "2:02:33",
+      "tipId": "mission-pay-abes-fee"
+    },
+    {
+      "name": "Protective Custody",
+      "time": "2:05:56",
+      "note": "Meet with Abe – save before this",
+      "tipId": "mission-protective-custody"
+    },
+    {
+      "name": "The End of the Road",
+      "time": "2:48:38",
+      "tipId": "mission-the-end-of-the-road"
+    },
+    {
+      "name": "True Ending (Best Version)",
+      "time": "3:08:45",
+      "note": "The ending shown in the walkthrough"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Perfect Score",
+      "title": "GTA 6 Gameplay Walkthrough Full Chapter 5: Top of The World, Ma (No Commentary)",
+      "url": "https://www.youtube.com/watch?v=OgZi0oMCq3A",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    },
+    {
+      "creator": "SMAW_D",
+      "title": "GTA 6 Chapter 5 Full (No Spoilers): Top of the World, Ma",
+      "url": "https://www.youtube.com/watch?v=Z88Dqpr2fdw",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    }
+  ],
+  "tags": [
+    "chapter 5",
+    "top of the world ma",
+    "mission list",
+    "walkthrough",
+    "story",
+    "ending",
+    "true ending",
+    "abe",
+    "operation savage glory"
+  ],
+  "dateAdded": "2026-11-29"
+}

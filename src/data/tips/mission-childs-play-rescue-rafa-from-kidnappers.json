@@ -1,0 +1,54 @@
+{
+  "id": "mission-childs-play-rescue-rafa-from-kidnappers",
+  "title": "Child's Play (Rescue Rafa from Kidnappers)",
+  "category": "story",
+  "chapter": 4,
+  "order": 126,
+  "summary": "Rescue Andrés' son Rafa from kidnappers at a quarry and chase down traitor Gustavo.",
+  "description": "Andrés calls after Fresh Evidence; go to Megamundo HQ in Downtown as either character. The map shows a time limit, but you are only forced into it once all other Jason and Lucia missions are done before Power Play. Doing it earlier does not affect progress.\n\nThe rewards are $30,000 and the Family Matters trophy/achievement. Lucia aims slightly worse while carrying Rafa.",
+  "steps": [
+    "Drive to the quarry south of VCIA and continue to the deal location.",
+    "As Lucia, use binoculars to find Rafa in the upper level room with the row of red lights above the walkway.",
+    "Reach him using the silenced pistol: go right, up the stairwell and ladder, then up the stairs to the walkway and into the door on the left.",
+    "As Jason, kill the group in front of you and back up to the cars.",
+    "As Lucia, carry Rafa along the walkway north, help him down the ladder and carry him down to the ground; mash to break free and shoot the man holding him.",
+    "Follow Rafa on the forklift, then carry him to Gustavo at the door.",
+    "Chase Gustavo by car, switching to Lucia to shoot.",
+    "After the crash, protect Andrés, take a bike and chase the vehicles; shoot the helicopter's pilot or gunmen when Jason warns you.",
+    "Run to the SUV on the train tracks and mash to cut the seatbelt and pull Rafa out.",
+    "Chase Gustavo up to the highway to finish."
+  ],
+  "reward": "$30,000 + Family Matters trophy/achievement",
+  "location": "Vice City > Downtown",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "rafa",
+    "andrés",
+    "gustavo",
+    "quarry",
+    "megamundo",
+    "binoculars",
+    "trophy",
+    "fap"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Child’s Play (Rescue Rafa from Kidnappers) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-childs-play-rescue-rafa-from-kidnappers-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Child’s Play (Rescue Rafa from Kidnappers) - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=Q9Ul0VoiDoY",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "video": {
+    "id": "Q9Ul0VoiDoY"
+  }
+}

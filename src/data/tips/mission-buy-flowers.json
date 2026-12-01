@@ -1,0 +1,45 @@
+{
+  "id": "mission-buy-flowers",
+  "title": "Buy Flowers",
+  "category": "story",
+  "chapter": 1,
+  "order": 14,
+  "optional": true,
+  "summary": "Buy flowers for Lucia from a stand in Key Lento.",
+  "description": "This optional errand from Lucia is open after Feng Shui and improves your relationship with her. Either choice works.",
+  "steps": [
+    "Talk to the merchant at the marked flower stand in south Key Lento.",
+    "Pick a Large Bouquet ($10) or Roses ($25); the roses get a better comment from the vendor.",
+    "The flowers are delivered to your house later automatically."
+  ],
+  "reward": "Love increase with Lucia",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "flowers",
+    "roses",
+    "optional"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Buy Flowers Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-buy-flowers-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - Buy Flowers - Full Quest Walkthrough",
+      "url": "https://www.youtube.com/watch?v=rtfBSqjp5BE",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "rtfBSqjp5BE"
+  }
+}

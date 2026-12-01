@@ -1,0 +1,49 @@
+{
+  "id": "mission-dale-mamba-steal-the-declasse-mamba-gt",
+  "title": "Dale Mamba (Steal the Declasse Mamba GT)",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Find the key to a Mamba GT in a guarded mansion, steal the car and deliver it to Leonida Auto World.",
+  "description": "Randy contacts you about this car after you deliver around 5 cars for his Wish List, and sends you to Leaf Links.\n\nUnlike his other cars, this one needs its key. The mansion has security that attacks if you are spotted, so grabbing or meleeing guards helps you stay stealthy.",
+  "steps": [
+    "Go to Leaf Links and enter the mansion at the south end; the car sits in the driveway on the right before the main house.",
+    "Find the owner in the living room; ignore or knock him out.",
+    "Take the key from the red tray behind the couch.",
+    "Go back outside and quickly steal the Mamba GT from the driveway.",
+    "Deliver it to Leonida Auto World."
+  ],
+  "reward": "$12,110 + vehicle condition bonus + Advanced Tracker cars can now be registered and sold",
+  "location": "Vice Beach > Leaf Links",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "randy",
+    "mamba gt",
+    "leaf links",
+    "mansion",
+    "car key",
+    "stealth",
+    "vice beach",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Dale Mamba (Steal the Declasse Mamba GT) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-dale-mamba-steal-the-declasse-mamba-gt-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Joe Hammer Gaming",
+      "title": "How To Get The Mamba GT In MINUTES! GTA 6 Dale Mamba Walkthrough",
+      "url": "https://www.youtube.com/watch?v=QRrtdlqzUHg",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "video": {
+    "id": "QRrtdlqzUHg"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mission-first-impressions-meeting-with-raul",
+  "title": "First Impressions (Meeting with Raul)",
+  "category": "story",
+  "chapter": 3,
+  "order": 80,
+  "summary": "Drive and fight off police while Raul escapes a bank robbery, then take him to a drop-off in Bayside.",
+  "description": "Raul calls after Car Service. Both characters go to the marked spot on Waxman Island, where you enter code 2404 on the wall panel to open the garage.\n\nWhile shooting as Jason, aim at tires and engines to keep a Professional or Hardened criminal rating. Shooting drivers often leads to a Violent rating.",
+  "steps": [
+    "Open the garage with code 2404 and, as Lucia, drive to the marked spot on the south side of Ocean Beach.",
+    "After Raul gets in, switch to Jason and shoot out police cars' tires and engines.",
+    "Stop cops near the crashed car, shooting legs to incapacitate; heal if needed.",
+    "As Lucia, back up to the street, then drive to Rialto Islands, avoiding police cars.",
+    "Jump the partly open bridge to lose them and park in the marked lot.",
+    "Get out quickly, take the nearby van, and drive Raul to the Bayside drop-off."
+  ],
+  "reward": "$3,000",
+  "location": "Vice Beach > Waxman Island",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "raul",
+    "bank robbery",
+    "chase",
+    "rialto islands",
+    "waxman island",
+    "bayside",
+    "garage code"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 First Impressions (Meeting with Raul) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-first-impressions-meeting-with-raul-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Boss Fight Database",
+      "title": "GTA 6 - Mission: First Impressions Walkthrough Gameplay (4K PS5 PRO)",
+      "url": "https://www.youtube.com/watch?v=GoTbbG-F0Jw",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "GoTbbG-F0Jw"
+  }
+}

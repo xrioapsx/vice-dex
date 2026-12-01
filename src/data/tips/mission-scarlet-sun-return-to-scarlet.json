@@ -1,0 +1,45 @@
+{
+  "id": "mission-scarlet-sun-return-to-scarlet",
+  "title": "Scarlet Sun (Return to Scarlet)",
+  "category": "side",
+  "summary": "Return to the spirit medium Scarlet in Grayson for a second aura reading.",
+  "description": "Scarlet Sun is on the main road in Grayson. Visit her once and agree to an aura reading, then after a few in-game days she sends results and suggests a second reading. Return solo as Jason or Lucia.\n\nThere is no reward, though the note says you can take $30 from her tip jar.",
+  "steps": [
+    "Visit Scarlet in Grayson and agree to a first aura reading.",
+    "Wait a few in-game days for her results message.",
+    "Return and agree to the second reading.",
+    "Sit on the chair; optionally take $30 from her tip jar afterward."
+  ],
+  "reward": "None",
+  "location": "Lummox County > Grayson",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "scarlet",
+    "grayson",
+    "aura reading",
+    "spirit medium",
+    "lummox county",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Scarlet Sun (Return to Scarlet) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-scarlet-sun-return-to-scarlet-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "JackStarGaming",
+      "title": "GTA 6: Secret Scarlet Sun Fourth Wall Easter Egg [4KHDR]",
+      "url": "https://www.youtube.com/watch?v=L3C136NEy9A",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    }
+  ],
+  "video": {
+    "id": "L3C136NEy9A"
+  }
+}

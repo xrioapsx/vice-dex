@@ -1,0 +1,38 @@
+{
+  "id": "mission-yasmanis-payday-loan-jobs",
+  "title": "Yasmani's Payday Loan Jobs",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Rob two Payday Loan stores that Yasmani marks and sell the marked bills back to him.",
+  "description": "After Yasmani's Jewelry Jobs and Credit Check, either do the ATM jobs or let them expire, then pay Yasmani $1,000 for a robbery tip to get this quest.\n\nHe marks 2 stores with a lot of cash that day, which may be randomized. Some stores have a keypad back door that explosives can blow open, but that sets off the alarm at once.",
+  "steps": [
+    "Pay Yasmani $1,000 for the tip.",
+    "Go to the marked Payday Loan stores.",
+    "Where possible, use the Snap Gun on the back door to avoid the alarm.",
+    "Watch for security, find the safe, and break into it with a screwdriver.",
+    "Take the marked bills and sell them to Yasmani."
+  ],
+  "reward": "Dependent on location and how much you steal, typically around $12,000 from each safe",
+  "location": "Vice City > Little Cuba",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "yasmani",
+    "payday loan",
+    "safe",
+    "robbery",
+    "marked bills",
+    "snap gun",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Yasmani’s Payday Loan Jobs Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmanis-payday-loan-jobs-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "id": "mission-sinfrontera-national-bank-scope-out-the-bank",
+  "title": "Sinfrontera National Bank (Scope Out the Bank)",
+  "category": "story",
+  "chapter": 3,
+  "order": 87,
+  "summary": "Case Sinfrontera National Bank by inspecting its security, then meet Raul and Andrea.",
+  "description": "Raul calls after Credit Check and asks you to meet him at the bank in Tequesta. He explains the plan to rob the bank, where the Columbian cartel La Polilla Negra launders money.\n\nYou play as Lucia in this scouting scene.",
+  "steps": [
+    "Go up the main steps and enter the bank's front door.",
+    "Follow Jason to the nearby table and lean on it.",
+    "Use Focus and inspect the cameras above the counter, the man in the pink suit behind Jason, the two guards by the elevator, and the Security Panel between the elevators.",
+    "Join Raul upstairs and sit in the chair."
+  ],
+  "reward": "None",
+  "location": "Vice City > Tequesta",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "raul",
+    "andrea",
+    "sinfrontera",
+    "bank heist",
+    "tequesta",
+    "security",
+    "cartel"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Sinfrontera National Bank (Scope Out the Bank) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-sinfrontera-national-bank-scope-out-the-bank-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

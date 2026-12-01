@@ -1,0 +1,43 @@
+{
+  "id": "mission-behind-on-payments",
+  "title": "Behind on Payments",
+  "category": "story",
+  "chapter": 2,
+  "order": 48,
+  "summary": "Pay Linda $900 for the motel room.",
+  "description": "Linda gives this after Overnight Charges. She is holding your necklace as collateral until you pay.\n\nYou can earn the money from other main missions first. After Moses, you can sell stolen vehicles to him for quick cash, or you can mug people and rob store registers.",
+  "steps": [
+    "Collect $900.",
+    "Talk to Linda in the Starlet Motel reception and pay for the room."
+  ],
+  "reward": "None",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "linda",
+    "rent",
+    "motel",
+    "necklace",
+    "money"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Behind on Payments Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-behind-on-payments-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GuidingLight",
+      "title": "gta 6 - how to complete behind on payments ($1,080) | how to make money as lucia",
+      "url": "https://www.youtube.com/watch?v=CLfN9Od7cPE",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "CLfN9Od7cPE"
+  }
+}

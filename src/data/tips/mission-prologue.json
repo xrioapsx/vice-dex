@@ -1,0 +1,48 @@
+{
+  "id": "mission-prologue",
+  "title": "Prologue",
+  "category": "story",
+  "chapter": 0,
+  "order": 1,
+  "summary": "Play Lucia through a prison scene and a flashback robbery that explains why she is locked up.",
+  "description": "This is the opening mission, so it starts as soon as you begin the game. Lucia is in Hamlet Prison and is being taken to a counselor to talk about early release.\n\nThe police chase in the flashback cannot be won, and the arrest at the end is scripted, so just follow the prompts.",
+  "steps": [
+    "Talk to your cell mates from the cell window.",
+    "Follow guard CO Wilson to the counselor's office; he stops in the common area first.",
+    "In the flashback, aim at the teller in the Payday Loan shop and grab the cash he puts out.",
+    "Complete the quick-time prompt to shake off the bystander who grabs Lucia.",
+    "Run from the police; escape is impossible and the game cuts back to the office.",
+    "Head back toward the coffee shop marked on the minimap; Lucia is arrested on the way.",
+    "The cutscene reveals she left her son Tommy at the coffee shop, then Gone Fishing follows."
+  ],
+  "reward": "None",
+  "location": "Hamlet Prison",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "prologue",
+    "lucia",
+    "prison",
+    "tommy",
+    "hamlet"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Prologue Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-prologue-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Friendly Frenzy Games",
+      "title": "GTA 6 - PROLOGUE | Mission 1 Guide & Walkthrough",
+      "url": "https://www.youtube.com/watch?v=H0vT-W8YQec",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "H0vT-W8YQec"
+  }
+}

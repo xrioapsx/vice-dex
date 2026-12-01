@@ -1,0 +1,52 @@
+{
+  "id": "mission-maritime-dispute-stop-by-kentons-shop",
+  "title": "Maritime Dispute (Stop by Kenton's Shop)",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Dive for a sunken plane's crates, then fight through a cargo ship to rescue Kenton.",
+  "description": "Kenton gives this side quest. You need at least 3 dive sites done, Check in With Kenton complete, and to reach at least Chapter 3. Kenton is temporarily unavailable in Chapter 2 and contacts Jason again at some point in Chapter 3, after which you return to his shop.\n\nYou lose your normal weapons for the cargo ship section, so grab the assault rifle on the left before the stairs.",
+  "steps": [
+    "Talk to Kenton, then drive his boat toward the marked spot in Gambit Bay until the game skips ahead.",
+    "Use the binoculars on the boat to spot the cargo ship, then climb the ladder to board it.",
+    "After the scene, climb down, put on the scuba gear on the platform and jump in.",
+    "Swim down and south into the sea-floor valley, following the metal detector and right turns to the plane under a rock formation.",
+    "Attach balloons to the marked crates, then take the spear gun from the gang member you take down.",
+    "Swim back to the ship, killing two underwater enemies with the spear gun, and climb the side opening.",
+    "Grab the assault rifle on the left, work along the sides (through the middle when blocked) to the wall marked D, and enter the door on the left.",
+    "Kill the enemies shooting at Kenton, follow him out and swim to the surface."
+  ],
+  "reward": "This Was No Boat Accident trophy/achievement",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "kenton",
+    "gambit bay",
+    "diving",
+    "cargo ship",
+    "scuba",
+    "todd",
+    "jason",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Maritime Dispute (Stop by Kenton’s Shop) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-maritime-dispute-stop-by-kentons-shop-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Our Beautiful Zindagi",
+      "title": "Maritime Dispute Mission Walkthrough | GTA 6",
+      "url": "https://www.youtube.com/watch?v=ybUkKj60EUs",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "video": {
+    "id": "ybUkKj60EUs"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "things-i-wish-i-knew",
+  "title": "Things I Wish I Knew Before Starting GTA VI",
+  "category": "beginner",
+  "summary": "Saves, map unlocking, family savings, Focus, adrenaline shots and other early tips the game barely explains.",
+  "description": "You can’t replay missions and there is no New Game Plus, so manual saves matter. AndyReloads suggests using the 15 save slots like this: about three per chapter, and always one just before a chapter ends. You can also uncover the whole map early: once the prologue ends, borrow the plane from the airstrip and fly around for a couple of hours.\n\nIn Chapter 1, finish the BuckMe mission and put your cash into the family savings account through an ATM. You can never withdraw it, but it carries into Chapter 2 and earns interest later. Lucia becomes playable in Chapter 2, and after the mission Coffee Break you can switch between them freely.",
+  "steps": [
+    "Make a manual save before every big mission and before each chapter ends. Missions can’t be replayed.",
+    "After the prologue, borrow the plane from the airstrip and fly around to uncover the map.",
+    "Finish BuckMe in Chapter 1, deposit cash at an ATM and move it into family savings before Chapter 2.",
+    "Use Focus outside combat to spot cash, alarms, loot and hidden random events.",
+    "Carry adrenaline shots for an instant full Focus bar (L1 + Triangle on PS5). First aid packs in shop back rooms have them.",
+    "Treat your car as a mobile armory and safe, and register stolen cars so you can keep them."
+  ],
+  "detail": "full",
+  "video": {
+    "id": "tuBivUh6AR8"
+  },
+  "items": [
+    {
+      "group": "AndyReloads",
+      "name": "Saves, missions and no replay",
+      "time": "00:33"
+    },
+    {
+      "group": "AndyReloads",
+      "name": "Uncover the whole map early with the airstrip plane",
+      "time": "01:54"
+    },
+    {
+      "group": "AndyReloads",
+      "name": "Family savings: protect your cash before Chapter 2",
+      "time": "03:35"
+    },
+    {
+      "group": "AndyReloads",
+      "name": "How to unlock BuckMe and deposit at an ATM",
+      "time": "04:05"
+    },
+    {
+      "group": "AndyReloads",
+      "name": "Chapter 2: playing as Lucia and pawn shop robberies",
+      "time": "04:54"
+    },
+    {
+      "group": "AndyReloads",
+      "name": "The Slim Jim, registering cars and your garage",
+      "time": "05:36"
+    },
+    {
+      "group": "AndyReloads",
+      "name": "Adrenaline shots: instant full Focus",
+      "time": "15:08"
+    },
+    {
+      "group": "AndyReloads",
+      "name": "Focus outside combat: spot cash, alarms and enemies",
+      "time": "15:47"
+    },
+    {
+      "group": "AndyReloads",
+      "name": "Use Focus to find hidden random events",
+      "time": "16:36"
+    },
+    {
+      "group": "AndyReloads",
+      "name": "Relationship levels",
+      "time": "17:56"
+    },
+    {
+      "group": "More tips",
+      "name": "Sprint with L3, and shove a flipped car back onto its wheels",
+      "note": "From GTA VI’s 5 beginner tips"
+    },
+    {
+      "group": "More tips",
+      "name": "Your car is your mobile armory and safe",
+      "note": "Legacy Gaming, 4:56"
+    },
+    {
+      "group": "More tips",
+      "name": "Free sidearm ammo and police cruiser loot",
+      "note": "Legacy Gaming, 9:46"
+    },
+    {
+      "group": "More tips",
+      "name": "Hidden auto-drive feature and Snapmatic",
+      "note": "Legacy Gaming, 10:25"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "AndyReloads",
+      "title": "GTA 6 - I REALLY Wish I Had Known This Sooner... (Tips & Tricks)",
+      "url": "https://www.youtube.com/watch?v=tuBivUh6AR8",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Legacy Gaming",
+      "title": "Grand Theft Auto 6 - Wish I Knew Sooner | Tips, Tricks, & Game Knowledge for New Players",
+      "url": "https://www.youtube.com/watch?v=EZMBUJ4TSYY",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    },
+    {
+      "creator": "GTA VI",
+      "title": "GTA 6 tips for beginners: 5 things I wish I knew 💡 How to Play #1",
+      "url": "https://www.youtube.com/watch?v=K9yDPjqLIbQ",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "tags": [
+    "beginner",
+    "tips",
+    "save",
+    "map",
+    "airstrip",
+    "plane",
+    "buckme",
+    "family savings",
+    "atm",
+    "focus",
+    "adrenaline",
+    "lucia",
+    "coffee break"
+  ],
+  "dateAdded": "2026-11-29"
+}

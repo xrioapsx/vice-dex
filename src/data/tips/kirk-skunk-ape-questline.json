@@ -1,0 +1,94 @@
+{
+  "id": "kirk-skunk-ape-questline",
+  "title": "Kirk’s Skunk Ape Questline (Hunting Mr. Mangrove)",
+  "category": "side",
+  "summary": "A Strangers & Freaks strand where you help Kirk hunt Leonida’s Bigfoot. The last part needs Lucia, and the ending is your choice.",
+  "description": "Kirk is convinced the Skunk Ape, Mr. Mangrove, is real. Pick up one of his posters and call him to start. The strand has three quests: Search for the Skunk Ape, Search for Tree Effigies and Help Kirk Find Mr. Mangrove. The last one can only be done as Lucia, so you need to be able to play as her first.\n\nAt the end you can shoot Mr. Mangrove, not shoot him, or shoot Kirk, and each choice ends differently. Guides report Kirk paying up to $10,000 depending on how you handle it, and PhillyBeatzGames lists the Mister Mangrove Laird 350 rifle as a reward from this questline.",
+  "steps": [
+    "Find one of Kirk’s Skunk Ape posters and call the number to start.",
+    "Do Search for the Skunk Ape with Kirk.",
+    "Do Search for Tree Effigies.",
+    "Switch to Lucia and do Help Kirk Find Mr. Mangrove.",
+    "Pick your ending at the end. Watch the endings in the video first if you care about the reward."
+  ],
+  "reward": "Cash from Kirk (amount depends on your choice) and the Mister Mangrove Laird 350 rifle",
+  "detail": "video",
+  "video": {
+    "id": "9HccTBD_HOo"
+  },
+  "items": [
+    {
+      "name": "Questline start",
+      "time": "0:00"
+    },
+    {
+      "name": "Search for the Skunk Ape (Skunk Apeology 101)",
+      "time": "1:26"
+    },
+    {
+      "name": "Search for Tree Effigies",
+      "time": "11:04"
+    },
+    {
+      "name": "Help Kirk Find Mr. Mangrove (Advanced Skunk Apeonomics)",
+      "time": "12:33",
+      "note": "Lucia only"
+    },
+    {
+      "name": "Ending 1: Shooting Mr. Mangrove",
+      "time": "21:17"
+    },
+    {
+      "name": "Ending 2: Not shooting Mr. Mangrove",
+      "time": "23:08"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 - Kirk Stranger & Freaks Questline - Search for the Skunk Ape (Hunting Mr. Mangrove Bigfoot)",
+      "url": "https://www.youtube.com/watch?v=9HccTBD_HOo",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "What Happens if you Shoot Mr. Mangrove Skunk Ape or Shoot Kirk or Don't Shoot GTA 6 (All Endings)",
+      "url": "https://www.youtube.com/watch?v=hpPRfOICJ3k",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    },
+    {
+      "creator": "OmniSonOfGod",
+      "title": "GTA 6 Mr. Mangrove Ending: Shoot Kirk, Shoot the Skunk Ape or Don't Shoot? (Which Pays $10,000)",
+      "url": "https://www.youtube.com/watch?v=iKOARsHFpnE",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "MasJ",
+      "title": "GTA 6 Side Missions: The Choices That Pay Off",
+      "url": "https://www.youtube.com/watch?v=pC0975Jii-U",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    },
+    {
+      "creator": "PhillyBeatzGames",
+      "title": "Side Quests You SKIPPED in GTA 6 (And Shouldn’t Have)",
+      "url": "https://www.youtube.com/watch?v=vjp9QbLZFuE",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    }
+  ],
+  "tags": [
+    "kirk",
+    "skunk ape",
+    "mr. mangrove",
+    "bigfoot",
+    "lucia",
+    "strangers and freaks",
+    "laird 350",
+    "rifle"
+  ],
+  "dateAdded": "2026-11-29"
+}

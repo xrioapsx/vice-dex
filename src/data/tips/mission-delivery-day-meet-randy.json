@@ -1,0 +1,38 @@
+{
+  "id": "mission-delivery-day-meet-randy",
+  "title": "Delivery Day (Meet Randy)",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Escort the stolen Mamba and Thrax to the port while defending the convoy from gang members.",
+  "description": "Randy contacts you within a day after Mansion Thrax and a fully completed Wish List. Head to his showroom to start.\n\nYou choose between the Mamba and the Thrax to drive. The mission completes Randy's questline and unlocks the trophy.",
+  "steps": [
+    "Follow Randy outside and pick the Mamba or the Thrax.",
+    "Hold accelerate to keep pace as you follow Randy.",
+    "When gangs attack, you switch to your partner in Randy's car; shoot enemy vehicles with the SMG you get automatically.",
+    "Fend them off until Randy reaches the port."
+  ],
+  "reward": "$25,000 + Supply & Demand trophy / achievement",
+  "location": "Vice City > Balsero",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "randy",
+    "convoy",
+    "showroom",
+    "balsero",
+    "trophy",
+    "mamba",
+    "thrax",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Delivery Day (Meet Randy) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-delivery-day-meet-randy-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

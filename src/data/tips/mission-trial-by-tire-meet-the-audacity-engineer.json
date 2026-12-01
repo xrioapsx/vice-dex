@@ -1,0 +1,39 @@
+{
+  "id": "mission-trial-by-tire-meet-the-audacity-engineer",
+  "title": "Trial by Tire (Meet the AudaCity Engineer)",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Pass three dirt bike trials in a La Perle parking garage and rooftop.",
+  "description": "Papa Audacity contacts you a few in-game days after The Unknown Stuntman. You must play it with the same character you used for the first mission; switching is not allowed.\n\nThe trials are a garage course, a rooftop jump multiplier challenge and a leap of faith into the water.",
+  "steps": [
+    "Meet the AudaCity engineer in La Perle and get on the dirt bike.",
+    "Race the course on the lower floor of the parking garage, following the markers and arrows and avoiding the pink boxes.",
+    "Return to the engineer, then ride up the ramp to the upper floor.",
+    "On the rooftop, reach over x50 in just over a minute; the big middle jumps add x10 each at the start.",
+    "Return to the engineer, then take full acceleration off the large corner ramp to land in the water unhurt.",
+    "Swim back to the wall and take Papa Audacity's phone call."
+  ],
+  "reward": "None",
+  "location": "Vice City > La Perle",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "papa audacity",
+    "audacity",
+    "la perle",
+    "dirt bike",
+    "trial",
+    "jumps",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Trial by Tire (Meet the AudaCity Engineer) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-trial-by-tire-meet-the-audacity-engineer-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

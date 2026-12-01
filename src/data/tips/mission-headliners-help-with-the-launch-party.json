@@ -1,0 +1,54 @@
+{
+  "id": "mission-headliners-help-with-the-launch-party",
+  "title": "Headliners (Help With The Launch Party)",
+  "category": "story",
+  "chapter": 4,
+  "order": 134,
+  "summary": "Help run the Dimez' launch night at club VYB and put down DWNPLY's takeover.",
+  "description": "Dre'Quan calls once all VCIA Takedown setup missions are done; go to the club as either character. The reward depends on your choices, up to around $50,000, plus Brass Knuckles and the DWNFALL trophy/achievement.\n\nYou pick three VIP table guests, and their up-front OFFER and later FOLLOWERS values affect your payout.",
+  "steps": [
+    "Meet Dre'Quan at the club entrance and follow the tour; as Lucia, try the DJ booth lights.",
+    "As Jason, choose three VIP guests; the note suggests Donatello Lambrini (most followers), the Game Developer (highest up-front offer) and KD, and hold to confirm.",
+    "As Lucia, check Maleek Rivers (change the lights to highlight him) and photograph KD at his table if you let him in.",
+    "As Jason, deal with the man at the lobby door, then open the car door for Dre'Quan's VIPs.",
+    "Escort Sexxy Red's group to the VIP area and boot one of your three groups to free a table; the Game Developers are an easy pick.",
+    "As Lucia, follow Jason onto the balcony, jump down and pull DWNPLY off the stage, then fight his crew.",
+    "As Jason, beat the big brass-knuckled fighter upstairs, using the bar knife and taking his knuckles.",
+    "As Lucia, melee DWNPLY in the green room to take his gun and knock him out.",
+    "Dance or watch the Dimez' show, then answer Dre'Quan to finish."
+  ],
+  "reward": "Money depending on outcome, up to around $50,000 + Brass Knuckles (Melee) + DWNFALL trophy/achievement",
+  "location": "Vice Beach > Washington Beach",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dre'quan",
+    "dimez",
+    "vyb",
+    "dwnply",
+    "vip tables",
+    "sexxy red",
+    "kd",
+    "brass knuckles",
+    "trophy"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Headliners (Help With The Launch Party) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-headliners-help-with-the-launch-party-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "UR PLAYZ",
+      "title": "GTA 6 Chapter 4 Walkthrough 22 – Headliners | 4K No Commentary",
+      "url": "https://www.youtube.com/watch?v=h-U2W9Mw9hA",
+      "platform": "youtube",
+      "published": "2026-11-30"
+    }
+  ],
+  "video": {
+    "id": "h-U2W9Mw9hA"
+  }
+}

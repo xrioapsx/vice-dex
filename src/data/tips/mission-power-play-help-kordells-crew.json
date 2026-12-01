@@ -1,0 +1,43 @@
+{
+  "id": "mission-power-play-help-kordells-crew",
+  "title": "Power Play (Help Kordell's Crew)",
+  "category": "story",
+  "chapter": 4,
+  "order": 128,
+  "summary": "Help Kordell's crew rob an armored truck while Jason finds their heist plans.",
+  "description": "Lucia is contacted after Child's Play; go to the crew's base in Salton. Lucia only. Jason's section has him sneak in and photograph the real heist plans, which show they plan to enter the airport vault posing as a wine authenticator.\n\nThe reward is $40,000.",
+  "steps": [
+    "As Lucia, ask the receptionist and go to Kordell down the hall to the left.",
+    "As Jason, climb the ladder on the right side to the roof, cross it and drop to the open door on the far side.",
+    "Go down to the ground floor and open the planning room door on the right with the Snap Gun.",
+    "Flip the whiteboard around and photograph the back side, which holds the real plans.",
+    "As Lucia, place the cones in a line on the road to block traffic.",
+    "Take the assault rifle from the bag Kordell kicks over and cover the crew against arriving police.",
+    "Follow Kordell under the highway, up through the construction building, and along the crashed highway, fighting enemies.",
+    "Steal the small car at the end of the area that faces down the road.",
+    "Take the first right on the highway to avoid the roadblock and lose the cops."
+  ],
+  "reward": "$40,000",
+  "location": "Vice City > Salton",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "kordell",
+    "nate",
+    "armored truck",
+    "heist plans",
+    "salton",
+    "snap gun",
+    "raul",
+    "lucia"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Power Play (Help Kordell’s Crew) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-power-play-help-kordells-crew-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

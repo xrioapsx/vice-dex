@@ -1,0 +1,43 @@
+{
+  "id": "mission-pay-abes-fee",
+  "title": "Pay Abe's Fee",
+  "category": "story",
+  "chapter": 4,
+  "order": 109,
+  "summary": "Pay lawyer Abe Gonzalez his $75,000 fee through the BuckMe app.",
+  "description": "You get a text message right after Party Hard. There is no map marker, but it appears in the map's mission list under the story icon. It is mandatory to advance the story.\n\nThe fee gets you new identities as Mr. and Mrs. Walker. Make sure you have $75,000 before you can finish it.",
+  "steps": [
+    "Open the BuckMe app.",
+    "Send $75,000 to the law group to complete the mission."
+  ],
+  "reward": "You lose $75,000; no reward, but you must pay it to advance the story",
+  "location": "Vice City",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "abe gonzalez",
+    "buckme",
+    "money",
+    "$75,000",
+    "walker"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Pay Abe’s Fee Walkthrough (Chapter 4)",
+      "url": "https://www.powerpyx.com/gta-6-pay-abes-fee-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "RandomPicks",
+      "title": "How to \"Pay Abe's Fee\" $75000 GTA 6 Walkthrough",
+      "url": "https://www.youtube.com/watch?v=R0-JtgEBSqY",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "R0-JtgEBSqY"
+  }
+}

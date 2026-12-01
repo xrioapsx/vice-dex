@@ -1,0 +1,55 @@
+{
+  "id": "mission-fresh-evidence",
+  "title": "Fresh Evidence",
+  "category": "story",
+  "chapter": 4,
+  "order": 125,
+  "summary": "Sneak into Dante Fresh's mansion with Dre'Quan to steal blackmail material, then escape by speedboat.",
+  "description": "Jason only. Needs both Watch It and Adventures in Babysitting done. Dre'Quan calls you to help with the favor promised to the club promoter; meet him at his office at Jack of Hearts and ask if he's ready.\n\nThe infiltration happens at night. The reward is $10,000.",
+  "steps": [
+    "Meet Dre'Quan at Jack of Hearts, follow him to the car and drive to Starfish Island.",
+    "Wait until night, climb the wall, go up the boxes to the workout room and knock out the guard, then hide the body in the closet Dre'Quan opens.",
+    "Open the door with the Snap Gun, avoid the tiger, and take the key card from the side table left of the bed in the bedroom.",
+    "Drop onto the cabanas below, follow the wall right of the pool to the bar, and throw a bottle to distract the two guards.",
+    "Take Raw Meat from the fridge on the right and throw it across the living room to lure the tiger away.",
+    "Take the elevator down and enter the round room with the gold mural; if you lose Rock Paper Scissors, grab the item with the hand holding a microphone symbol (blue, middle, far right) and place it in the wall hole.",
+    "Squeeze into the surveillance room and watch the files while they copy.",
+    "Grab a gun from the wall, fight out and take the elevator up, cross the upper floor to the far balcony and drop down to the dock.",
+    "Take the speedboat and lose the cops."
+  ],
+  "reward": "$10,000",
+  "location": "Vice City > Crosstown",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dre'quan",
+    "dante fresh",
+    "royce jones",
+    "starfish island",
+    "tiger",
+    "key card",
+    "snap gun",
+    "speedboat",
+    "jack of hearts",
+    "stealth"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Fresh Evidence Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-fresh-evidence-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ConCon",
+      "title": "How to Break into Dante's Mansion and do \"Fresh Evidence\" Mission ► GTA 6",
+      "url": "https://www.youtube.com/watch?v=NtzZTMpAAR0",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "video": {
+    "id": "NtzZTMpAAR0"
+  }
+}

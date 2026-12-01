@@ -1,0 +1,52 @@
+{
+  "id": "mission-company-property",
+  "title": "Company Property (Meet Brian)",
+  "category": "story",
+  "chapter": 3,
+  "order": 91,
+  "summary": "Help Brian and pilot Pete move a weapons shipment, then protect the cargo and crash-land the plane.",
+  "description": "Meet Brian at Skeeter's on the south side of Hamlet after Security Expert. Raul needs the weapons for his heist.\n\nHow much cargo you keep decides how many explosives you have in Hidden Charges. Keeping all of it also gives a Professional bonus.",
+  "steps": [
+    "Talk to Brian at Skeeter's, get in his truck and drive to the airfield south of Hamlet.",
+    "When Pete arrives, carry weapons crates to the back of Brian's truck, twice.",
+    "As Jason, hold off IAA agents. Follow Pete into the hangar, take the assault rifle and health items, then go out the back and south down the road.",
+    "Climb onto the roof with Pete, then cross the trees and runway to the other hangar.",
+    "Get in the plane and take off down the runway quickly to avoid cars.",
+    "As Lucia on the truck, use the unlimited-ammo LMG to stop vehicles from ramming the truck; reload when none are close behind.",
+    "Follow the objective by road until you switch to Jason.",
+    "Crash-land the damaged plane in the colorful field right of the river."
+  ],
+  "reward": "Outcome determines how many explosives you have in Hidden Charges",
+  "location": "Vice-Dale County > Hamlet",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "brian",
+    "pilot pete",
+    "weapons",
+    "airfield",
+    "hamlet",
+    "skeeter's",
+    "explosives",
+    "plane"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Company Property Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-company-property-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - The Cartel Heist Company Property - Full Quest Walkthrough",
+      "url": "https://www.youtube.com/watch?v=BKikJGyraD4",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    }
+  ],
+  "video": {
+    "id": "BKikJGyraD4"
+  }
+}

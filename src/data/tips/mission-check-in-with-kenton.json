@@ -1,0 +1,35 @@
+{
+  "id": "mission-check-in-with-kenton",
+  "title": "Check in with Kenton",
+  "category": "side",
+  "chapter": 1,
+  "summary": "Visit Kenton's shop for a cutscene where Todd harasses him again.",
+  "description": "Kenton gives this side quest after you complete the first 3 of his marked dive sites. Only Jason can start it.\n\nIt is just a cutscene. Afterward Kenton contacts you later and marks the next 3 dive sites. It is part of the Kenton questline: Dive Sites, Check in With Kenton, then Maritime Dispute.",
+  "steps": [
+    "Finish the first 3 dive sites Kenton marks.",
+    "Go to Kenton's shop in Key Lento.",
+    "Watch the scene to complete the quest."
+  ],
+  "reward": "More Dive Sites marked",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "kenton",
+    "dive sites",
+    "todd",
+    "key lento",
+    "jason",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Check in with Kenton Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-check-in-with-kenton-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

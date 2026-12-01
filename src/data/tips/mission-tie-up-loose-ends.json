@@ -1,0 +1,44 @@
+{
+  "id": "mission-tie-up-loose-ends",
+  "title": "Tie Up Loose Ends",
+  "category": "story",
+  "chapter": 4,
+  "order": 136,
+  "summary": "Wait for Valentina's message about the hard drive while earning money.",
+  "description": "A waiting quest added to the map's story list after VCIA Takedown. It has no map marker and shows as a mandatory main mission with a pink icon.\n\nIt connects with Call Valentina Back, since both involve waiting on Valentina about the hard drive. Use the time for other activities and making money.",
+  "steps": [
+    "Finish VCIA Takedown.",
+    "Do other activities and earn money while waiting.",
+    "Wait for the message that moves the story on."
+  ],
+  "reward": "None",
+  "location": "Anywhere",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "waiting",
+    "valentina",
+    "hard drive",
+    "raul",
+    "money"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Tie Up Loose Ends Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-tie-up-loose-ends-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GuidingLight",
+      "title": "Gta 6 - How to tie up loose ends (Wait for a message) | WHAT TO DO BEFORE THE MISSION!",
+      "url": "https://www.youtube.com/watch?v=jU6J2KfA054",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "jU6J2KfA054"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "mission-painkiller-supplier",
+  "title": "Painkiller Supplier (Dunk Will be in Touch)",
+  "category": "story",
+  "chapter": 2,
+  "order": 45,
+  "summary": "Wait for Dunk to phone about painkillers; it completes on its own.",
+  "description": "Dunk gives this waiting mission. It has no map marker but is listed under Map > Story after Girl’s Trip (Find Painkillers).\n\nThe call comes after a few in-game days, and working on other main missions is the best way to trigger it.",
+  "steps": [
+    "Do the other available missions: Pick Up A Gun, Moses, New Look, How Do I Look? and Ambulance Chaser.",
+    "Wait for Dunk’s first call; the mission is then renamed Dunk Will Be in Touch.",
+    "Wait for his second call, which unlocks Slam Dunk (Find Painkillers)."
+  ],
+  "reward": "None, but it starts Slam Dunk (Find Painkillers)",
+  "location": "Kelly County > Port Gellhorn",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "dunk",
+    "painkillers",
+    "phone call",
+    "waiting"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Painkiller Supplier Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-painkiller-supplier-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "cendurks",
+      "title": "GTA 6 Missions : Painkiller Supplier  - Meeting Vicki & Dunk (No Commentary)",
+      "url": "https://www.youtube.com/watch?v=LFa8U4yS2Kk",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "LFa8U4yS2Kk"
+  }
+}

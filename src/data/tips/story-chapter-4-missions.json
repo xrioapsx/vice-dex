@@ -1,0 +1,263 @@
+{
+  "id": "story-chapter-4-missions",
+  "title": "Chapter 4: Vice City, Baby – All Missions in Order",
+  "category": "story",
+  "chapter": 4,
+  "summary": "Every Chapter 4 mission from Ocean Beach to Starting From Zero, with the VCIA Takedown setups and character-only missions marked.",
+  "description": "Chapter 4 is called “Vice City, Baby”. This checklist follows Perfect Score’s full Chapter 4 walkthrough, the only Chapter 4 video in our research with a full mission list. Much of the chapter builds up to the VCIA Takedown airport heist, and many of the setups are for Jason or Lucia only.\n\nThat’s Where The Money Is… is marked optional in the walkthrough. There is no mission replay, so check the Chapter 4 missables before you get to the end of the chapter.",
+  "steps": [
+    "Play the missions in the order below. Tap a timestamp to jump to that mission in the video.",
+    "Save up for Abe’s fee. Paying it is a step in the chapter.",
+    "Switch characters when a mission is marked “Jason only” or “Lucia only”.",
+    "Child’s Play unlocks “Family Matters”, Headliners unlocks “DWNFALL” and VCIA Takedown unlocks “Hi-Jacked”.",
+    "Make a manual save before Sunset, near the end of the chapter, and clear your Chapter 4 missables first."
+  ],
+  "reward": "“Family Matters”, “DWNFALL”, “Hi-Jacked” and “Top Of The World, Ma” trophies",
+  "detail": "video",
+  "video": {
+    "id": "qYBCLhD0eH0"
+  },
+  "items": [
+    {
+      "name": "Ocean Beach",
+      "time": "0:00",
+      "tipId": "mission-ocean-beach"
+    },
+    {
+      "name": "Another Life",
+      "time": "10:51",
+      "tipId": "mission-another-life"
+    },
+    {
+      "name": "Pool Day",
+      "time": "18:43",
+      "tipId": "mission-pool-day"
+    },
+    {
+      "name": "Company Cars",
+      "time": "30:37",
+      "note": "Speak to the Concierge",
+      "tipId": "mission-company-cars-speak-to-the-concierge"
+    },
+    {
+      "name": "Lawyer Up",
+      "time": "40:11",
+      "note": "Meet Abe Gonzalez",
+      "tipId": "mission-lawyer-up-meet-abe-gonzalez"
+    },
+    {
+      "name": "Heavy Lifting",
+      "time": "44:55",
+      "note": "Bring Raul the Hard Drive",
+      "tipId": "mission-heavy-lifting-bring-raul-the-hard-drive"
+    },
+    {
+      "name": "Party Hard",
+      "time": "1:18:14",
+      "note": "Work Personal Security",
+      "tipId": "mission-party-hard-work-personal-security"
+    },
+    {
+      "name": "Pay Abe’s Fee",
+      "time": "1:47:44",
+      "tipId": "mission-pay-abes-fee"
+    },
+    {
+      "name": "Photo/Shoot",
+      "time": "1:48:40",
+      "note": "Shoot a Promo",
+      "tipId": "mission-photoshoot-shoot-a-promo"
+    },
+    {
+      "name": "Making Gainz",
+      "time": "2:04:11",
+      "note": "VCIA Takedown setup – Lucia only",
+      "tipId": "mission-making-gainz"
+    },
+    {
+      "name": "Too Much Baggage",
+      "time": "2:25:44",
+      "note": "VCIA Takedown setup – Scope Out the Airport, Jason only",
+      "tipId": "mission-too-much-baggage-scope-out-the-airport"
+    },
+    {
+      "name": "Watch It",
+      "time": "2:41:25",
+      "note": "Meet Dre’Quan – Jason only",
+      "tipId": "mission-watch-it"
+    },
+    {
+      "name": "Blood Sweat and Gear",
+      "time": "2:54:20",
+      "note": "VCIA Takedown setup – Lucia only",
+      "tipId": "mission-blood-sweat-and-gear-work-out"
+    },
+    {
+      "name": "Adventures in Babysitting",
+      "time": "2:59:15",
+      "note": "Work Security for Andrés – Jason only",
+      "tipId": "mission-adventures-in-babysitting-work-security-for-andres"
+    },
+    {
+      "name": "Amateur Hour",
+      "time": "3:41:38",
+      "note": "VCIA Takedown setup – Lucia only",
+      "tipId": "mission-amateur-hour"
+    },
+    {
+      "name": "Fresh Evidence",
+      "time": "3:50:51",
+      "note": "Meet Dre’Quan – Jason only",
+      "tipId": "mission-fresh-evidence"
+    },
+    {
+      "name": "Call Nate",
+      "time": "4:08:56",
+      "note": "VCIA Takedown setup – Lucia only",
+      "tipId": "mission-call-nate"
+    },
+    {
+      "name": "Cash Injections",
+      "time": "4:10:28",
+      "note": "VCIA Takedown setup – Lucia only",
+      "tipId": "mission-cash-injections-hang-out-with-nate"
+    },
+    {
+      "name": "Rafa’s Kidnapping",
+      "time": "4:21:25",
+      "note": "Jason only",
+      "tipId": "mission-rafas-kidnapping"
+    },
+    {
+      "name": "Child’s Play",
+      "time": "4:22:24",
+      "note": "Rescue Rafa from Kidnappers – unlocks “Family Matters”",
+      "tipId": "mission-childs-play-rescue-rafa-from-kidnappers"
+    },
+    {
+      "name": "Dirty Work",
+      "time": "4:59:21",
+      "note": "VCIA Takedown setup – Deal with Raina",
+      "tipId": "mission-dirty-work-deal-with-raina"
+    },
+    {
+      "name": "Nate Will Be in Touch",
+      "time": "5:10:56",
+      "note": "VCIA Takedown setup",
+      "tipId": "mission-nate-will-be-in-touch"
+    },
+    {
+      "name": "Power Play",
+      "time": "5:12:11",
+      "note": "VCIA Takedown setup – Lucia only",
+      "tipId": "mission-power-play-help-kordells-crew"
+    },
+    {
+      "name": "Close Surveillance",
+      "time": "5:33:45",
+      "note": "VCIA Takedown setup – Jason only",
+      "tipId": "mission-close-surveillance-spy-on-the-bodybuilders"
+    },
+    {
+      "name": "Delivery Method",
+      "time": "5:49:25",
+      "note": "VCIA Takedown setup – Jason only",
+      "tipId": "mission-delivery-method-help-andrea"
+    },
+    {
+      "name": "Team Building",
+      "time": "5:56:21",
+      "note": "VCIA Takedown setup – Lucia only",
+      "tipId": "mission-team-building-meet-kordell"
+    },
+    {
+      "name": "Fully Catered",
+      "time": "6:09:41",
+      "note": "VCIA Takedown setup – Steal a Catering Truck",
+      "tipId": "mission-fully-catered-steal-a-catering-truck"
+    },
+    {
+      "name": "Heist Plans in Place",
+      "time": "6:20:30",
+      "note": "VCIA Takedown setup",
+      "tipId": "mission-heist-plans-in-place"
+    },
+    {
+      "name": "Headliners",
+      "time": "6:21:50",
+      "note": "Help With The Launch Party – unlocks “DWNFALL”",
+      "tipId": "mission-headliners-help-with-the-launch-party"
+    },
+    {
+      "name": "VCIA Takedown",
+      "time": "6:53:20",
+      "note": "The airport heist – unlocks “Hi-Jacked”",
+      "tipId": "mission-vcia-takedown"
+    },
+    {
+      "name": "Tie Up Loose Ends",
+      "time": "7:44:10",
+      "tipId": "mission-tie-up-loose-ends"
+    },
+    {
+      "name": "That’s Where The Money Is…",
+      "time": "7:45:22",
+      "note": "Optional – Wait at the Cafe",
+      "tipId": "mission-thats-where-the-money-is-wait-at-the-cafe"
+    },
+    {
+      "name": "Call Valentina Back",
+      "time": "7:52:18",
+      "tipId": "mission-call-valentina-back"
+    },
+    {
+      "name": "Sunset",
+      "time": "7:54:57",
+      "note": "Stop by the Front Desk – save before this",
+      "tipId": "mission-sunset-stop-by-the-front-desk"
+    },
+    {
+      "name": "Starting From Zero",
+      "time": "8:08:50",
+      "note": "Last mission of the chapter",
+      "tipId": "mission-starting-from-zero"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Perfect Score",
+      "title": "GTA 6 Gameplay Walkthrough Full Chapter 4: Vice City, Baby (No Commentary)",
+      "url": "https://www.youtube.com/watch?v=qYBCLhD0eH0",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    },
+    {
+      "creator": "ZoneX",
+      "title": "Don't Finish Chapter 4 In GTA 6 Until You Do This (Missables)",
+      "url": "https://www.youtube.com/watch?v=vnRKCWObISQ",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    },
+    {
+      "creator": "Jay Dunna",
+      "title": "10 Things You NEED to do FIRST in CHAPTER 4 GTA 6",
+      "url": "https://www.youtube.com/watch?v=MMzCTadB5lw",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "tags": [
+    "chapter 4",
+    "vice city baby",
+    "mission list",
+    "walkthrough",
+    "story",
+    "vcia takedown",
+    "airport heist",
+    "abe",
+    "raul",
+    "nate",
+    "kordell"
+  ],
+  "dateAdded": "2026-11-29"
+}

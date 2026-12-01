@@ -1,0 +1,48 @@
+{
+  "id": "mission-read-the-label-retrieve-the-cellerica-van",
+  "title": "Read the Label (Retrieve the Cellerica Van)",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Recover a stolen Cellerica van and park it at the warehouse in Belville.",
+  "description": "Andy and Cecilia give this quest in Chapter 3 after Peach!. Do other tasks until Cecilia reaches out, which takes a while and only happens as Lucia. The mission is marked in the north of Vice City.\n\nIt is short: knock out the two junkies at the van, then drive it to the dropoff.",
+  "steps": [
+    "Go to the marked spot in north Vice City.",
+    "Knock out the two junkies by the van.",
+    "Get in the van and drive to the drop-off in Belville.",
+    "Park it in the yellow spot at the warehouse.",
+    "Keep doing other tasks as Lucia until Andy sends the final mission."
+  ],
+  "reward": "$1800 from Cecilia via BuckMe",
+  "location": "Vice City",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "andy",
+    "cecilia",
+    "cellerica",
+    "van",
+    "belville",
+    "lucia",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Read the Label (Retrieve the Cellerica Van) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-read-the-label-retrieve-the-cellerica-van-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ZaFrostPet",
+      "title": "Read the Label FULL GUIDE GTA 6",
+      "url": "https://www.youtube.com/watch?v=mFL8tFXRm_U",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "mFL8tFXRm_U"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mission-blood-sweat-and-gear-work-out",
+  "title": "Blood Sweat and Gear (Work Out)",
+  "category": "story",
+  "chapter": 4,
+  "order": 115,
+  "summary": "Work out on Kordell's Trauma Floor to earn the crew's trust.",
+  "description": "Return to Ajax Gym as Lucia after Making Gainz. Lucia only. You can now freely enter the Trauma Floor.\n\nThere is no reward.",
+  "steps": [
+    "Go to the Trauma Floor inside the gym.",
+    "Change into workout clothes at the locker on the right.",
+    "Go down the steps and talk to Nate.",
+    "Use any marked equipment near Raina, then near Nate and Francisco.",
+    "Go up on the stage and use the deadlift setup.",
+    "Talk to Kordell when he approaches, then speak to the other crew members and leave the gym."
+  ],
+  "reward": "None",
+  "location": "Vice Beach > Washington Beach (Oldby Island)",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "nate",
+    "raina",
+    "francisco",
+    "kordell",
+    "trauma floor",
+    "ajax gym",
+    "lucia"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Blood Sweat and Gear (Work Out) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-blood-sweat-and-gear-work-out-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Slizzy",
+      "title": "💪 GTA 6 – [VCIA TAKEDOWN] BLOOD SWEAT AND GEAR (WORK OUT) | FULL WALKTHROUGH",
+      "url": "https://www.youtube.com/watch?v=Exd-oTeN4sM",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    }
+  ],
+  "video": {
+    "id": "Exd-oTeN4sM"
+  }
+}

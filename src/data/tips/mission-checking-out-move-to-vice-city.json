@@ -1,0 +1,49 @@
+{
+  "id": "mission-checking-out-move-to-vice-city",
+  "title": "Checking Out (Move to Vice City)",
+  "category": "story",
+  "chapter": 2,
+  "order": 62,
+  "summary": "Fight off the corrupt cops at the motel and escape to Vice City.",
+  "description": "Finish all other Chapter 2 main missions and have at least $15,000. Your partner then calls about an article from Cal and the motel is marked as the start.\n\nThis is a point of no return: starting it ends Chapter 2 and Starlet Motel is permanently no longer your home. If you die during the bike ride there can be a bug where Jason vanishes as an objective and the police search area stays; restart the mission to fix it.",
+  "steps": [
+    "Return to your room and interact with the bathroom door to start the cutscene.",
+    "Pick up the shotgun from the bed, defeat the corrupt cops and head to the cafeteria where Lucia is.",
+    "As Lucia, keep shooting the enemies.",
+    "Follow Jason to the road, shoot the biker who drives at Lucia and take his bike, then follow Jason’s car without crashing.",
+    "When prompted, drive close and jump to the car.",
+    "As Lucia, shoot the police car tires while Jason drives, until the Vice City arrival that starts Chapter 3."
+  ],
+  "reward": "None",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "vice city",
+    "cal",
+    "dre'quan",
+    "corrupt cops",
+    "motorcycle",
+    "point of no return",
+    "chapter 3"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Checking Out (Move to Vice City) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-checking-out-move-to-vice-city-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #35 - Checking Out (Chapter 2) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=ALuzezVU_JQ",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "video": {
+    "id": "ALuzezVU_JQ"
+  }
+}

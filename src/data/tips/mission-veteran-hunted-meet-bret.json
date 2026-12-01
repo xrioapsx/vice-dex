@@ -1,0 +1,50 @@
+{
+  "id": "mission-veteran-hunted-meet-bret",
+  "title": "Veteran Hunted (Meet Bret)",
+  "category": "story",
+  "chapter": 2,
+  "order": 60,
+  "optional": true,
+  "summary": "Jason hunts a deer with his old army friend Bret as a hunting tutorial.",
+  "description": "Bret Vogel texts Jason, and only Jason, at some point after Coffee Break while you build up $15,000. The mission is marked in the far north in Lummox County. Jason must go alone, as it will not start with Lucia present.\n\nBret gives you the unique hunting rifle Killtelligence SM-69, which you can get again from any weapons locker. A one-shot heart or head kill keeps the carcass in pristine condition. For the 100% checklist you must study 100 of 255 animals.",
+  "steps": [
+    "Play as Jason, go to the marked cabin alone, and get in Bret’s truck.",
+    "Drive to the marked spot in the woods and follow the white scent trail, which turns yellow near the deer.",
+    "Equip a sniper rifle or binoculars and study the deer.",
+    "Shoot it with the hunting rifle, ideally one shot to the heart or head.",
+    "Pick up the carcass and put it in the back of Bret’s truck.",
+    "Drive back to the cabin and carry the deer into the open processing house."
+  ],
+  "reward": "$500 from Bret via BuckMe; unique weapon Killtelligence SM-69",
+  "location": "Lummox County",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "bret vogel",
+    "hunting",
+    "deer",
+    "killtelligence",
+    "lummox county",
+    "rifle",
+    "jason only"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Veteran Hunted (Meet Bret) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-veteran-hunted-meet-bret-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Veteran Hunted (Meet Bret) - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=cWie-vmiDUk",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "cWie-vmiDUk"
+  }
+}

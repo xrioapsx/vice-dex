@@ -1,0 +1,40 @@
+{
+  "id": "mission-dirty-work-deal-with-raina",
+  "title": "Dirty Work (Deal with Raina)",
+  "category": "story",
+  "chapter": 4,
+  "order": 121,
+  "summary": "Photograph Raina through a motel window to turn Kordell's crew against her.",
+  "description": "Starts at the planning room once you have finished Too Much Baggage and Cash Injections, which means no VCIA Takedown prep missions remain. Andrea's plan is for Jason to pose as someone hiring Raina while Lucia takes photos. Either character can start it.\n\nThe containers Jason points out are a good vantage point because they look straight into the motel windows.",
+  "steps": [
+    "Go to the planning room as Jason or Lucia to meet Andrea.",
+    "Drive to the Velvet Palm Motel in Tequesta.",
+    "As Lucia, choose a vantage point (the containers work well).",
+    "As Jason, press the prompts to resist Raina until you open the window.",
+    "As Lucia, take photos through the window where you can see Jason; she leaves on her own after a few.",
+    "As Jason, drive around the building and meet Lucia in the alley.",
+    "Next day as Lucia, go upstairs and out to the gym pool and speak to Nate."
+  ],
+  "reward": "None",
+  "location": "Vice City > Stockyard",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "raina",
+    "andrea",
+    "velvet palm motel",
+    "tequesta",
+    "photos",
+    "nate",
+    "vantage point"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Dirty Work (Deal with Raina) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-dirty-work-deal-with-raina-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

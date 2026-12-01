@@ -1,0 +1,51 @@
+{
+  "id": "mission-down-to-earth",
+  "title": "Down to Earth",
+  "category": "story",
+  "chapter": 1,
+  "order": 21,
+  "summary": "Do a drug run by sea plane with Lucia, then hide the drugs before her parole officer arrives.",
+  "description": "Brian gives this one after you finish Clean Up After Donnie and Buck Me. Talk to him in his marina office once the mission is marked.\n\nShooting enemies in the arms and legs keeps them alive and builds professional reputation, while killing builds violent reputation; either is fine. The mission ends by unlocking the first of 18 meditation spots.",
+  "steps": [
+    "Talk to Brian at the marina and follow him to Cal's boat.",
+    "Use the pressure washer on the boat until the green dirt is gone; Lucia then arrives.",
+    "Fly the sea plane with Lucia to the marker in far north-west Mariana County and land near the boat.",
+    "Fish the thrown drug package out of the water.",
+    "Defeat the smugglers in the gunfight, since you brought no payment.",
+    "Fly to three marked spots and land near each to drop packages; the third is dropped from the air after the coastguard gets suspicious.",
+    "Hurry home when Lucia's parole officer is on the way, and hide the drugs in the washing machine below the house.",
+    "Watch Lucia handle the officer, then follow her to meditate on the terrace."
+  ],
+  "reward": "None",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "brian",
+    "cal",
+    "seaplane",
+    "parole officer",
+    "meditation"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Down to Earth Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-down-to-earth-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #14 - Down to Earth (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=Se-zLoWvB68",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "Se-zLoWvB68"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "mission-hit-avery-pawn",
+  "title": "Hit Avery Pawn",
+  "category": "story",
+  "chapter": 2,
+  "order": 56,
+  "optional": true,
+  "summary": "Rob the Avery pawn shop in Port Gellhorn, escape the police and fence the loot.",
+  "description": "Lucia suggests this optional job; it is one of four marked on the map after Coffee Break.\n\nBreaking a display case or door calls the cops and gives a 2-star wanted level. Leaving fast avoids them but means less loot.",
+  "steps": [
+    "Go to the pawn shop in Port Gellhorn.",
+    "Aim your gun at the staff; they may reveal the safe combination, which varies.",
+    "Smash the display cases for jewelry and open the safe in the back.",
+    "Escape the police search area; a fast sports bike through traffic or going off-road works well.",
+    "Optionally stash the stolen goods at Dunk’s Trailer in Port Gellhorn for money."
+  ],
+  "reward": "Money depending on how much you steal",
+  "location": "Kelly County > Port Gellhorn",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "pawn shop",
+    "robbery",
+    "jewelry",
+    "safe",
+    "dunk",
+    "fence",
+    "avery"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Hit Avery Pawn Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-hit-avery-pawn-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Kibbles Gaming",
+      "title": "GTA 6 Avery Pawn Shop Robbery Guide, Safe Code, Hit Avery Pawn Mission Guide",
+      "url": "https://www.youtube.com/watch?v=UIH5Nvoa1r4",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    }
+  ],
+  "video": {
+    "id": "UIH5Nvoa1r4"
+  }
+}

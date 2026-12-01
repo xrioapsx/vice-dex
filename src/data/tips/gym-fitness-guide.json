@@ -1,0 +1,137 @@
+{
+  "id": "gym-fitness-guide",
+  "title": "Gym & Fitness Guide: Max Strength, Muscle and Cardio",
+  "category": "activities",
+  "summary": "How workout windows, Strength and Cardio work, how to level up faster, and where every gym is.",
+  "description": "Both Jason and Lucia have Strength and Cardio levels. You train in workout windows: lift until the ring in your phone’s Fitness app reaches the limit for that window, then eat and sleep before the next one. A protein shake shortens the wait for your next workout. Skip windows and your Strength (and muscle) slowly drops again.\n\nHigher Strength builds visible muscle and raises max health, and it improves your melee. Cardio is trained separately, for example on the punching bag under Jason’s house.",
+  "steps": [
+    "Go to a gym from the list and start a Strength workout.",
+    "Hold both triggers to lift and ease off slowly to lower. The set ends if your stamina runs out.",
+    "Stop when the ring in the Fitness app reaches the white line for this window.",
+    "Eat afterwards. A protein shake shortens the wait before your next window.",
+    "Sleep, then train again at the next window. Train Cardio too, and level up both characters."
+  ],
+  "reward": "Higher Strength and Cardio, more muscle and more max health",
+  "detail": "full",
+  "video": {
+    "id": "et53D7pG-D8"
+  },
+  "items": [
+    {
+      "group": "How it works",
+      "name": "How the fitness system works",
+      "time": "0:30"
+    },
+    {
+      "group": "How it works",
+      "name": "When you can start working out",
+      "time": "1:22"
+    },
+    {
+      "group": "How it works",
+      "name": "Level up Strength and Cardio",
+      "time": "2:24"
+    },
+    {
+      "group": "How it works",
+      "name": "Workout windows and faster gains",
+      "time": "5:28"
+    },
+    {
+      "group": "How it works",
+      "name": "Level up Jason and Lucia together",
+      "time": "7:01"
+    },
+    {
+      "group": "How it works",
+      "name": "Permanent stat increases",
+      "time": "10:44"
+    },
+    {
+      "group": "Gyms",
+      "name": "Dynamix Fitness Gym",
+      "time": "11:09"
+    },
+    {
+      "group": "Gyms",
+      "name": "Muscle Sands",
+      "time": "11:37"
+    },
+    {
+      "group": "Gyms",
+      "name": "Grand Majestic Gym",
+      "time": "11:56"
+    },
+    {
+      "group": "Gyms",
+      "name": "Vice Seven Condominiums Gym",
+      "time": "12:17"
+    },
+    {
+      "group": "Gyms",
+      "name": "Zenith",
+      "time": "12:40"
+    },
+    {
+      "group": "Gyms",
+      "name": "Venus Fitness",
+      "time": "12:58"
+    },
+    {
+      "group": "Gyms",
+      "name": "Aichi Condominiums Outdoor Gym",
+      "time": "13:07"
+    },
+    {
+      "group": "Gyms",
+      "name": "Ajax Gym",
+      "time": "13:28"
+    },
+    {
+      "group": "Gyms",
+      "name": "Y Hotel Fitness Club",
+      "time": "13:58"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Arekkz Gaming",
+      "title": "GTA 6 - How to Get MAX Strength, Muscle & Cardio FAST! Ultimate Gym Fitness Guide",
+      "url": "https://www.youtube.com/watch?v=et53D7pG-D8",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    },
+    {
+      "creator": "GTA VI DAILY",
+      "title": "GTA 6: Work Out Like This and Jason Gets Bigger (+Max Health) 💪",
+      "url": "https://www.youtube.com/watch?v=XfzdOtajFyQ",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Lucia’s Lookout",
+      "title": "The GTA 6 Gym Secret Most Players Skip 💪",
+      "url": "https://www.youtube.com/watch?v=3DaYEgJbWIU",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    },
+    {
+      "creator": "Legacy Gaming",
+      "title": "Grand Theft Auto 6 - Wish I Knew Sooner | Tips, Tricks, & Game Knowledge for New Players",
+      "url": "https://www.youtube.com/watch?v=EZMBUJ4TSYY",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    }
+  ],
+  "tags": [
+    "gym",
+    "fitness",
+    "workout",
+    "strength",
+    "cardio",
+    "muscle",
+    "protein shake",
+    "health"
+  ],
+  "dateAdded": "2026-11-29"
+}

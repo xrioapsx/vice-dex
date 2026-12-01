@@ -1,0 +1,47 @@
+{
+  "id": "mission-petes-deliveries-southpoint-airfield-avery-allen-co",
+  "title": "Pete's Deliveries (Southpoint Airfield, Avery Allen & Co.)",
+  "category": "side",
+  "chapter": 4,
+  "summary": "Complete Pete's last three timed package runs from Southpoint Airfield, Avery Allen & Co. and a final Leonard County start.",
+  "description": "After Backseat Pilot, wait for Pete's call; the first two missions are marked together and can be done in any order. Roughly a couple of days after those, he sends a text for a fifth and final delivery mission that starts in Leonard County.\n\nEach run has 7 packages and a deadline of about 2 hours. Finishing Pete's questline counts toward Strangers & Freaks.",
+  "steps": [
+    "Southpoint Airfield (Mariana County): land on the field, grab the bag during the gunfight (beating the enemies is optional), take off and deliver all 7 by 20:00.",
+    "Avery Allen & Co. (Kelly County airstrip): land the seaplane in the water near the supplier and deliver all 7 by 14:00, avoiding red circles that cause a wanted level.",
+    "Final Deliver Packages (Leonard County): land in the field near the supplier and deliver all 7 before 08:00."
+  ],
+  "reward": "$20,000 per delivery mission if delivering all packages in the time limit, and the questline counts toward the Strangers & Freaks trophy/achievement",
+  "location": "Mariana County (Southport Airfield) & Kelly County (Avery Allen & Co.)",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "pilot pete",
+    "deliveries",
+    "southpoint airfield",
+    "avery allen",
+    "seaplane",
+    "time limit",
+    "jason",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Pete’s Deliveries (Southpoint Airfield, Avery Allen & Co.) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-petes-deliveries-southpoint-airfield-avery-allen-co-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Pete’s Deliveries: Southpoint Airfield - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=Bl8ky-YWNCo",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "Bl8ky-YWNCo"
+  }
+}

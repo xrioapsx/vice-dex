@@ -1,0 +1,45 @@
+{
+  "id": "mission-home-sweet-home",
+  "title": "Home Sweet Home",
+  "category": "story",
+  "chapter": 1,
+  "order": 34,
+  "summary": "As Lucia, fight off intruders at the burning house and slip out of a police manhunt.",
+  "description": "This starts immediately after Tourist Trap, as soon as you control Lucia at Jason's house. You cannot get the cash stash: the house is about to explode.\n\nOnce clear of the house, a manhunt begins. Avoid being seen by police.",
+  "steps": [
+    "Enter the house and fend off the two robbers who set it on fire.",
+    "Run out the front door before it explodes.",
+    "Stay crouched and move through the dark toward the main road through Key Lento.",
+    "Steal a car or go on foot, avoiding police, until you near the edge of the search area and a cutscene starts Discharge Time."
+  ],
+  "reward": "None",
+  "location": "Mariana County > Key Lento > Jason's House",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "lucia",
+    "house",
+    "fire",
+    "manhunt",
+    "police"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Home Sweet Home Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-home-sweet-home-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #21 - Home Sweet Home (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=fmRmM9TRphE",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "fmRmM9TRphE"
+  }
+}

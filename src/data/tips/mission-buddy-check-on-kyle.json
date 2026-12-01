@@ -1,0 +1,49 @@
+{
+  "id": "mission-buddy-check-on-kyle",
+  "title": "Buddy? (Check on Kyle)",
+  "category": "story",
+  "chapter": 3,
+  "order": 73,
+  "optional": true,
+  "summary": "Check on Kyle at his farm, where you choose between letting him beat the police or helping them for money.",
+  "description": "The third Kyle quest, after Check Out McKittrick Farm and Collect Chemicals for Kyle. Kyle texts you and marks it on the map after a long delay, in some cases halfway through Chapter 3. Either ending counts toward Strangers & Freaks. The note lists the chapter as 2 in one place.\n\nEnding 1 pays nothing. Ending 2 pays $5000 if you kill Kyle before he kills the police.",
+  "steps": [
+    "Go to Kyle's farm, which the police have locked down.",
+    "Ending 1: hide near the farm, watch from a distance and do not talk to the police chief.",
+    "Ending 1: after Kyle kills the police, talk to him; you can hug him, which costs a little health.",
+    "Ending 2: approach the police and choose \"Kyle's Friend\", then \"I'm fine\".",
+    "Ending 2: follow the Mutandis agent, put on the hazmat suit and enter the barn.",
+    "Ending 2: kill the mutated Kyle quickly to get $5000 through BuckMe."
+  ],
+  "reward": "$5000 if you help the police defeat Kyle; none if you let Kyle defeat the police",
+  "location": "Kyle's farm",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "kyle",
+    "mutant",
+    "farm",
+    "hazmat",
+    "strangers and freaks",
+    "police"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Buddy? (Check on Kyle) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-buddy-check-on-kyle-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Jun Guides",
+      "title": "GTA 6 Buddy? Walkthrough (Strangers & Freaks Mission)",
+      "url": "https://www.youtube.com/watch?v=a2fXgWPPaBw",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "a2fXgWPPaBw"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mission-rauls-next-job",
+  "title": "Raul's Next Job",
+  "category": "story",
+  "chapter": 3,
+  "order": 85,
+  "summary": "Wait for Raul to contact you about the next job.",
+  "description": "This pure waiting task appears in the map's story list after Credit Check, with no marker, as a mandatory pink main mission. Raul usually calls within about a day.\n\nIt completes automatically when he calls and starts Sinfrontera National Bank (Scope Out the Bank), which begins The Cartel Heist questline.",
+  "steps": [
+    "Do other missions or sleep to pass time.",
+    "Answer Raul's call; this completes the mission."
+  ],
+  "reward": "None",
+  "location": "Vice City",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "raul",
+    "waiting",
+    "cartel heist",
+    "phone call"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Raul’s Next Job Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-rauls-next-job-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "How to Everything",
+      "title": "GTA 6 - RAUL'S NEXT JOB Mission Guide",
+      "url": "https://www.youtube.com/watch?v=daS4mNnxRcU",
+      "platform": "youtube",
+      "published": "2026-11-30"
+    }
+  ],
+  "video": {
+    "id": "daS4mNnxRcU"
+  }
+}

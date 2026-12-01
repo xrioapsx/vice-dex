@@ -1,0 +1,46 @@
+{
+  "id": "mission-impounded-vehicle",
+  "title": "Impounded Vehicle",
+  "category": "story",
+  "chapter": 2,
+  "order": 58,
+  "optional": true,
+  "summary": "Break Lucia’s car out of the impound lot near the Port Gellhorn police station.",
+  "description": "Lucia gives this optional task after Coffee Break. Her car is impounded automatically after Breakfast Run and shows as a green car icon.\n\nIt works as a tutorial for recovering impounded vehicles. Using your personal car for crimes and leaving it in the police search area gets it impounded; stolen cars do not have this problem. Later, the Scooter Bros. app lets you retrieve impounded cars for a fee, or free with premium daily credits.",
+  "steps": [
+    "Go to the green car icon in Port Gellhorn near the police station.",
+    "Drive through the fence; two cops see it and give you 2 stars.",
+    "Get in the car quickly and escape the police."
+  ],
+  "reward": "Lucia’s personal vehicle back",
+  "location": "Kelly County > Port Gellhorn",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "impound",
+    "lucia",
+    "car",
+    "police station",
+    "scooter bros",
+    "port gellhorn"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Impounded Vehicle Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-impounded-vehicle-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - Impounded Vehicle - Full Quest Walkthrough",
+      "url": "https://www.youtube.com/watch?v=EzY97aDwr-8",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "EzY97aDwr-8"
+  }
+}

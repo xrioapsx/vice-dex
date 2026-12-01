@@ -1,0 +1,233 @@
+{
+  "id": "story-chapter-3-missions",
+  "title": "Chapter 3: T.A.D.M. – All Missions in Order",
+  "category": "story",
+  "chapter": 3,
+  "summary": "Every Chapter 3 story mission from Welcome to Vice City to The Cartel Heist, with the heist setups marked.",
+  "description": "Chapter 3, “T.A.D.M.”, opens up Vice City. This checklist follows Perfect Score’s full Chapter 3 walkthrough, which sticks to the story missions. BeardBear’s Chapter 3 video has a longer list (35 entries) because it mixes in side strands: Yago’s street races (Join a Street Race, Bumper to Bumper, Race Against Yago, Brother to Brother), Bret’s Veteran Hunted, Billy’s Mall Rats and The Last Mile: Passing the Torch.\n\nMany missions are for one character only, which is noted below. The missions marked as Cartel Heist setups prepare the big bank job that ends the chapter, and there is no mission replay, so play them carefully.",
+  "steps": [
+    "Play the missions in the order below. Tap a timestamp to jump to that mission in the video.",
+    "Switch characters when a mission is marked “Jason only” or “Lucia only”.",
+    "Take the four Cartel Heist setups seriously. How well you do them affects the heist.",
+    "Make a manual save in a new slot before The Cartel Heist.",
+    "The Cartel Heist unlocks “Break the Bank”, and finishing the chapter unlocks “Vice City, Baby!”."
+  ],
+  "reward": "“Break the Bank” and “Vice City, Baby!” trophies",
+  "detail": "video",
+  "video": {
+    "id": "Su4Th6NDrLA"
+  },
+  "items": [
+    {
+      "name": "Welcome to Vice City",
+      "time": "0:00",
+      "tipId": "mission-welcome-to-vice-city"
+    },
+    {
+      "name": "Dealer’s Choice",
+      "time": "13:52",
+      "note": "Jason only",
+      "tipId": "mission-dealers-choice-go-see-drequan"
+    },
+    {
+      "name": "Dubious Provenance Part 1",
+      "time": "37:06",
+      "note": "Visit the Antique Store",
+      "tipId": "mission-dubious-provenance-visit-the-antique-store"
+    },
+    {
+      "name": "Boobie Time",
+      "time": "45:00",
+      "note": "Jason only",
+      "tipId": "mission-boobie-time-talk-to-boobie"
+    },
+    {
+      "name": "Tyrone, Here Kitty Kitty",
+      "time": "59:53",
+      "note": "Jason only",
+      "tipId": "mission-here-kitty-kitty-speak-with-tyrone"
+    },
+    {
+      "name": "Mami Knows Best",
+      "time": "1:09:27",
+      "note": "Lucia only",
+      "tipId": "mission-mami-knows-best-catch-up-with-mia"
+    },
+    {
+      "name": "Yasmani’s Jewelry Jobs",
+      "time": "1:28:47",
+      "note": "Hit Donovan Banks & Co, Casa de Empeno and Richardson Jewelry, then sell the jewelry to Yasmani",
+      "tipId": "mission-yasmanis-jewelry-jobs"
+    },
+    {
+      "name": "Meet the Heders",
+      "time": "1:41:48",
+      "tipId": "mission-meet-the-heders"
+    },
+    {
+      "name": "Car Service",
+      "time": "2:09:15",
+      "note": "Lucia only",
+      "tipId": "mission-car-service-steal-the-car-for-raul"
+    },
+    {
+      "name": "Send Money to Lorena",
+      "time": "2:16:10",
+      "tipId": "mission-send-money-to-lorena"
+    },
+    {
+      "name": "Top Billing",
+      "time": "2:20:04",
+      "tipId": "mission-top-billing-watch-the-real-dimez"
+    },
+    {
+      "name": "First Impressions",
+      "time": "2:43:30",
+      "tipId": "mission-first-impressions-meeting-with-raul"
+    },
+    {
+      "name": "Send More Money to Lorena",
+      "time": "2:48:59",
+      "tipId": "mission-send-more-money-to-lorena"
+    },
+    {
+      "name": "First Impressions (continued)",
+      "time": "2:50:44",
+      "tipId": "mission-first-impressions-meeting-with-raul"
+    },
+    {
+      "name": "Crosstown Traffic",
+      "time": "3:05:23",
+      "note": "Lucia only",
+      "tipId": "mission-crosstown-traffic-meet-raul"
+    },
+    {
+      "name": "Credit Check",
+      "time": "3:24:13",
+      "tipId": "mission-credit-check-meet-rauls-crew"
+    },
+    {
+      "name": "Ride Or Die",
+      "time": "3:47:11",
+      "note": "Jason only",
+      "tipId": "mission-ride-or-die-meet-drequan"
+    },
+    {
+      "name": "Caught Slipping",
+      "time": "4:02:35",
+      "tipId": "mission-caught-slipping"
+    },
+    {
+      "name": "Sinfrontera National Bank",
+      "time": "4:10:28",
+      "note": "Cartel Heist setup",
+      "tipId": "mission-sinfrontera-national-bank-scope-out-the-bank"
+    },
+    {
+      "name": "Security Expert",
+      "time": "4:22:12",
+      "note": "Cartel Heist setup",
+      "tipId": "mission-security-expert"
+    },
+    {
+      "name": "Company Property",
+      "time": "4:32:05",
+      "note": "Cartel Heist setup",
+      "tipId": "mission-company-property"
+    },
+    {
+      "name": "Clonin’ Keys, Makin’ GS",
+      "time": "4:54:24",
+      "tipId": "mission-clonin-keys-makin-gs-steal-the-zorrusso-for-randy"
+    },
+    {
+      "name": "Cooties",
+      "time": "5:03:56",
+      "tipId": "mission-cooties-shoot-the-music-video"
+    },
+    {
+      "name": "Safe Word",
+      "time": "5:15:41",
+      "note": "Cartel Heist setup",
+      "tipId": "mission-safe-word-steal-the-practice-safe"
+    },
+    {
+      "name": "The Missing Link",
+      "time": "5:32:19",
+      "note": "Cartel Heist setup – Lucia only",
+      "tipId": "mission-the-missing-link-meet-andrea"
+    },
+    {
+      "name": "South Leonida Real Estate",
+      "time": "5:53:43",
+      "note": "Lucia only",
+      "tipId": "mission-south-leonida-real-estate-meet-mia"
+    },
+    {
+      "name": "Dubious Provenance Part 2",
+      "time": "6:18:01",
+      "note": "Find Halifax",
+      "tipId": "mission-dubious-provenance-visit-the-antique-store"
+    },
+    {
+      "name": "Hidden Charges",
+      "time": "6:30:07",
+      "note": "Cartel Heist setup",
+      "tipId": "mission-hidden-charges"
+    },
+    {
+      "name": "Bricked Up",
+      "time": "6:45:04",
+      "tipId": "mission-bricked-up-return-to-the-apartment"
+    },
+    {
+      "name": "Dubious Provenance Part 3",
+      "time": "7:08:16",
+      "note": "Speak With Evelyn",
+      "tipId": "mission-dubious-provenance-visit-the-antique-store"
+    },
+    {
+      "name": "The Cartel Heist",
+      "time": "7:19:42",
+      "note": "Unlocks “Break the Bank”",
+      "tipId": "mission-the-cartel-heist"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Perfect Score",
+      "title": "GTA 6 Gameplay Walkthrough Full Chapter 3: T.A.D.M. (No Commentary)",
+      "url": "https://www.youtube.com/watch?v=Su4Th6NDrLA",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    },
+    {
+      "creator": "BeardBear",
+      "title": "GTA 6 - Chapter 3 FULL GAME Walkthrough (No Commentary Gameplay)",
+      "url": "https://www.youtube.com/watch?v=ypSCU_GuCCA",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    },
+    {
+      "creator": "Jay Dunna",
+      "title": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+      "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "tags": [
+    "chapter 3",
+    "t.a.d.m.",
+    "vice city",
+    "mission list",
+    "walkthrough",
+    "story",
+    "cartel heist",
+    "raul",
+    "yasmani",
+    "dre'quan",
+    "boobie"
+  ],
+  "dateAdded": "2026-11-29"
+}

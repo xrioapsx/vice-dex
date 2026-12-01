@@ -1,0 +1,52 @@
+{
+  "id": "mission-day-release-meet-mattia-kat",
+  "title": "Day Release (Meet Mattia & Kat)",
+  "category": "story",
+  "chapter": 1,
+  "order": 25,
+  "summary": "Party on a yacht and in Vice City with Mattia and Kat, then escape security by jumping into a pool.",
+  "description": "A call from Mattia after Down to Earth starts this mission. It begins at the Rusty Anchor bar when you order a drink from the back bartender.\n\nMost choices here do not matter. Taking Lucia with Jason and holding hands at certain moments can improve their relationship (heart icon).",
+  "steps": [
+    "Order a drink at Rusty Anchor; Burim removes Lucia's ankle monitor, and shaking Mattia's hand is optional.",
+    "Take the boat behind the bar to the yacht off Vice City.",
+    "Race a jet ski against Mattia; winning does not matter. Lucia can join Jason for a relationship boost.",
+    "As Lucia, shoot champagne bottles in slow motion; hitting all gets a comment from Jason.",
+    "Pick a dress from Kat, then find Mattia in the room two decks below.",
+    "Follow Mattia's car through Vice City to Huxley Motel; resetting a crashed car repairs it.",
+    "Enter the Nine1Nine night club, talk to Mattia, and dance with Jason.",
+    "Take the right door at the end of the hotel hallway, then jump from the balcony into the pool."
+  ],
+  "reward": "None",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "mattia",
+    "kat",
+    "yacht",
+    "jet ski",
+    "vice city",
+    "nine1nine"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Day Release (Meet Mattia & Kat) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-day-release-meet-mattia-kat-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #16 - Day Release (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=slPlJaZG8ww",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "slPlJaZG8ww"
+  }
+}

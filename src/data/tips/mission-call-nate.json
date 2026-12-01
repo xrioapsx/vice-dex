@@ -1,0 +1,31 @@
+{
+  "id": "mission-call-nate",
+  "title": "Call Nate",
+  "category": "story",
+  "chapter": 4,
+  "order": 119,
+  "summary": "Phone Nate as Lucia to set up a hangout.",
+  "description": "Lucia only. After Amateur Hour, Lucia texts Raul and a few minutes later Nate texts her, adding this to the map's story mission list. It has no map marker.\n\nCalling Nate immediately marks the next mission, Cash Injections.",
+  "steps": [
+    "Open the phone and call Nate, or highlight the quest on the map and use the call prompt.",
+    "Nate then marks Cash Injections (Hang Out With Nate) on the map."
+  ],
+  "reward": "None, but marks the next main mission Cash Injections (Hang Out With Nate)",
+  "location": "Anywhere (via phone call)",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "nate",
+    "lucia",
+    "phone call"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Call Nate Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-call-nate-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

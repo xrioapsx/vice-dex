@@ -1,0 +1,48 @@
+{
+  "id": "mission-boobie-time-talk-to-boobie",
+  "title": "Boobie Time (Talk to Boobie)",
+  "category": "story",
+  "chapter": 3,
+  "order": 72,
+  "summary": "Drive Boobie on his collection errands, chase down thieves by river, and meet Yasmani.",
+  "description": "Boobie gives this to Jason at the Jack of Hearts once Dubious Provenance Part 1 is done. He needs a driver while collecting payments.\n\nThe mission unlocks Yasmani as a goods drop-off, and he pays more for Jewelry and Marked Bills than other drop-offs.",
+  "steps": [
+    "Meet Boobie at the Jack of Hearts as Jason and take the driver's seat of his car.",
+    "Drive to the first pick-up a few blocks south and wait. Then go to the second one to the southwest and honk.",
+    "Drive south to the building by the river in the city center.",
+    "After the scene, chase the bag thieves down the river on the seashark and take them out; they end up circling in a dead end.",
+    "Drive over the bag to pick it up, return to Boobie, and get back in his car.",
+    "Drive across the river to the smoke shop and go inside to meet Yasmani."
+  ],
+  "reward": "Yasmani unlocked as a Drop Off - Goods",
+  "location": "Vice City > Crosstown",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "boobie",
+    "yasmani",
+    "seashark",
+    "smoke shop",
+    "crosstown",
+    "drop-off"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Boobie Time (Talk to Boobie) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-boobie-time-talk-to-boobie-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Boobie Time (Talk to Boobie - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=-BWqzOICZqQ",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "-BWqzOICZqQ"
+  }
+}

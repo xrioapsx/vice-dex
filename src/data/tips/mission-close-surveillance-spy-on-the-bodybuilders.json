@@ -1,0 +1,43 @@
+{
+  "id": "mission-close-surveillance-spy-on-the-bodybuilders",
+  "title": "Close Surveillance (Spy on the Bodybuilders)",
+  "category": "story",
+  "chapter": 4,
+  "order": 129,
+  "summary": "Use a drone to follow Nate and Cisco and bug Omar's apartment.",
+  "description": "Karim starts this after Power Play; meet him at the van on the top floor of the marked Ocean Beach parking garage. Jason only. You mostly fly a drone that holds its height; use the triggers to go up or down.\n\nKarim later reveals footage decrypted from the hard drive showing Senator Camilia Fuentes. Retrieving the drone gives a Professional bonus.",
+  "steps": [
+    "Fly the drone to the marked building, The Calique.",
+    "Search the roof near the white boxes for the bodybuilders under the small roof on the north side, and fill the audio bar to hear them.",
+    "Find Cisco's car in the alley to the right of the elevator.",
+    "Follow their car while keeping the bar green, without dropping to ground level.",
+    "Enter the apartment through the open door on the third balcony Karim names.",
+    "Place cameras at the marked spots: two in the living room, then the counter corner, top of the fridge and shelf near the front door, and last the bedroom shelf right of the bed, avoiding Omar.",
+    "Switch between cameras to watch the interrogation.",
+    "Fly the drone out before they find it, back to the van marked with a green square.",
+    "Get in the car and drop Lucia in the alley near Ajax Gym."
+  ],
+  "reward": "None",
+  "location": "Vice Beach > Ocean Beach",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "karim",
+    "drone",
+    "omar",
+    "nate",
+    "francisco",
+    "the calique",
+    "cameras",
+    "camilia fuentes"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Close Surveillance (Spy on the Bodybuilders) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-close-surveillance-spy-on-the-bodybuilders-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "mission-pool-day",
+  "title": "Pool Day",
+  "category": "story",
+  "chapter": 4,
+  "order": 103,
+  "summary": "Spend a relaxed day at the pool with Lucia and get invited to a party.",
+  "description": "Not marked as a mission, it begins right after Another Life when you are Jason again. Meet Lucia on the balcony and agree to go to the pool; if you refuse she just waits for you.\n\nEddie Acosta invites you to a party here, which unlocks the optional mission Attend Eddie Acosta's Party. There is no reward.",
+  "steps": [
+    "Meet Lucia on the balcony and agree to go to the pool.",
+    "Get Lucia a Tequila Sunrise from the bar past the pool on the right.",
+    "Talk to Eddie Acosta when he stops you, accept or decline his party invite.",
+    "Give Lucia her drink.",
+    "Do some people watching with her, picking your replies.",
+    "Follow Lucia to the beach; Valentina then calls and marks the next two missions."
+  ],
+  "reward": "None",
+  "location": "Vice Beach > Washington Beach",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "lucia",
+    "eddie acosta",
+    "pool",
+    "tequila sunrise",
+    "valentina"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Pool Day Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-pool-day-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Pool Day - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=ANNw9v3Rgd8",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    }
+  ],
+  "video": {
+    "id": "ANNw9v3Rgd8"
+  }
+}

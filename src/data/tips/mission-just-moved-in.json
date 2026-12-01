@@ -1,0 +1,44 @@
+{
+  "id": "mission-just-moved-in",
+  "title": "Just Moved In",
+  "category": "story",
+  "chapter": 2,
+  "order": 39,
+  "summary": "Buy eight supplies at the convenience store across from the motel.",
+  "description": "Lucia or Jason gives this one, and it is marked on the map right after What’s in the Bag?.\n\nItems are paid for as you take them from the shelves, so you do not need to speak to the clerk.",
+  "steps": [
+    "Go to the gas station across the street from Starlet Motel and enter the Alpha Convenience Store.",
+    "Pick up the eight marked items: soda, protein bars, fruit, soup, gauze, bandanas, hair clippers and a makeup bag.",
+    "Return to your motel room."
+  ],
+  "reward": "Relationship increase",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "alpha",
+    "convenience store",
+    "supplies",
+    "lucia",
+    "motel"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Just Moved In Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-just-moved-in-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #25 - Just Moved In (Chapter 2) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=UUKIre7ujEE",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    }
+  ],
+  "video": {
+    "id": "UUKIre7ujEE"
+  }
+}

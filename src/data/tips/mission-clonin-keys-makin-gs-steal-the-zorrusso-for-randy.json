@@ -1,0 +1,49 @@
+{
+  "id": "mission-clonin-keys-makin-gs-steal-the-zorrusso-for-randy",
+  "title": "Clonin' Keys, Makin' Gs (Steal the Zorrusso for Randy)",
+  "category": "story",
+  "chapter": 3,
+  "order": 83,
+  "summary": "Steal a Zorrusso with the new Key Cloner and deliver it to Randy before its tracker alerts the police.",
+  "description": "Randy calls after Crosstown Traffic. The Zorrusso is in the Hathaway Apartments garage in Ocean Beach, a walled lot you can climb into. It has an advanced tracker: the icon above the minimap fills if you drive too slowly and then pings police. The tracker turns off near Randy's showroom.\n\nDelivering in very good condition earns a bonus. Randy's Wish List of specific high-end cars is optional for the story, but delivering them all is needed for the Supply & Demand trophy/achievement.",
+  "steps": [
+    "Climb into the garage at Hathaway Apartments in Ocean Beach and call Randy.",
+    "Open your phone and install the key cloner app; it installs for both characters.",
+    "Find the Zorrusso on the ground level, east side.",
+    "Interact with its door and use the Key Cloner; hold the stick in the right direction when the bar turns pink.",
+    "Drive fast to Randy's showroom, keeping the tracker from filling, and go through the garage door.",
+    "Follow Randy to the board and listen to his Wish List."
+  ],
+  "reward": "$21,250, plus $10,000 if delivered in good condition; Key Cloner; sell Key Cloner cars to Randy; Randy's Wish List questline",
+  "location": "Vice Beach > Ocean Beach",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "randy",
+    "zorrusso",
+    "key cloner",
+    "tracker",
+    "hathaway apartments",
+    "wish list",
+    "ocean beach"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Clonin’ Keys, Makin’ Gs (Steal the Zorrusso for Randy) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-clonin-keys-makin-gs-steal-the-zorrusso-for-randy-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ryezil",
+      "title": "GTA 6 – Clonin' Keys, Makin' GS Walkthrough (All Steps + Key Cloner)",
+      "url": "https://www.youtube.com/watch?v=KDlfT-j-5rs",
+      "platform": "youtube",
+      "published": "2026-11-30"
+    }
+  ],
+  "video": {
+    "id": "KDlfT-j-5rs"
+  }
+}

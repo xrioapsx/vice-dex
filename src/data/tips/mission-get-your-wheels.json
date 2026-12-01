@@ -1,0 +1,44 @@
+{
+  "id": "mission-get-your-wheels",
+  "title": "Get Your Wheels",
+  "category": "story",
+  "chapter": 3,
+  "order": 67,
+  "optional": true,
+  "summary": "Get a personal vehicle for Chapter 3 by recovering an impounded one or registering a new one.",
+  "description": "This optional task appears automatically after Dealer's Choice, but only through the story icon on the map. It has no marker and can be done anywhere. Both Jason's and Lucia's cars were impounded after the Chapter 2 escape.\n\nGetting one character's car back is enough, though you can do both.",
+  "steps": [
+    "Open the Scooter Bros app and pay the retrieval and delivery fee (about $700-$900) for an impounded car.",
+    "Or register another vehicle at a Pay 'n' Spray, if you have a free registration slot (you may need another garage)."
+  ],
+  "reward": "A personal vehicle for Chapter 3",
+  "location": "Can be done anywhere (no fixed location)",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "impound",
+    "scooter bros",
+    "pay 'n' spray",
+    "vehicle",
+    "garage"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Get Your Wheels Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-get-your-wheels-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Horizon Gaming",
+      "title": "GTA 6 How to Finish Get your Wheels Quest Full Guide - Grand Theft Auto VI",
+      "url": "https://www.youtube.com/watch?v=n_lZP8X1Sac",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    }
+  ],
+  "video": {
+    "id": "n_lZP8X1Sac"
+  }
+}

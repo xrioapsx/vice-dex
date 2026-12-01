@@ -1,0 +1,49 @@
+{
+  "id": "mission-car-service-steal-the-car-for-raul",
+  "title": "Car Service (Steal The Car for Raul)",
+  "category": "story",
+  "chapter": 3,
+  "order": 77,
+  "summary": "Lucia steals a Schafter V12 from a gang chop shop in Salton and delivers it to Randy at Leonida Auto World.",
+  "description": "After Meet the Heders, Raul texts from a blocked number about a day later with another test. A contact says there are Flash Grenades and a silenced Klose K17 pistol in a nearby car trunk, which helps if you want to stay quiet.\n\nAvoid shooting dogs that are not attacking you, as that gives a very negative criminal bonus. Delivering the car unlocks Randy as a vehicle drop-off for cars with Standard Trackers or items on his request list.",
+  "steps": [
+    "Go to the marked chop shop in Salton and grab the gear from the nearby trunk if you want it.",
+    "Climb the white van on the north side to reach the metal roof and watch for guards, two loaders and gate guards.",
+    "Stay unseen if you can; shooting brings more gang members through the gates.",
+    "Take the Schafter V12 in the center of the covered area, beside the small room.",
+    "Drive away fast and lose the police if spotted.",
+    "Deliver it to Leonida Auto World in the far northwest of the city."
+  ],
+  "reward": "$3000; Randy unlocked as Drop-off (Vehicles); wanted areas in Port Gellhorn and Key Lento cleared",
+  "location": "Vice City > Salton",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "raul",
+    "randy",
+    "schafter v12",
+    "chop shop",
+    "salton",
+    "leonida auto world",
+    "stealth"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Car Service (Steal The Car for Raul) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-car-service-steal-the-car-for-raul-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Gacha Chief",
+      "title": "Easy! Car Service Mission GTA 6",
+      "url": "https://www.youtube.com/watch?v=xproHAYbWME",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "xproHAYbWME"
+  }
+}

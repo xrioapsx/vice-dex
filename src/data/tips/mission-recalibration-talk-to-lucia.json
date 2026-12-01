@@ -1,0 +1,50 @@
+{
+  "id": "mission-recalibration-talk-to-lucia",
+  "title": "Recalibration (Talk to Lucia)",
+  "category": "story",
+  "chapter": 1,
+  "order": 32,
+  "summary": "Cheer up Cal with beer, a fishing trip and a grilled catch.",
+  "description": "Lucia calls during or after Don Gone and Donnie's Lost Drugs, and the mission starts when you get home.\n\nThe note warns that this is the last free-roam in Chapter 1 and recommends a permanent manual save in its own slot. It also advises putting at least $5,000 into Family Savings, since you lose pocket cash and Jason's Key Lento home for good.",
+  "steps": [
+    "Go home to Lucia after her call.",
+    "Buy any 6-pack from the liquor store fridge; it is paid when picked up.",
+    "Drive to Cal's house and talk to him on the lounger behind it.",
+    "Take the boat to the fishing spot, about two minutes away.",
+    "Cast, then when a fish bites, rotate the right stick and reel in by moving the left stick opposite to the fish's direction.",
+    "Return to Cal's dock and grill all 3 fish pieces, flipping until both sides are done.",
+    "Follow Lucia and drive her home."
+  ],
+  "reward": "None",
+  "location": "Mariana County > Key Lento > Jason's House",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "cal",
+    "fishing",
+    "grill",
+    "point of no return",
+    "save"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Recalibration (Talk to Lucia) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-recalibration-talk-to-lucia-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #19 - Recalibration (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=1w11tH5tUVU",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "1w11tH5tUVU"
+  }
+}

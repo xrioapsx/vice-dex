@@ -1,0 +1,45 @@
+{
+  "id": "mission-gear-up-pick-up-another-gun",
+  "title": "Gear Up (Pick Up Another Gun)",
+  "category": "story",
+  "chapter": 1,
+  "order": 3,
+  "summary": "Buy a longarm at Ammu-Nation, then survive a short shootout outside.",
+  "description": "Jason starts this one himself at the Ammu-Nation near his house, after finishing Gone Fishing. You can drive the car parked outside his home.\n\nYou can likely only afford the shotgun at this point. Winning the shootout or dying both end the mission with no lasting effect.",
+  "steps": [
+    "Drive to the Ammu-Nation near Jason's house.",
+    "Talk to the clerk and pick a shotgun or tactical rifle.",
+    "Leave the store; three Kingfisher members arrive in a truck and open fire.",
+    "Shoot them to get a phone call that ends the mission, or die and respawn at home; both are fine."
+  ],
+  "reward": "Longarm weapon of your choice",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "ammu-nation",
+    "shotgun",
+    "rifle",
+    "kingfishers"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Gear Up (Pick Up Another Gun) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-gear-up-pick-up-another-gun-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #3 - Gear Up (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=Lb6JyzX5gho",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "Lb6JyzX5gho"
+  }
+}

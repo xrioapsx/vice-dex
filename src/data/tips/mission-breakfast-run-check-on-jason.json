@@ -1,0 +1,51 @@
+{
+  "id": "mission-breakfast-run-check-on-jason",
+  "title": "Breakfast Run (Check on Jason)",
+  "category": "story",
+  "chapter": 2,
+  "order": 52,
+  "summary": "Jason is back on his feet, so the pair rob several stores and then lose the cops.",
+  "description": "Jason or Lucia gives this. Finish Slam Dunk and wait for Jason to call, which takes about half a day; doing other pending main missions also triggers it. The motel icon turns pink.\n\nEach robbery has a one-minute timer, which is plenty. After it you unlock Jason as playable again, and both characters get a personal vehicle.",
+  "steps": [
+    "Watch the cutscene, then drive to Hank’s Waffles.",
+    "Aim your gun at the staff to make them empty the register, grab the cash and leave.",
+    "Rob the liquor store the same way; you spawn inside each store.",
+    "Rob the thrift store the same way.",
+    "After two more robberies, get back in the car; you now have a 2-star wanted level.",
+    "Escape the police using small off-road paths.",
+    "Watch the night and morning scenes at the motel, which lead into Coffee Break."
+  ],
+  "reward": "Trust trophy/achievement; Jason and Lucia each get a personal vehicle",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "robbery",
+    "hank's waffles",
+    "liquor store",
+    "thrift store",
+    "wanted level",
+    "vicki"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Breakfast Run (Check on Jason) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-breakfast-run-check-on-jason-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #30 - Breakfast Run (Chapter 2) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=yamjaUBNw_w",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "video": {
+    "id": "yamjaUBNw_w"
+  }
+}

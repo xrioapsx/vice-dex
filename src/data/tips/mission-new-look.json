@@ -1,0 +1,43 @@
+{
+  "id": "mission-new-look",
+  "title": "New Look",
+  "category": "story",
+  "chapter": 2,
+  "order": 43,
+  "summary": "Buy a new hairstyle at the Port Gellhorn salon.",
+  "description": "Lucia starts this after Girl’s Trip (Find Painkillers); it is marked on the map. It takes about a minute.\n\nIf you are short on cash, mug someone on the street or rob another store’s register.",
+  "steps": [
+    "Go to the Pearl House Hair Salon in Port Gellhorn.",
+    "Speak to the clerk and buy any hairstyle; the mission ends right away."
+  ],
+  "reward": "None",
+  "location": "Kelly County > Port Gellhorn",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "hair salon",
+    "pearl house",
+    "hairstyle",
+    "lucia",
+    "port gellhorn"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 New Look Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-new-look-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "kopytko",
+      "title": "GTA 6 – New Look Walkthrough (Full Mission, No Commentary) | 1080p",
+      "url": "https://www.youtube.com/watch?v=ZBfgC4yZPUI",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "ZBfgC4yZPUI"
+  }
+}

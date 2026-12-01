@@ -1,0 +1,48 @@
+{
+  "id": "mission-bumper-to-bumper-mentor-yago",
+  "title": "Bumper to Bumper (Mentor Yago)",
+  "category": "story",
+  "chapter": 3,
+  "order": 76,
+  "optional": true,
+  "summary": "Help Yago upgrade his car at a mod shop, race with his crew, and escape the police.",
+  "description": "Jason only. Finish Join a Street Race first; this quest then gets marked on the map after a long delay of a few in-game days, so do other main missions meanwhile. If the map shows a lock icon, Yago is unavailable and you should sleep at the apartment (afternoon or evening works).\n\nAfter this, Yago later texts the third quest, Race Against Yago. That takes several in-game days to appear and is time-sensitive once it does.",
+  "steps": [
+    "Meet Yago at the street shop in Little Cuba and drive to the nearby mod shop.",
+    "Yago pays: pick Pro Builds > Full Kits > Custom Street Racing Build, then Performance > Boost > Nitrous Boost, and exit.",
+    "Drive to the race crew, the same place as your first race, and follow Yago on foot.",
+    "Run the race (no cash prize).",
+    "Escape the police who chase you after it.",
+    "Drive to the meetup in the north of Vice City and talk to Yago."
+  ],
+  "reward": "$500",
+  "location": "Little Cuba (Yago's restaurant)",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "yago",
+    "mod shop",
+    "nitrous",
+    "street race",
+    "strangers and freaks"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Bumper to Bumper (Mentor Yago) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-bumper-to-bumper-mentor-yago-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "IRONBOY GAMES【雑学ゲーム攻略】",
+      "title": "#24 [GTA 6 Main Mission Walkthrough] Grand Theft Auto 6 [Bumper to Bumper / Seek the Skunk Ape / ...",
+      "url": "https://www.youtube.com/watch?v=j3DMkCIFO_o",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    }
+  ],
+  "video": {
+    "id": "j3DMkCIFO_o"
+  }
+}

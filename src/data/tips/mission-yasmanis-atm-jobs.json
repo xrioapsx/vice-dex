@@ -1,0 +1,51 @@
+{
+  "id": "mission-yasmanis-atm-jobs",
+  "title": "Yasmani's ATM Jobs",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Rip three ATMs out with a winched vehicle and sell the marked bills to Yasmani.",
+  "description": "Yasmani offers this after you finish Yasmani's Jewelry Jobs and the main mission Credit Check. The first tip is free, and it marks 3 full ATMs. If you miss them you can still pay him for later tips and jobs.\n\nYou need a vehicle with a rear winch: a stolen tow truck, a truck with a customized bumper, or Yasmani's 86 Rancher, which you can borrow behind his shop and which already has a winch.",
+  "steps": [
+    "Get a winch vehicle, for example Yasmani's 86 Rancher behind his shop.",
+    "Back into the Megamart ATM to hook the winch, then drive forward to pull it out.",
+    "Drag it until it breaks open, unhook it, and break the 4 cash trays open by melee or shooting.",
+    "Pick up the Marked Bills; do the same at the Casino and Xero Gas ATMs.",
+    "Sell the bills to Yasmani, who pays the most for them."
+  ],
+  "reward": "Around $30,000 – $40,000 robbing all three ATMs",
+  "location": "Vice City > Little Cuba",
+  "character": "Both",
+  "missable": true,
+  "missableBefore": "The marked ATMs are only full for 1 in-game day",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "yasmani",
+    "atm",
+    "winch",
+    "marked bills",
+    "little cuba",
+    "robbery",
+    "rancher",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Yasmani’s ATM Jobs Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmanis-atm-jobs-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Yasmani's ATM Jobs - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=C6gME8-vg_c",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "C6gME8-vg_c"
+  }
+}

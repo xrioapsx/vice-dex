@@ -1,0 +1,44 @@
+{
+  "id": "mission-encrypted-hard-drive",
+  "title": "Encrypted Hard Drive",
+  "category": "story",
+  "chapter": 3,
+  "order": 71,
+  "summary": "Wait for Brian to call about the encrypted hard drive; there is nothing to do but keep playing.",
+  "description": "After the first few Chapter 3 missions, Cal visits your Bayside apartment when you return home. He cannot crack the drive you found at the Tourist Center. This mission has no marker; it is a main objective in the map's story list.\n\nIt is a pure waiting task. Cal calls first to say Brian is slow because he is retired, then about one in-game day later Brian calls, which starts Meet the Heders. The mission completes by itself at that call.",
+  "steps": [
+    "Return to the Bayside apartment and watch the scene with Cal.",
+    "Play other main missions while you wait.",
+    "Answer Brian's call, which finishes this mission and starts Meet the Heders."
+  ],
+  "reward": "None",
+  "location": "Vice City",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "cal",
+    "brian",
+    "hard drive",
+    "waiting",
+    "bayside"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Encrypted Hard Drive Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-encrypted-hard-drive-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ScereBro PSNU",
+      "title": "GTA 6 - Encrypted hard drive contents revealed",
+      "url": "https://www.youtube.com/watch?v=XkfBUhxlWmQ",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "XkfBUhxlWmQ"
+  }
+}

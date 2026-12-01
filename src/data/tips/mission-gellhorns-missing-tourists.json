@@ -1,0 +1,48 @@
+{
+  "id": "mission-gellhorns-missing-tourists",
+  "title": "Gellhorn's Missing Tourists",
+  "category": "side",
+  "chapter": 2,
+  "summary": "Use photo clues to find three hidden bodies around Port Gellhorn and report each to the tip line.",
+  "description": "Inspect any Missing Persons poster to start. One is inside the Starlet Motel office in Chapter 2; if you missed it, others hang around Port Gellhorn, such as on the wall outside 247 - Port Gellhorn, directly south of Delights.\n\nThe clue building is also the starting point of the next quest, Missing Person (Return to the Trophy Room). After the clues, front shutter is locked, so use the northeast corner hole.",
+  "steps": [
+    "Inspect a Missing Persons poster to add the objective.",
+    "Break open the shutter on the long building directly north of Moses' shop and inspect the pictures in the three lockers in the left room; leave by the northeast corner hole.",
+    "Tree Photo: go to the C-shaped pond between the airstrip and town, find the mostly submerged car in the middle, and report the body.",
+    "Junkyard Photo: climb the fence of the unmarked junkyard east of Pay'n'Spray, open the pink car's trunk and report the body.",
+    "Trailer Park Photo: in the abandoned trailer park by the water tower west of Hank's Waffles, enter the trailer, search the floorboards and report the body.",
+    "After the third report, the trophy room is marked again, starting the next mission."
+  ],
+  "reward": "None, but completing the entire questline will count toward Strangers & Freaks trophy / achievement.",
+  "location": "Kelly County > Port Gellhorn",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "alvan west",
+    "port gellhorn",
+    "missing persons",
+    "tip line",
+    "bodies",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Gellhorn’s Missing Tourists Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-gellhorns-missing-tourists-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GuidingLight",
+      "title": "GTA 6 - How to complete Gellhorn's Missing Tourists (Full Quest Walkthrough) | All Locations",
+      "url": "https://www.youtube.com/watch?v=d2jzljsgL4g",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "video": {
+    "id": "d2jzljsgL4g"
+  }
+}

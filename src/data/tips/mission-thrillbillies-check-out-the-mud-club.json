@@ -1,0 +1,50 @@
+{
+  "id": "mission-thrillbillies-check-out-the-mud-club",
+  "title": "Thrillbillies (Check Out the Mud Club)",
+  "category": "story",
+  "chapter": 2,
+  "order": 54,
+  "optional": true,
+  "summary": "Buy outfits, rent a dirt bike and enter a race with Billy’s crew.",
+  "description": "This optional mission comes from Billy via Wyman, who you meet at the motel cafeteria during Coffee Break. It is marked on the map after Coffee Break.\n\nYou race 13 others and do not need to win, but you cannot finish last if you want to impress Billy. Avoid ramming cars so you are not thrown off the bike.",
+  "steps": [
+    "Enter the souvenir shop at Thrillbilly Mud Club and buy clothes for both Lucia and Jason.",
+    "Leave the store to meet Billy and his crew: Ricky, Brittney and Wyman.",
+    "Rent a Manchez or Sanchez bike at Roostere’s Rentals; the Sanchez costs more but is faster and recommended.",
+    "Ride to the marked race start and talk to the race organizer.",
+    "Race and finish at least 13th, a better placement pays more.",
+    "Talk to Billy afterwards; he says he will be in touch."
+  ],
+  "reward": "Money by placement: $2500 for 1st, $625 for 3rd",
+  "location": "Mud Club",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "billy",
+    "wyman",
+    "mud club",
+    "race",
+    "dirt bike",
+    "roostere's rentals",
+    "sanchez"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Thrillbillies (Check Out the Mud Club) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-thrillbillies-check-out-the-mud-club-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - Thrillbillies - Full Quest Walkthrough",
+      "url": "https://www.youtube.com/watch?v=aG0BSCEg6Fc",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "video": {
+    "id": "aG0BSCEg6Fc"
+  }
+}

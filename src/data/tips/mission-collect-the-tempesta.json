@@ -1,0 +1,36 @@
+{
+  "id": "mission-collect-the-tempesta",
+  "title": "Collect the Tempesta",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Pick up the Tempesta Randy has left for you in a garage in Balsero.",
+  "description": "Randy texts you shortly after Delivery Day. The car is the Tempesta you stole for Raul in the Chapter 3 main mission Meet the Heders.\n\nYou can sell it for about $27,150 in good condition or register it for $11,600. It also unlocks the Domestic Timbers garage with 1 parking spot.",
+  "steps": [
+    "Wait for Randy's message after Delivery Day.",
+    "Go to the marked garage in Balsero.",
+    "Take the Tempesta and sell or register it."
+  ],
+  "reward": "Raul's Tempesta + Domestic Timbers Garage",
+  "location": "Vice City > Balsero",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "randy",
+    "tempesta",
+    "balsero",
+    "garage",
+    "domestic timbers",
+    "reward",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Collect the Tempesta Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-collect-the-tempesta-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

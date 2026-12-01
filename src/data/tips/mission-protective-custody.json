@@ -1,0 +1,53 @@
+{
+  "id": "mission-protective-custody",
+  "title": "Protective Custody",
+  "category": "story",
+  "chapter": 5,
+  "order": 148,
+  "summary": "Survive separate escapes as Jason and Lucia from dirty cops, ending with a fight against Méndez.",
+  "description": "Abe gives this mission after you pay his $150,000 fee through BuckMe. The note marks it as a point of no return: starting it leads straight into the final two missions, and when the story ends you return to the point before it for post-game free-roam. A final prompt appears before you enter the office, and you can choose Postpone if you are not ready.\n\nAfter Abe's office, Giorgio's betrayal splits Jason and Lucia up, and each fends off attempts on their lives by dirty cops.",
+  "steps": [
+    "Drive back to the penthouse and, as Lucia, bank the 8-ball off the walls 3 times to make Dardan's shot.",
+    "As Jason, walk to the southeast corner of Panos Plaza and sit on the marked bench, then return to Dardan.",
+    "In the police cell area, meet Fitzroy; as Lucia, break free in the transport and shoot the gang members who open the door.",
+    "Grab a dropped weapon, run from the ambush, then ride a bike south along the highway toward Jason.",
+    "As Jason, follow Fitzroy out, barricade the door with a locker, climb upstairs and head east, running over enemies for ammo.",
+    "Jump the railing, follow Fitzroy to the armory and shoot enemies outside with the long arms.",
+    "Run to the warehouse, kill the enemies inside, then hold off the NOOSE assault at the door.",
+    "As Lucia, cross the yards from Hamlet to the warehouse, avoiding patrol cars.",
+    "Clear the marked enemies outside, then shoot Méndez when he pops up from the truck roof, taking cover while his gun fires.",
+    "Repeat after the next wave, then finish him in the last scene."
+  ],
+  "reward": "None",
+  "location": "Vice City > Downtown",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "abe",
+    "giorgio",
+    "fitzroy",
+    "mendez",
+    "police",
+    "point of no return",
+    "8-ball"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Protective Custody Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-protective-custody-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Game Time Live",
+      "title": "#100 GTA 6 Story Mode - Protective Custody (Full Walkthrough)",
+      "url": "https://www.youtube.com/watch?v=mmJySPSmKIE",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "mmJySPSmKIE"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "mission-pick-up-groceries",
+  "title": "Pick up Groceries",
+  "category": "story",
+  "chapter": 1,
+  "order": 13,
+  "optional": true,
+  "summary": "Buy a few groceries in Key Lento and carry them home.",
+  "description": "Lucia asks for this optional errand, available after Feng Shui. It earns relationship points with her, and the specific products do not matter.",
+  "steps": [
+    "Enter the marked grocery store in Key Lento.",
+    "Interact with any 3 products marked by pink dots; money is taken immediately, so no checkout is needed.",
+    "Put the bags in your car trunk and close it.",
+    "Drive to Jason's house, take the groceries out and carry them inside."
+  ],
+  "reward": "Love increase with Lucia",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "groceries",
+    "optional",
+    "shopping"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Pick up Groceries & Drop Off Groceries Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-pick-up-groceries-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

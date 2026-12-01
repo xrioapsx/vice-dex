@@ -1,0 +1,50 @@
+{
+  "id": "mission-moses-take-a-vehicle-to-moses",
+  "title": "Moses (Take A Vehicle to Moses)",
+  "category": "story",
+  "chapter": 2,
+  "order": 42,
+  "summary": "Bring a low-key car to Moses, learn to break into cars and register a personal vehicle.",
+  "description": "Moses gives this mission after Girl’s Trip. Drive a car into his garage to start. A car with no tracker can be registered at the end; a car with a tracker makes Moses send you off for an untracked one.\n\nWaink app scans show tracker type: low-end cars usually have none, mid-tier ones a standard tracker, supercars an advanced one. Advanced-tracker cars need the Key Cloner, which comes in Chapter 3.",
+  "steps": [
+    "Drive a car into Moses’s garage and follow him to the yard behind it.",
+    "Use the Waink app to scan the three parked vehicles for trackers.",
+    "Pick up the Slim Jim next to Moses.",
+    "Use it to break into the Montagne XL by moving the stick to where the bar turns pink.",
+    "Follow Moses back to the garage.",
+    "If you have no suitable car, steal an untracked one from the main road in the middle of Port Gellhorn and bring it back; cars stolen too near the garage are refused.",
+    "Respray your vehicle, then choose Register to make it Lucia’s personal car."
+  ],
+  "reward": "Slim Jim, Scooter Bros app, a free registered car for Lucia, and the ability to sell untracked stolen cars to Moses",
+  "location": "Kelly County > Port Gellhorn",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "moses",
+    "slim jim",
+    "waink",
+    "tracker",
+    "scooter bros",
+    "garage",
+    "stolen cars"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Moses (Take A Vehicle to Moses) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-moses-take-a-vehicle-to-moses-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #27 - Moses (Chapter 2) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=h6u6UoA-Kss",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    }
+  ],
+  "video": {
+    "id": "h6u6UoA-Kss"
+  }
+}

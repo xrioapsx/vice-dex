@@ -1,0 +1,109 @@
+{
+  "id": "vice-city-street-races",
+  "title": "Vice City Street Races: Every Route and the Race Trophy",
+  "category": "activities",
+  "region": "Vice City",
+  "chapter": 3,
+  "summary": "Street racing opens in Chapter 3 through Yago. Here are the Vice City routes, meet spots and the trophy for winning 20 races.",
+  "description": "Underground street racing opens in Chapter 3 through Yago’s storyline. Race meets are in Salton, Gloriana Keys, La Perle and Ocean Beach, and you can rent a car at the meet if you don’t have a good one. Races have an entry fee, so expect the AI to push hard and plan your car before you pay in.\n\nWinning 20 different races unlocks the Earn Cash, Not Kudos trophy. Street races are not the only option: there are also off-road races such as the Trillbilly Mud Club and Animal Crackers events.",
+  "steps": [
+    "Start Yago’s questline in Chapter 3 to unlock street racing (see the Yago tip).",
+    "Visit a race meet in Salton, Gloriana Keys, La Perle or Ocean Beach.",
+    "Pick a route and pay the entry fee. Rent a car at the meet if you need one.",
+    "Win 20 different races for the Earn Cash, Not Kudos trophy."
+  ],
+  "reward": "Cash payouts and the Earn Cash, Not Kudos trophy",
+  "detail": "video",
+  "video": {
+    "id": "DH8I8GJyS-o"
+  },
+  "items": [
+    {
+      "name": "Little Cuba Run",
+      "time": "0:45"
+    },
+    {
+      "name": "Mural Tour",
+      "time": "3:19"
+    },
+    {
+      "name": "Freeway Run",
+      "time": "4:40"
+    },
+    {
+      "name": "Airport Run",
+      "time": "6:15"
+    },
+    {
+      "name": "Port Cruise",
+      "time": "8:20"
+    },
+    {
+      "name": "The Tunnel",
+      "time": "10:34"
+    },
+    {
+      "name": "Rialato Run",
+      "time": "13:00"
+    },
+    {
+      "name": "Beach Blast",
+      "time": "15:20"
+    },
+    {
+      "name": "What you unlock",
+      "time": "17:26"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "StraightUpHippo",
+      "title": "GTA 6 - How to UNLOCK Special Car Customisation! (VC Street Races)",
+      "url": "https://www.youtube.com/watch?v=DH8I8GJyS-o",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    },
+    {
+      "creator": "Militia Gaming Community",
+      "title": "Street Racing in GTA 6 - Every Race, Every Location, Every Rental Car...(No Story Spoilers)",
+      "url": "https://www.youtube.com/watch?v=EqquzZpAnGU",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    },
+    {
+      "creator": "Sixty Second Vice",
+      "title": "GTA 6 Yago Street Races: Chapter 3 Side Missions Guide",
+      "url": "https://www.youtube.com/watch?v=EuM9V6rlRg4",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    },
+    {
+      "creator": "GazzaMontana",
+      "title": "GTA 6 - I Beat EVERY Off-Road Race Using These Vehicles!",
+      "url": "https://www.youtube.com/watch?v=MH1h6EyHmu4",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    },
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 - How to Get Military Tank - Challenging Tank Trophy Guide & 6-Star Wanted Level Gameplay",
+      "url": "https://www.youtube.com/watch?v=rmyoDvxiLMw",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "tags": [
+    "street race",
+    "racing",
+    "yago",
+    "salton",
+    "ocean beach",
+    "la perle",
+    "gloriana keys",
+    "earn cash not kudos",
+    "trophy",
+    "off-road",
+    "rental car"
+  ],
+  "dateAdded": "2026-11-29"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "trophy-catch-me-if-you-can",
+  "title": "“Catch Me If You Can” Trophy: Steal a Plane at VCIA",
+  "category": "cheats",
+  "region": "Vice City",
+  "location": "Vice City International Airport (VCIA), departure terminals E3/E4",
+  "summary": "Steal a passenger plane docked at a VCIA boarding bridge and fly 1 km away for this trophy.",
+  "description": "To get “Catch Me If You Can” you have to steal one of the big passenger planes at Vice City International Airport (VCIA). It must be a plane connected to a boarding bridge at a departure terminal. The ones parked out on the airfield don’t count.\n\nPowerPyx says the easiest one is at terminals E3/E4. The trophy pops a little late, once you are about 1 km (0.6 miles) from the airport.",
+  "steps": [
+    "Drive through a fence around the VCIA airfield and head to the plane docked at departure terminals E3/E4.",
+    "Take the stairs next to the boarding bridge. The door there leads straight into the plane. (You can also walk through the terminal.)",
+    "Go upstairs and get into the cockpit.",
+    "Drive the plane backwards to the runway and take off.",
+    "Fly about 1 km (0.6 miles) away from the airport until the trophy unlocks."
+  ],
+  "reward": "“Catch Me If You Can” trophy",
+  "detail": "full",
+  "video": {
+    "id": "RMWPZ3cSF3A"
+  },
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 - Catch Me If You Can Trophy Guide / Achievement Guide",
+      "url": "https://www.youtube.com/watch?v=RMWPZ3cSF3A",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "tags": [
+    "trophy",
+    "catch me if you can",
+    "plane",
+    "airport",
+    "vcia",
+    "airliner"
+  ],
+  "dateAdded": "2026-11-29"
+}

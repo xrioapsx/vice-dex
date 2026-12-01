@@ -1,0 +1,36 @@
+{
+  "category": "vehicles",
+  "missable": true,
+  "detail": "video",
+  "sources": [
+    {
+      "creator": "Arekkz Gaming",
+      "title": "GTA 6 - 11 Missable Items, Weapons, Quests & Cars You NEED to Get! (Chapters 1-3)",
+      "url": "https://www.youtube.com/watch?v=XnE5QzxPlkQ",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "dateAdded": "2026-11-29",
+  "id": "custom-balsero",
+  "chapter": 3,
+  "start": "13:50",
+  "title": "Custom Balsero (Tuner Car)",
+  "summary": "A custom Balsero that the creator rates as the best tuner car, missable in Chapter 3.",
+  "description": "A custom Balsero can be picked up in Chapter 3. The creator calls it the best tuner car in the game. Get it before the chapter ends.",
+  "steps": [
+    "During Chapter 3, go to the spot shown in the video at 13:50.",
+    "Take the custom Balsero and store it in your garage."
+  ],
+  "reward": "Custom Balsero",
+  "missableBefore": "During Chapter 3",
+  "tags": [
+    "balsero",
+    "tuner",
+    "unique car"
+  ],
+  "video": {
+    "id": "XnE5QzxPlkQ",
+    "start": "13:50"
+  }
+}

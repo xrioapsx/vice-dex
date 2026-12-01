@@ -1,0 +1,47 @@
+{
+  "id": "mission-the-last-mile-backseat-pilot-deliver-packages",
+  "title": "The Last Mile: Backseat Pilot (Deliver Packages)",
+  "category": "side",
+  "chapter": 4,
+  "summary": "Pick up packages from a supplier and drop them at 7 delivery points by sea plane within 2 hours.",
+  "description": "Pilot Pete texts you about half a day after Passing the Torch. Only Jason can play it. The note lists the start as Wild Hog Airfield but also says to return to the Gellhorn airfield for the plane.\n\nYou have a 2-hour limit for all 7 deliveries. Stay out of the large red circles on the map, which cause a wanted level and waste time.",
+  "steps": [
+    "Return to the airfield and take the plane.",
+    "Fly to the supplier and land the sea plane in the water near him.",
+    "Fly over all 7 delivery points and drop a package at each, avoiding red circles.",
+    "Fly back to the hangar where you picked up the plane before time runs out."
+  ],
+  "reward": "$20,000 if delivering all packages in the time limit",
+  "location": "Kelly County > Wild Hog Airfield",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "pilot pete",
+    "sea plane",
+    "deliveries",
+    "wild hog airfield",
+    "time limit",
+    "jason",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 The Last Mile: Backseat Pilot (Deliver Packages) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-last-mile-backseat-pilot-deliver-packages-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - The Last Mile Backseat Pilot (Deliver Packages) - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=4AAEsVZJV2w",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "4AAEsVZJV2w"
+  }
+}

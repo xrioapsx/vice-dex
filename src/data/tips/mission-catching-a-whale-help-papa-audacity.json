@@ -1,0 +1,50 @@
+{
+  "id": "mission-catching-a-whale-help-papa-audacity",
+  "title": "Catching a Whale (Help Papa Audacity)",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Fly Papa Audacity's plane around six marked spots, then parachute onto a yacht.",
+  "description": "After finishing all AudaCity Stunts, Papa Audacity asks you to meet him at Sundown Airfield in Waning Sands.\n\nThe game suggests stunts and the Cinematic Camera while you fly, but avoid crashing the plane.",
+  "steps": [
+    "Get in the plane at Sundown Airfield and fly around the Leaf Links golf course.",
+    "Fly to the marked area in the harbor.",
+    "Loop around the island at Tequesta Retreat.",
+    "Fly near the courthouse in the middle of the city briefly.",
+    "Fly around the docked cruise ship.",
+    "Fly level north along the south end of Ocean Beach, then climb to gain altitude.",
+    "When Papa Audacity takes over, jump out near the yacht in the harbor and parachute toward it."
+  ],
+  "reward": "None",
+  "location": "Leonard County > Waning Sands",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "papa audacity",
+    "plane",
+    "sundown airfield",
+    "yacht",
+    "parachute",
+    "waning sands",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Catching a Whale (Help Papa Audacity) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-catching-a-whale-help-papa-audacity-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Gamerpillar",
+      "title": "GTA 6: Catching a Whale Walkthrough",
+      "url": "https://www.youtube.com/watch?v=iaxJ_0rYDMI",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "video": {
+    "id": "iaxJ_0rYDMI"
+  }
+}

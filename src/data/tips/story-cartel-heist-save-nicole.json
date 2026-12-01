@@ -1,0 +1,126 @@
+{
+  "id": "story-cartel-heist-save-nicole",
+  "title": "The Cartel Heist: Get $10 Million and Save Nicole",
+  "category": "story",
+  "chapter": 3,
+  "location": "Sinfrontera National Bank",
+  "summary": "Do all four setups well, plant every tower charge and bag at least $10 million so Nicole makes it out alive.",
+  "description": "The Cartel Heist at Sinfrontera National Bank ends Chapter 3. Jay Dunna, Bryce Games and LunarGaming all show a perfect run worth $10 million or more, and they link that run to saving Nicole. No Skips Live, citing Game8, says $10 million is the line: if you bag less, Nicole dies during the bus escape. LunarGaming’s run gets about $11 million.\n\nThe take depends on how you play the four setups and the heist itself. There is no mission replay, so make a manual save first.",
+  "steps": [
+    "Do the four setups carefully: Company Property, Safe Word, The Missing Link and Hidden Charges. You can’t replay them.",
+    "In Hidden Charges, plant all three tower bombs. This gives you about 11 minutes on the heist timer.",
+    "In Safe Word, practise the safe with Nicole so you’re ready for the vault.",
+    "Make a manual save in a new slot, stock up on armor and ammo, and start the heist.",
+    "Inside, secure all the hostages. When you crack the vault, listen for the “ding”. If you don’t hear it, Jay Dunna suggests reloading the checkpoint.",
+    "Grab the money stacks first. No Skips Live says the stacks in the middle are worth $1 million each. Get at least $10 million before the timer runs out.",
+    "Watch out for the elevator bug with Raul. The video shows it at 3:00."
+  ],
+  "reward": "About $10–11 million, Nicole survives, and the “Break the Bank” trophy",
+  "detail": "video",
+  "video": {
+    "id": "0zkiPTVjyX0"
+  },
+  "items": [
+    {
+      "name": "Company Property",
+      "time": "0:22",
+      "note": "Setup 1"
+    },
+    {
+      "name": "Safe Word",
+      "time": "0:45",
+      "note": "Setup 2"
+    },
+    {
+      "name": "The Missing Link",
+      "time": "1:05",
+      "note": "Setup 3"
+    },
+    {
+      "name": "Hidden Charges",
+      "time": "1:22",
+      "note": "Setup 4 – plant all three tower bombs"
+    },
+    {
+      "name": "Gather The Hostages",
+      "time": "1:56"
+    },
+    {
+      "name": "Raul Elevator Bug",
+      "time": "3:00"
+    },
+    {
+      "name": "Open Security Gate",
+      "time": "4:06"
+    },
+    {
+      "name": "Jason On The Roof",
+      "time": "5:02"
+    },
+    {
+      "name": "Open The Vault",
+      "time": "7:04"
+    },
+    {
+      "name": "Collect Max Cash",
+      "time": "8:56"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "LunarGaming",
+      "title": "GTA 6 Cartel Heist Guide – Perfect Run, Save Nicole & Get $11 Million Max Money",
+      "url": "https://www.youtube.com/watch?v=0zkiPTVjyX0",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    },
+    {
+      "creator": "No Skips Live",
+      "title": "GTA 6 Chapter 3: How to Save Nicole in the Cartel Heist",
+      "url": "https://www.youtube.com/watch?v=nCY1EDk5IBc",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    },
+    {
+      "creator": "Bryce Games - Bryce McQuaid",
+      "title": "How To 100% A $10,000,000 Heist in GTA 6! (& Save Nicole) | Chapter 3 Cartel Bank Heist #GTA6 #GTA",
+      "url": "https://www.youtube.com/watch?v=omqzjdZAdPA",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    },
+    {
+      "creator": "Jay Dunna",
+      "title": "GTA 6 Chapter 3 100% GUIDE (All Missions & Missables)",
+      "url": "https://www.youtube.com/watch?v=MfcSb8pM4oQ",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    },
+    {
+      "creator": "GTA6 SOL",
+      "title": "How to Get the Perfect Chapter 3 Heist in GTA 6 (No Spoilers)",
+      "url": "https://www.youtube.com/watch?v=U2kSBwxzdKg",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    },
+    {
+      "creator": "Better Meta",
+      "title": "Do Chapter 3 in the Wrong Order and You Pay for It. What's the Right Order? (GTA 6 Chapter 3 Guide)",
+      "url": "https://www.youtube.com/watch?v=V5H06btB4Fc",
+      "platform": "youtube",
+      "published": "2026-11-23"
+    }
+  ],
+  "tags": [
+    "chapter 3",
+    "cartel heist",
+    "nicole",
+    "sinfrontera national bank",
+    "heist",
+    "10 million",
+    "hidden charges",
+    "safe word",
+    "break the bank",
+    "raul"
+  ],
+  "dateAdded": "2026-11-29"
+}

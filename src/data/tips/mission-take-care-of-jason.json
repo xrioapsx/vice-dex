@@ -1,0 +1,45 @@
+{
+  "id": "mission-take-care-of-jason",
+  "title": "Take Care of Jason (Play Nurse)",
+  "category": "story",
+  "chapter": 2,
+  "order": 37,
+  "summary": "Keep checking in on Jason at the motel while he recovers; it completes by itself.",
+  "description": "Jason gives this one after What’s in the Bag?. It has no map marker of its own, but is listed under Map > Story.\n\nIt cannot be finished right away and you cannot miss it. It completes on its own later in Chapter 2, after Breakfast Run, as you do the other Chapter 2 missions.",
+  "steps": [
+    "Open Map > Story to see the mission listed.",
+    "Return to Starlet Motel at the end of each day to check on Jason.",
+    "Watch the nursing cutscene when it triggers; it raises the relationship.",
+    "Keep playing the other Chapter 2 missions until Breakfast Run unlocks and this one completes."
+  ],
+  "reward": "Relationship increase",
+  "location": "Kelly County > Starlet Motel",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "motel",
+    "nurse",
+    "relationship"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Take Care of Jason Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-take-care-of-jason-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ZaFrostPet",
+      "title": "Take Care of Jason GTA 6",
+      "url": "https://www.youtube.com/watch?v=2tNdm7vQx4Q",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "2tNdm7vQx4Q"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "mission-clock-out",
+  "title": "Clock Out",
+  "category": "story",
+  "chapter": 1,
+  "order": 26,
+  "optional": true,
+  "summary": "Give Lucia a ride home from her shift at the community center.",
+  "description": "The day after Day Release, Lucia may call to say she finished work early. Accept the call to get this optional mission; declining skips it. You must pick her up before 4pm or it fails.\n\nIt does not always trigger and may need a high enough relationship (Crazy in Love, 3/4), so do not worry if it never appears.",
+  "steps": [
+    "Accept Lucia's call.",
+    "Drive any vehicle, including a stolen one, to Key Lento Community Center before 4pm; arriving on foot gets a complaint.",
+    "Drive her home to Jason's house."
+  ],
+  "reward": "Builds love with Lucia",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "community center",
+    "optional",
+    "ride home"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Clock Out Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-clock-out-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Game Time Live",
+      "title": "GTA 6 - Clock Out (Full Walkthrough) Required For 100% Completion",
+      "url": "https://www.youtube.com/watch?v=7k5prQEp1kc",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "7k5prQEp1kc"
+  }
+}

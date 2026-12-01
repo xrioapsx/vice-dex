@@ -1,0 +1,48 @@
+{
+  "id": "mission-vc-baby-talk-to-mattia",
+  "title": "VC Baby (Talk to Mattia)",
+  "category": "story",
+  "chapter": 5,
+  "order": 144,
+  "summary": "Help Mattia get Kat to the hospital when she goes into labor at the penthouse.",
+  "description": "Talk to Mattia and Kat in the penthouse after Taking Liberties. At the elevator you choose whether to help him. The note says this does not change any immediate rewards, but it decides whether you play the rest of the mission and changes a scene during the credits.\n\nIf you refuse, the mission ends at once and Mattia jumps off the balcony to break his leg. If you accept, you play on and drive to the hospital in just under 4 minutes; arriving in time earns the top bonus level.",
+  "steps": [
+    "Follow Mattia and Kat to the elevator and choose to help or refuse.",
+    "If you help, wait while Lucia distracts Dardan.",
+    "When she throws his phone in the pool, grab the key fob from the couch.",
+    "Return to Mattia at the car elevator and ride down to the garage.",
+    "Pick any of Giorgio's cars and drive northeast to the hospital without crashing.",
+    "Follow Mattia inside to finish."
+  ],
+  "reward": "None",
+  "location": "Vice City > Tequesta Retreat",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "mattia",
+    "kat",
+    "dardan",
+    "hospital",
+    "choice",
+    "driving"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 VC Baby (Talk to Mattia) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-vc-baby-talk-to-mattia-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "StoryDriven",
+      "title": "GTA 6 - Mission #76 - VC Baby | 4K Ultra HD",
+      "url": "https://www.youtube.com/watch?v=U4yn53msz1s",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "U4yn53msz1s"
+  }
+}

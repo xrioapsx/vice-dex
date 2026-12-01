@@ -1,0 +1,51 @@
+{
+  "id": "mission-don-gone-head-to-donnies-trailer",
+  "title": "Don Gone (Head to Donnie’s Trailer)",
+  "category": "story",
+  "chapter": 1,
+  "order": 30,
+  "summary": "Make Donnie's trailer look abandoned, then dump and destroy his car.",
+  "description": "This starts right after Swamped at Donnie's trailer. Brian wants all evidence linking Donnie to his operation removed.\n\nThe unique weapon Donnie's H&L .38 is in the car trunk and is missable: open the trunk before destroying the car.",
+  "steps": [
+    "Go into Donnie's trailer and pick up the marked bag on the bed.",
+    "Highlight and take the remaining items: photo above the bed, flight schedule on the nightstand, clothes on the shelf, ID by the door, phone message and the map on the fridge.",
+    "On the way out, the three Aviators from the bar show up; run to Donnie's car or fight them.",
+    "Drive the car out of Key Lento on the northern road.",
+    "Open the trunk and take Donnie's H&L .38.",
+    "Destroy the car by burning it with the trunk's gas canister or sinking it in the ocean."
+  ],
+  "reward": "Donnie's H&L .38 unique weapon (missable)",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "missable": true,
+  "missableBefore": "Destroying Donnie's car",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "donnie",
+    "brian",
+    "trailer",
+    "car",
+    "h&l .38",
+    "unique weapon"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Don Gone (Head to Donnie’s Trailer) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-don-gone-head-to-donnies-trailer-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #18 - Don Gone (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=9KwTkHEm28o",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "9KwTkHEm28o"
+  }
+}

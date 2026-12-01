@@ -1,0 +1,72 @@
+{
+  "id": "armoured-trucks-atms-loan-stores",
+  "title": "Other Robberies: Armoured Trucks, ATMs, Loan Stores",
+  "category": "money",
+  "summary": "Mid-size jobs between stores and banks: armoured trucks, payday loan stores and ATMs.",
+  "description": "Between corner stores and banks there are some solid mid-size jobs. BennyCentral shows an armoured truck hold-up worth $21,600 and a payday loan store robbery worth $17,460. You can also rip out an ATM with a winch. Jay Dunna lists ATMs as easy money in Chapter 4.\n\nYasmani also gives daily tips, including one about a truck worth $10,000.",
+  "steps": [
+    "Check Yasmani’s daily tips for truck jobs.",
+    "For an armoured truck, follow it and wait for the right moment. The video shows how.",
+    "For an ATM, bring a vehicle with a winch.",
+    "The video also shows a full payday loan store robbery."
+  ],
+  "reward": "$21,600 armoured truck, $17,460 payday loan store (BennyCentral)",
+  "region": "All regions",
+  "detail": "video",
+  "video": {
+    "id": "bcBLntak24g",
+    "start": "15:12"
+  },
+  "items": [
+    {
+      "name": "Yasmani's daily tips",
+      "time": "15:12"
+    },
+    {
+      "name": "Armoured truck hold-up ($21,600)",
+      "time": "15:49"
+    },
+    {
+      "name": "ATM robbery with a winch",
+      "time": "16:16"
+    },
+    {
+      "name": "Payday loan store robbery ($17,460)",
+      "time": "17:26"
+    },
+    {
+      "name": "Yasmani's $10,000 truck tip",
+      "time": "21:31"
+    },
+    {
+      "name": "Follow the truck, then wait",
+      "time": "22:00"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "BennyCentral",
+      "title": "GTA 6 - 50 HUGE Robbery Tips You NEED to Know (Banks, Vaults & Stores)",
+      "url": "https://www.youtube.com/watch?v=bcBLntak24g",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    },
+    {
+      "creator": "Jay Dunna",
+      "title": "10 Things You NEED to do FIRST in CHAPTER 4 GTA 6",
+      "url": "https://www.youtube.com/watch?v=MMzCTadB5lw",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "tags": [
+    "armoured truck",
+    "atm",
+    "winch",
+    "payday loan",
+    "robbery",
+    "yasmani",
+    "money"
+  ],
+  "dateAdded": "2026-11-29"
+}

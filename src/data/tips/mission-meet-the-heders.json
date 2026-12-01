@@ -1,0 +1,52 @@
+{
+  "id": "mission-meet-the-heders",
+  "title": "Meet the Heders (Meet Brian & Lori)",
+  "category": "story",
+  "chapter": 3,
+  "order": 74,
+  "summary": "Have dinner with Brian and Lori, then steal a car from a container at the dockyard for Raul.",
+  "description": "Needs Dealer's Choice done and Cal's visit to the apartment first. A day or two later Brian contacts you, and you start by interacting with the bag of clothes in the apartment bedroom. Raul wants one of you to take a car from Port VC.\n\nYou get the Cut-off Tool, which opens orange SCOOP containers around the world. It is stored at the lockup for both characters.",
+  "steps": [
+    "Dress up and drive to the restaurant on the east side of the city; take the elevator up to the bar.",
+    "Hand Lucia a drink, order Surf and Turf at the table for a relationship bonus, and accept or decline Brian's cigar.",
+    "When prompted, switch to Lucia and drive to the white van in the lot across the bridge. Open its rear doors.",
+    "Drive the van south into the dockyard and park.",
+    "Find the yellow SCOOP container on top of the middle stack and cut its lock with the Cut-off Tool.",
+    "Chase the truck carrying the container on a bike, dodge the shooters, and jump onto the back.",
+    "Enter the car and hold the prompt until it breaks free, then lose the police on the highway without wrecking it.",
+    "Drive to the lockup in the northwest corner of the city and go inside."
+  ],
+  "reward": "Cut-off Tool (to open orange SCOOP containers)",
+  "location": "Vice City > Bayside",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "brian",
+    "lori",
+    "raul",
+    "scoop container",
+    "cut-off tool",
+    "dockyard",
+    "lockup",
+    "bayside"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Meet the Heders Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-meet-the-heders-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #38 - Meet the Heders (Chapter 3) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=0V9G0TffnJ4",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    }
+  ],
+  "video": {
+    "id": "0V9G0TffnJ4"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "mission-dodo-rise-meet-with-the-dodos-contact",
+  "title": "Dodo Rise (Meet with the Dodos Contact)",
+  "category": "side",
+  "summary": "Steal a dodo egg, look after the hatched dodo and defend it from Mutandis agents until you reach the watchtower.",
+  "description": "The Dodos leader messages you after Twin Flames to meet a contact at the Emerald Springs park. Only Lucia can start it.\n\nIt is the last mission of the Dodos Rising questline and has several fights and chases.",
+  "steps": [
+    "Follow the green arrows in the park to the island in the center and enter the glass building; melee the guards, take the egg and punch the locked door open.",
+    "Take the propeller boat through the swamp to Jeff's trailer.",
+    "At the fruit market, feed the dodo a Sprunk from the machine, since it refuses everything else.",
+    "Shoot the biker who steals the dodo and pick up the bag.",
+    "Drive Jeff's car to the vet in Capri and mash to fight back when he tries to knock you out.",
+    "Shoot the Mutandis agents, steal a car and drive to the watchtower while fending off chasers.",
+    "Hold off more agents in the visitor center lot, then climb to the top of the watchtower to hand over the dodo."
+  ],
+  "reward": "$5,000",
+  "location": "Kelly County > Emerald Springs",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "yvonne",
+    "dodos rising",
+    "dodo",
+    "emerald springs",
+    "jeff",
+    "mutandis",
+    "lucia",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Dodo Rise (Meet with the Dodos Contact) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-dodo-rise-meet-with-the-dodos-contact-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GuidingLight",
+      "title": "GTA 6 - How to complete DoDo Rise (Full quest guide) | Strangers and freaks",
+      "url": "https://www.youtube.com/watch?v=wsijKPEFYoc",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "video": {
+    "id": "wsijKPEFYoc"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "mission-building-a-life",
+  "title": "Building a Life",
+  "category": "story",
+  "chapter": 1,
+  "order": 28,
+  "summary": "Help Lucia assemble a coffee table in the new home.",
+  "description": "This starts seamlessly right after Clear Skies, with Jason back at his house and Lucia building a coffee table. It is a short, calm mission with no failure risk.",
+  "steps": [
+    "After the talk, interact with the left side of the coffee table on the floor.",
+    "Help put in the screws; Jason spots a wrong order and you unscrew it.",
+    "Take the glass top from the cardboard box behind Lucia and place it on the table.",
+    "Watch the cutscene."
+  ],
+  "reward": "None",
+  "location": "Starts right after Clear Skies at Jason's house",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "coffee table",
+    "house"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Building a Life Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-building-a-life-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "avsvnt",
+      "title": "GTA 6 – Building a Life | Full Mission Gameplay 4K",
+      "url": "https://www.youtube.com/watch?v=sewiXO89xVc",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "sewiXO89xVc"
+  }
+}

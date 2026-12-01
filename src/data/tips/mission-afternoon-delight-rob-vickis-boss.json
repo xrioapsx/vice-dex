@@ -1,0 +1,52 @@
+{
+  "id": "mission-afternoon-delight-rob-vickis-boss",
+  "title": "Afternoon Delight (Rob Vicki’s Boss)",
+  "category": "story",
+  "chapter": 2,
+  "order": 61,
+  "summary": "Rob the Delights strip club safe with Vicki, with a choice of whether Jason dances.",
+  "description": "Vicki calls after Coffee Break, while you work on $15,000, to rob her boss. It is a group call, so you can be either character. Ladies’ night means only Lucia can enter through the front, so Jason climbs the back fence when the two bouncers walk away and reaches the male strippers’ dressing room.\n\nThere, Mario wants Jason to join the show. Choose Help or Don’t Help. The overall outcome is the same either way; Don’t Help is quicker but skips scenes.",
+  "steps": [
+    "Meet Vicki at Delights; Lucia goes in the front while Jason climbs the back fence and enters the open door.",
+    "Choose Don’t Help or Help when Mario asks Jason to dance.",
+    "Don’t Help: Jason fires into the ceiling, the pair open the safe with code 2008, and you shoot your way out.",
+    "Help: Jason dances while Lucia is caught in the safe room, then he rescues her and you shoot out.",
+    "Escape the chasing bikers by car; they are less aggressive if Jason danced.",
+    "If he danced, buy Jason new clothes at the clothing store you spawn at, then drive to Vicki; otherwise you spawn at the docks.",
+    "Hand Vicki the bag of cash."
+  ],
+  "reward": "$10,000 via BuckMe from Vicki the next day",
+  "location": "Kelly County > Port Gellhorn",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "vicki",
+    "delights",
+    "strip club",
+    "safe",
+    "mario",
+    "frankie",
+    "bikers",
+    "choice",
+    "robbery"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Afternoon Delight (Rob Vicki’s Boss) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-afternoon-delight-rob-vickis-boss-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Willzyyy",
+      "title": "GTA 6 - Mission #28 - Afternoon Delight [Both Methods] (PS5 Pro 4K)",
+      "url": "https://www.youtube.com/watch?v=cQlwpiO6534",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    }
+  ],
+  "video": {
+    "id": "cQlwpiO6534"
+  }
+}

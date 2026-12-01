@@ -1,0 +1,48 @@
+{
+  "id": "mission-yasmani-tail-the-security-van",
+  "title": "Tail the Security Van",
+  "category": "side",
+  "chapter": 4,
+  "summary": "Follow a security van to a bank, rob the vault and escape a 4-star wanted level.",
+  "description": "Finish the Chapter 4 optional mission That's Where the Money Is..., then pay Yasmani $10,000 for a tip and go to the marked spot.\n\nRobbing a vault always gives a 4-star wanted level, and police may already be waiting outside. The loot is usually more than two bags, so pass one to your partner or switch characters.",
+  "steps": [
+    "Pay Yasmani $10,000 and go to the marked van.",
+    "Tail it at a distance until it stops at a bank; getting too close spooks the driver.",
+    "Wait for the guard to go to the vault, then enter and break the keypad door to the back; guards shoot at once.",
+    "Collect the marked bills from the cart in the vault, throwing one bag to your partner, and rob the back-room safe too.",
+    "Escape the 4-star wanted level and sell the bills to Yasmani."
+  ],
+  "reward": "Dependent on location and how much you steal, typically around $100,000 from Marked Bills in the bank vault",
+  "location": "Vice City > Little Cuba",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "yasmani",
+    "security van",
+    "bank vault",
+    "wanted level",
+    "marked bills",
+    "robbery",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Yasmani Tail the Security Van Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-yasmani-tail-the-security-van-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Gacha Chief",
+      "title": "GTA 6 - Tail the Security Van | Yasmani Mission",
+      "url": "https://www.youtube.com/watch?v=DcG_Yd4t7t4",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "video": {
+    "id": "DcG_Yd4t7t4"
+  }
+}

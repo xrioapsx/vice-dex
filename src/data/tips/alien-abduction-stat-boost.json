@@ -1,0 +1,73 @@
+{
+  "id": "alien-abduction-stat-boost",
+  "title": "Alien Abduction Easter Egg (Health, Stamina & Focus Boost)",
+  "category": "side",
+  "chapter": 2,
+  "location": "Starts near the Starlet Motel in Kelly County at night; ends at a hidden lab south of Hamlet",
+  "summary": "Get abducted by a UFO, survive the dream, then rescue an alien from a secret lab for a permanent boost to all three stats.",
+  "description": "This hidden two-part quest is the only one that raises your max health, stamina and focus all at once. It starts with a UFO abduction in Kelly County at night, goes through a strange dream sequence and ends in a secret lab south of Hamlet, where you have to get an alien out before poison gas fills the room.\n\nIt is available from Chapter 2. The lab has keypad puzzles, so keep the video open for the codes.",
+  "steps": [
+    "From Chapter 2, drive past the Starlet Motel in Kelly County at night, on your own, until a UFO appears.",
+    "Let it abduct you and play through the dream sequence.",
+    "Go to the hidden lab south of Hamlet. The video shows the entrance and the keypad codes.",
+    "Get the alien out before the poison gas fills the room.",
+    "Your max health, stamina and focus all go up for good."
+  ],
+  "reward": "Permanent increase to max health, stamina and focus",
+  "detail": "video",
+  "video": {
+    "id": "vjp9QbLZFuE",
+    "start": "0:26"
+  },
+  "sources": [
+    {
+      "creator": "PhillyBeatzGames",
+      "title": "Side Quests You SKIPPED in GTA 6 (And Shouldn’t Have)",
+      "url": "https://www.youtube.com/watch?v=vjp9QbLZFuE",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    },
+    {
+      "creator": "rotar",
+      "title": "Get Permanent Stat Boosts in GTA 6",
+      "url": "https://www.youtube.com/watch?v=GGObv0LxSLo",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Leonida Clips",
+      "title": "SECRET Alien in GTA 6 Gives PERMANENT Stat Boost! 👽🔥",
+      "url": "https://www.youtube.com/watch?v=RFB-g4jyn8w",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "GBZ",
+      "title": "How To Complete The ALIEN Easter Egg in GTA 6! 👽 (Permanent Stat Boosts)",
+      "url": "https://www.youtube.com/watch?v=s0NasHAj_hc",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Obsidian VI Guides",
+      "title": "EVERY Permanent Stat Boost in GTA 6 (RANKED)",
+      "url": "https://www.youtube.com/watch?v=QgRyyFOIHlE",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    }
+  ],
+  "tags": [
+    "alien",
+    "ufo",
+    "abduction",
+    "easter egg",
+    "stat boost",
+    "health",
+    "stamina",
+    "focus",
+    "starlet motel",
+    "kelly county",
+    "hamlet"
+  ],
+  "dateAdded": "2026-11-29"
+}

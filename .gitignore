@@ -1,0 +1,6 @@
+node_modules
+dist
+.DS_Store
+
+# Copies of third-party guide pages: research notes only, never publish
+research/web/

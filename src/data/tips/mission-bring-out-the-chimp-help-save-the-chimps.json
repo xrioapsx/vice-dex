@@ -1,0 +1,50 @@
+{
+  "id": "mission-bring-out-the-chimp-help-save-the-chimps",
+  "title": "Bring Out the Chimp (Help Save the Chimps)",
+  "category": "side",
+  "summary": "Sneak into a chimp sanctuary with Noah, photograph the animals and carry a chimp cage out by forklift.",
+  "description": "Talk to Noah and the protesters on the road south of VCIA and agree to give your details. He contacts you within a day. Play it solo as Jason or Lucia.\n\nThis is the first mission of the Dodos Rising questline, followed by Sisters of the Sea, Twin Flames and Dodo, Rise!",
+  "steps": [
+    "Go to the marked spot by the river in northwest Southside, ride the boat and follow Noah into the sanctuary.",
+    "Grab and knock out the marked guard (a grab earns a Professional bonus).",
+    "Photograph the monkeys with your phone until Noah moves on.",
+    "Melee the guard who spots you, then photograph the chimps in the next cages.",
+    "Knock out the guard in your way and the two more in the next area.",
+    "Get in the forklift, slide the forks under the chimp cage and raise it.",
+    "Drive behind Noah to the boat without running over the knocked-out guards."
+  ],
+  "reward": "None",
+  "location": "Vice City > Southside",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "noah",
+    "dodos rising",
+    "chimps",
+    "sanctuary",
+    "southside",
+    "forklift",
+    "stealth",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Bring Out the Chimp (Help Save the Chimps) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-bring-out-the-chimp-help-save-the-chimps-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Gamerpillar",
+      "title": "GTA 6: Bring out the Chimp Walkthrough",
+      "url": "https://www.youtube.com/watch?v=WZh2AU1Ybis",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "WZh2AU1Ybis"
+  }
+}

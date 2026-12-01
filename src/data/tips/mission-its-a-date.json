@@ -1,0 +1,46 @@
+{
+  "id": "mission-its-a-date",
+  "title": "It's A Date!",
+  "category": "story",
+  "chapter": 4,
+  "order": 107,
+  "optional": true,
+  "summary": "Buy a drink at Courtyard Bar in Stockyard with your partner.",
+  "description": "Marked on the map right after Heavy Lifting. You and your partner do it together, and it only raises your relationship.\n\nIt is very short and has no consequences if you skip it.",
+  "steps": [
+    "Go to the marked Courtyard Bar in Stockyard.",
+    "Enter the bar area and buy a drink.",
+    "Dance if you like.",
+    "Walk back out to the street to complete it."
+  ],
+  "reward": "Relationship increase",
+  "location": "Vice City",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "courtyard bar",
+    "stockyard",
+    "date",
+    "relationship",
+    "lucia"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 It’s A Date! Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-its-a-date-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA 6 | THE ACTION DOJO",
+      "title": "GTA 6 - It's A Date! | Optional Mission | 1080p60",
+      "url": "https://www.youtube.com/watch?v=nzrx9zaJeVA",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "video": {
+    "id": "nzrx9zaJeVA"
+  }
+}

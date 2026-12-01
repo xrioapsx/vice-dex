@@ -1,0 +1,49 @@
+{
+  "id": "mission-find-the-lost-drugs",
+  "title": "Find the Lost Drugs",
+  "category": "story",
+  "chapter": 1,
+  "order": 24,
+  "optional": true,
+  "summary": "Search four zones in the swamps for lost drug packages and drop them at a fence.",
+  "description": "A phone call from Donnie or Brian starts this optional mission after Down to Earth. Four search zones are marked in the swamps, with 1 to 3 packages each, and they beep with a flashing yellow light.\n\nThere is no direct reward, but you can sell the drugs to a fence. Don't die or lose the bag.",
+  "steps": [
+    "Recreation Area (south, 2 packages): shoot the package out of the tree where three enemies stand, and find the other at the end of the docks in the water.",
+    "Burned Houses (3 packages): one in front of the second burned house on the southern shore, one inside the single burned house on the north shore, one in the blue kids' pool at the south-west edge.",
+    "Pelican Valley (2 packages): shoot the alligators away; both packages lie close together where they were.",
+    "Thorpe Adventures (north): defeat two enemies in the shed and take the Half Brick of Cocaine; the opened package outside is empty.",
+    "Drop off the bags at Donnie's trailer."
+  ],
+  "reward": "No direct reward; sell the drugs to a fence",
+  "location": "Mariana County",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "donnie",
+    "brian",
+    "drugs",
+    "swamps",
+    "fence",
+    "packages"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Find the Lost Drugs Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-find-the-lost-drugs-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "TroubleChute Basics",
+      "title": "Find the Lost Drugs (Full Guide) | GTA 6 Guide",
+      "url": "https://www.youtube.com/watch?v=sLt9wsT3jL0",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "sLt9wsT3jL0"
+  }
+}

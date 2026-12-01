@@ -1,0 +1,45 @@
+{
+  "id": "mission-buy-lucia-a-necklace",
+  "title": "Buy Lucia a Necklace",
+  "category": "story",
+  "chapter": 1,
+  "order": 15,
+  "optional": true,
+  "summary": "Buy a custom gold chain from The Siren's Chest jewelry store.",
+  "description": "Optional, from Lucia, available after Feng Shui. The necklace is worth buying because in Chapter 2 Lucia can use it as collateral for an easier mission outcome. If you are short on cash, rob store registers.",
+  "steps": [
+    "Go to the jewelry store in south Key Lento, next to the barbershop.",
+    "Talk to the clerk and order a gold chain engraved with Tommy's name for $475."
+  ],
+  "reward": "Love increase with Lucia",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "necklace",
+    "jewelry",
+    "tommy",
+    "optional"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Buy Lucia a Necklace Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-buy-lucia-a-necklace-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "WoW Quests",
+      "title": "GTA 6 - Buy Lucia a Necklace - Full Quest Walkthrough",
+      "url": "https://www.youtube.com/watch?v=12j_auRhwto",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "12j_auRhwto"
+  }
+}

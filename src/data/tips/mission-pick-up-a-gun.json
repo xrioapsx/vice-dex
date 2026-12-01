@@ -1,0 +1,44 @@
+{
+  "id": "mission-pick-up-a-gun",
+  "title": "Pick Up A Gun",
+  "category": "story",
+  "chapter": 2,
+  "order": 41,
+  "optional": true,
+  "summary": "Buy a weapon or take one from your locker at the Ammu-Nation in Port Gellhorn.",
+  "description": "Lucia starts this optional mission after Girl’s Trip (Find Painkillers); it is marked on the map.\n\nIt is very short. Optional missions count toward the 100 needed for the 100% checklist.",
+  "steps": [
+    "Go to the Ammu-Nation in Port Gellhorn.",
+    "Buy a weapon, or use the green gun locker to retrieve one of your old weapons."
+  ],
+  "reward": "Gun",
+  "location": "Ammu-Nation, Port Gellhorn",
+  "character": "Lucia",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "gun",
+    "ammu-nation",
+    "port gellhorn",
+    "locker",
+    "lucia"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Pick Up A Gun Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-pick-up-a-gun-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Pick Up A Gun - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=FY5IzkP6xvw",
+      "platform": "youtube",
+      "published": "2026-11-19"
+    }
+  ],
+  "video": {
+    "id": "FY5IzkP6xvw"
+  }
+}

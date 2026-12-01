@@ -1,0 +1,48 @@
+{
+  "id": "mission-ocean-beach",
+  "title": "Ocean Beach",
+  "category": "story",
+  "chapter": 4,
+  "order": 101,
+  "summary": "Move into your new suite at the Y Hotel with Lucia.",
+  "description": "Starts right after The Cartel Heist (Chapter 3), either immediately at the apartment or the next time you return to the Bayside apartment. Valentina arranged the suite as part of her money laundering.\n\nYou also unlock new outfits from this chapter in the wardrobe.",
+  "steps": [
+    "Drive to the Y Hotel on the Vice Beach side of the city.",
+    "Let the concierge take your car and go inside.",
+    "Meet Valentina on the right side of the lobby and follow her to the elevator.",
+    "Ride to the 7th floor and go left to room 701 at the end of the hallway.",
+    "Look around the suite and check the wardrobe in the bedroom.",
+    "Grab two champagne glasses from the counter and bring one to Lucia on the balcony."
+  ],
+  "reward": "Room 701 at Y Hotel",
+  "location": "Vice City > Bayside",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "y hotel",
+    "valentina",
+    "lucia",
+    "suite",
+    "wardrobe",
+    "santino"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Ocean Beach Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-ocean-beach-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Christian Konopatzki",
+      "title": "GTA 6 HOW TO CLEAR LOMBANK OCEAN BEACH FULL GUIDE #gta6 #grandtheftauto6 ",
+      "url": "https://www.youtube.com/watch?v=nj1JN9QCoEA",
+      "platform": "youtube",
+      "published": "2026-11-22"
+    }
+  ],
+  "video": {
+    "id": "nj1JN9QCoEA"
+  }
+}

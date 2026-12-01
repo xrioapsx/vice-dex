@@ -1,0 +1,47 @@
+{
+  "id": "mission-the-unknown-stuntman",
+  "title": "The Unknown Stuntman",
+  "category": "side",
+  "chapter": 3,
+  "summary": "Help Papa Audacity set up a ramp stunt and agree to help with his promotion.",
+  "description": "No requirement. Go to the park on the south end of Ocean Beach and talk to the stuntman in the white outfit. A poster in the lobby of Bayside Apartment in Chapter 3 points you there.\n\nAfter a few in-game days you receive the next quest, Trial by Tire.",
+  "steps": [
+    "Talk to the stuntman in white at the park on the south end of Ocean Beach.",
+    "Fix the gas canister on the side of the ramp at the end of the track.",
+    "Return to the start of the ramp.",
+    "Light the fuse at the front of the bike when prompted.",
+    "Talk to the AudaCity engineer and agree to Give Details."
+  ],
+  "reward": "None, but completing this entire questline counts toward the Strangers & Freaks trophy / achievement",
+  "location": "Vice Beach > Ocean Beach",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "papa audacity",
+    "ocean beach",
+    "stuntman",
+    "audacity",
+    "ramp",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 The Unknown Stuntman Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-the-unknown-stuntman-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - The Unknown Stuntman - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=wm_eJPMLksM",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    }
+  ],
+  "video": {
+    "id": "wm_eJPMLksM"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "mission-unwanted-attention-go-see-cal",
+  "title": "Unwanted Attention (Go See Cal)",
+  "category": "story",
+  "chapter": 1,
+  "order": 6,
+  "summary": "Steal a Phoenix from the Hamlet police impound, escape the cops, and deliver it to Brian's garage.",
+  "description": "Talk to Cal on the beach in the north of Key Lento after finishing Gone Fishing. Cal installs a police radio scanner on your phone that works passively afterward.\n\nIf you knock out impound guards, police are sent to check on them, so stealth or a fast getaway works best. After the chase, change your look to lose recognition.",
+  "steps": [
+    "Drive to the impound in Hamlet with Cal.",
+    "Climb the fence and the containers in the back corner to reach the car lot.",
+    "Find the red sports car hooked to the tow truck; unhook it from the truck, then get in the car.",
+    "Park in front of the gate until it opens; the police will notice you.",
+    "Lose the cops by leaving the search area on the minimap.",
+    "Respray the car at the Pay 'n' Spray in Hamlet.",
+    "Park in Brian's garage and take the $150 from the back room.",
+    "Toggle your hat and glasses in the item wheel, then buy an outfit at the nearby gun store."
+  ],
+  "reward": "Police radio scanner and $150",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "cal",
+    "impound",
+    "hamlet",
+    "police",
+    "heat",
+    "phoenix"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Unwanted Attention (Go See Cal) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-unwanted-attention-go-see-cal-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Series Videos",
+      "title": "GTA 6 Mission #6 - Unwanted Attention (Chapter 1) [Full Walkthrough - PS5 4K]",
+      "url": "https://www.youtube.com/watch?v=m2APlrqUlqY",
+      "platform": "youtube",
+      "published": "2026-11-18"
+    }
+  ],
+  "video": {
+    "id": "m2APlrqUlqY"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "mission-get-lucias-clothes",
+  "title": "Get Lucia’s Clothes",
+  "category": "story",
+  "chapter": 1,
+  "order": 17,
+  "optional": true,
+  "summary": "Collect a bag of clothes from Lucia's friend Andy at a bar.",
+  "description": "Optional, available some time after Feng Shui once Andy calls. Keep the clothes in the trunk for Lucia's prison release, or you lose the benefit.",
+  "steps": [
+    "Answer Andy's call (Unknown Caller) to mark her in north Key Lento.",
+    "Ask the bartender at Manatee's Rest where Andy is; she is cleaning tables.",
+    "Walk with Andy to her car and take the bag of clothes.",
+    "Put the bag in your car trunk and keep it there until you pick up Lucia."
+  ],
+  "reward": "Love increase with Lucia",
+  "location": "Mariana County > Key Lento",
+  "character": "Jason",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "jason",
+    "lucia",
+    "andy",
+    "clothes",
+    "optional"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Get Lucia’s Clothes Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-get-lucias-clothes-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GTA Playbacks",
+      "title": "GTA 6 Optional Mission – Get Lucia's Clothes (Chapter 1) [Full Walkthrough – No Commentary]",
+      "url": "https://www.youtube.com/watch?v=fZl6H4iQEes",
+      "platform": "youtube",
+      "published": "2026-11-29"
+    }
+  ],
+  "video": {
+    "id": "fZl6H4iQEes"
+  }
+}

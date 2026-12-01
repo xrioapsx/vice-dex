@@ -1,0 +1,50 @@
+{
+  "id": "mission-bad-driver-find-felipe",
+  "title": "Bad Driver! (Find Felipe)",
+  "category": "story",
+  "chapter": 4,
+  "order": 111,
+  "optional": true,
+  "summary": "Track down Felipe in a Millport bar and decide whether to kill or spare him.",
+  "description": "Andrea calls after Party Hard wanting Felipe dealt with for bailing on the Cartel Heist. It is not required for story progress.\n\nThe note says the mission becomes permanently unavailable after Power Play. Killing Felipe pays $20,000 from Andrea; sparing him leads to the optional mission Collect Felipe's Gift.",
+  "steps": [
+    "Go to the marked bar in Millport and walk toward the back.",
+    "Felipe comes out of the bathroom; chase him when he runs out the back toward the woods.",
+    "Shoot his back or legs to slow him, then melee him to make him give up.",
+    "Question him with the focus prompt.",
+    "Shoot him for $20,000, or choose to spare him in dialogue."
+  ],
+  "reward": "Kill Felipe: $20,000. Spare Felipe: unlocks optional mission \"Collect Felipe's Gift\" (his vehicle)",
+  "location": "Lummox County > Millport",
+  "character": "Both",
+  "missable": true,
+  "missableBefore": "Do it before the main mission Power Play",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "felipe",
+    "andrea",
+    "millport",
+    "bar",
+    "chase",
+    "spare"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Bad Driver! (Find Felipe) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-bad-driver-find-felipe-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "ZaFrostPet",
+      "title": "Bad Driver! FULL QUEST GTA 6",
+      "url": "https://www.youtube.com/watch?v=Jjm0vyr8gU4",
+      "platform": "youtube",
+      "published": "2026-11-26"
+    }
+  ],
+  "video": {
+    "id": "Jjm0vyr8gU4"
+  }
+}

@@ -1,0 +1,69 @@
+export type CategoryId =
+  | 'story'
+  | 'side'
+  | 'collectibles'
+  | 'missables'
+  | 'weapons'
+  | 'vehicles'
+  | 'watches'
+  | 'money'
+  | 'activities'
+  | 'beginner'
+  | 'cheats';
+
+export const REGIONS = [
+  'Vice City',
+  'Leonida Keys',
+  'Grassrivers',
+  'Port Gellhorn',
+  'Ambrosia',
+  'Mount Kalaga',
+] as const;
+export type Region = (typeof REGIONS)[number];
+
+export interface Source {
+  creator: string;
+  title: string;
+  url: string;
+  platform: 'youtube' | 'instagram' | 'web';
+  published?: string;
+}
+
+export interface ChecklistItem {
+  name: string;
+  /** Timestamp in the tip's video, e.g. "3:30" */
+  time?: string;
+  group?: string;
+  note?: string;
+  /** Links this row to another tip, e.g. a mission's walkthrough */
+  tipId?: string;
+}
+
+export interface Tip {
+  id: string;
+  title: string;
+  category: CategoryId;
+  summary: string;
+  description: string;
+  steps: string[];
+  reward?: string;
+  region?: Region | 'All regions';
+  location?: string;
+  chapter?: number;
+  /** Highest chapter you can be in and still get it */
+  missableBefore?: string;
+  missable?: boolean;
+  character?: 'Jason' | 'Lucia' | 'Both';
+  /** YouTube video id to embed */
+  video?: { id: string; start?: string };
+  /** 'full' = steps are complete in text; 'video' = exact spot shown in the video */
+  detail: 'full' | 'video';
+  items?: ChecklistItem[];
+  sources: Source[];
+  tags?: string[];
+  /** Position in the story (story missions), used for sorting and prev/next */
+  order?: number;
+  /** Optional (side) mission rather than a required one */
+  optional?: boolean;
+  dateAdded: string;
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mission-missing-person-return-to-the-trophy-room",
+  "title": "Missing Person (Return to the Trophy Room)",
+  "category": "side",
+  "chapter": 2,
+  "summary": "Get kidnapped, then rescue your partner from a coffin in a mine and kill Alvan.",
+  "description": "Alvan West, the tip line operator, gives this quest after you finish Gellhorn's Missing Tourists. Return to the clue building, crawl through the wall hole and go to the locker room.\n\nIf you arrive with both Jason and Lucia together, they stop the kidnapping and the mission ends at once. Come alone to play the full mission.",
+  "steps": [
+    "Go to the locker room of the clue building alone to start.",
+    "As the other character, go to the mine in Kalaga Reservoir, Lummox County.",
+    "Enter at the car by the mine entrance and follow the path to your partner.",
+    "In the larger room, interact with the floor spot to move the rocks and free your partner from the coffin.",
+    "Go deeper to find Alvan; after he attacks twice, listen for his voice and shoot him.",
+    "Go back up the tunnel and help your partner out of the hole to finish."
+  ],
+  "reward": "Jason/Lucia relationship increase and this mission does count toward the Strangers & Freaks trophy / achievement.",
+  "location": "Kelly County > Port Gellhorn",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "alvan west",
+    "mine",
+    "kalaga reservoir",
+    "kidnap",
+    "port gellhorn",
+    "strangers and freaks",
+    "side quest"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Missing Person (Return to the Trophy Room) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-missing-person-return-to-the-trophy-room-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "GosuNoob",
+      "title": "GTA 6 Investigate The Photos - Find Missing Person",
+      "url": "https://www.youtube.com/watch?v=eopVdWE5lIU",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    }
+  ],
+  "video": {
+    "id": "eopVdWE5lIU"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "mission-security-expert",
+  "title": "Security Expert",
+  "category": "story",
+  "chapter": 3,
+  "order": 88,
+  "summary": "Sneak into a house in Waning Sands, take security expert Nicole and bring her to Raul.",
+  "description": "This starts by itself right after Sinfrontera National Bank, moving you to Waning Sands. Raul wants Nicole, who works for the bank and the cartel's protection detail.\n\nStay close behind Jason during the sneaking and escape and the guards will not spot you.",
+  "steps": [
+    "Drive slowly past the marked house to the south as Jason directs, then park nearby.",
+    "Sneak to the back behind Jason and wait for the guard to leave the back door.",
+    "Enter after him, cross the hallway and go into the closed bedroom in the northeast corner.",
+    "Pick up the knocked-out Nicole.",
+    "Follow Jason out the back and down the side of the house to the front, then put her in the car trunk.",
+    "Leave the area quickly and drive to the planning room in Stockyard."
+  ],
+  "reward": "None",
+  "location": "Leonard County > Waning Sands",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "nicole",
+    "raul",
+    "waning sands",
+    "stealth",
+    "la polilla negra",
+    "stockyard"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Security Expert Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-security-expert-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "FP Good Game",
+      "title": "GTA 6 Chapter 3: The Cartel Heist - Security Expert Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=rOAJVKOrVbQ",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "rOAJVKOrVbQ"
+  }
+}

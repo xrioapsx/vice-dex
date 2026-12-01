@@ -1,0 +1,33 @@
+{
+  "id": "mission-honest-abe-negotiate-a-deal-with-abe",
+  "title": "Honest Abe (Negotiate a Deal with Abe)",
+  "category": "story",
+  "chapter": 5,
+  "order": 146,
+  "summary": "Meet Abe at his Downtown office to discuss the pardon deal.",
+  "description": "Abe gives this mission, which starts when you leave the penthouse for the first time after Operation Savage Glory. It is only a cutscene.\n\nAfterward you have full open-world access again.",
+  "steps": [
+    "Leave the penthouse.",
+    "Travel to Abe's office in Downtown.",
+    "Watch the cutscene, then leave to free-roam."
+  ],
+  "reward": "None",
+  "location": "Vice City > Tequesta Retreat",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "abe",
+    "downtown",
+    "cutscene",
+    "pardon"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Honest Abe (Negotiate a Deal with Abe) Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-honest-abe-negotiate-a-deal-with-abe-walkthrough/",
+      "platform": "web"
+    }
+  ]
+}

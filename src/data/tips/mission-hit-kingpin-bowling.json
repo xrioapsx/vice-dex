@@ -1,0 +1,50 @@
+{
+  "id": "mission-hit-kingpin-bowling",
+  "title": "Hit Kingpin Bowling",
+  "category": "story",
+  "chapter": 2,
+  "order": 57,
+  "optional": true,
+  "summary": "Raid the Kolts-held bowling alley for its three key valuables, then flee.",
+  "description": "Lucia suggests this optional job after Coffee Break; it is one of four marked on the map. Many Kolts gang members are inside, so call your partner for help and bring Zombix and body armor.\n\nLooting all three key valuables and driving away unlocks the Let’s Go Bowling trophy. It is not missable: the alley respawns in Chapter 3 and you can grab what you left.",
+  "steps": [
+    "Buy sticky bombs at Ammu-Nation, plus about five Zombix and refilled body armor.",
+    "Call your partner, then shoot your way into the compound.",
+    "Take the Luxury Watch from the south-east room.",
+    "Take the Gutterball Moreland 850 shotgun from the pool table in the north-east corner.",
+    "Blow open the safe in the small north-east office with sticky bombs.",
+    "Leave and escape the cops (2-star wanted level) in a vehicle; the trophy unlocks a bit later."
+  ],
+  "reward": "Money from fenced loot; unique Gutterball Moreland 850 shotgun and a luxury watch collectible",
+  "location": "Kelly County",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "bowling",
+    "kolts",
+    "gutterball moreland",
+    "luxury watch",
+    "safe",
+    "sticky bombs",
+    "trophy"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Hit Kingpin Bowling Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-hit-kingpin-bowling-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophy Tom",
+      "title": "GTA 6 - Hit Kingpin Bowling - All Key Valuables - Full Walkthrough",
+      "url": "https://www.youtube.com/watch?v=RAMCLPMciu4",
+      "platform": "youtube",
+      "published": "2026-11-20"
+    }
+  ],
+  "video": {
+    "id": "RAMCLPMciu4"
+  }
+}

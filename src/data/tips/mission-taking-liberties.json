@@ -1,0 +1,43 @@
+{
+  "id": "mission-taking-liberties",
+  "title": "Taking Liberties",
+  "category": "story",
+  "chapter": 5,
+  "order": 142,
+  "summary": "Meet Giorgio in his spa and office for a short cutscene mission.",
+  "description": "Giorgio gives this mission, which starts automatically after Bird in the Hand when you are back in the penthouse. It is a short story scene in which Giorgio promises a pardon and a hitman gives him a new task.\n\nThere is nothing to fight and nothing to miss.",
+  "steps": [
+    "Go to the marked room near the gym where Giorgio is in the spa.",
+    "After he leaves the spa, follow him to his office.",
+    "Watch the scene to finish the mission."
+  ],
+  "reward": "None",
+  "location": "Vice City > Tequesta Retreat",
+  "character": "Both",
+  "detail": "full",
+  "dateAdded": "2026-12-01",
+  "tags": [
+    "giorgio",
+    "penthouse",
+    "pardon",
+    "cutscene"
+  ],
+  "sources": [
+    {
+      "creator": "PowerPyx",
+      "title": "GTA 6 Taking Liberties Walkthrough",
+      "url": "https://www.powerpyx.com/gta-6-taking-liberties-walkthrough/",
+      "platform": "web"
+    },
+    {
+      "creator": "Trophygamers",
+      "title": "GTA 6 - Taking Liberties - Walkthrough Part 118",
+      "url": "https://www.youtube.com/watch?v=Qa9Vu479imc",
+      "platform": "youtube",
+      "published": "2026-11-21"
+    }
+  ],
+  "video": {
+    "id": "Qa9Vu479imc"
+  }
+}
