@@ -24,22 +24,26 @@
     {
       "name": "Company Property",
       "time": "0:22",
-      "note": "Setup 1"
+      "note": "Setup 1",
+      "tipId": "mission-company-property"
     },
     {
       "name": "Safe Word",
       "time": "0:45",
-      "note": "Setup 2"
+      "note": "Setup 2",
+      "tipId": "mission-safe-word-steal-the-practice-safe"
     },
     {
       "name": "The Missing Link",
       "time": "1:05",
-      "note": "Setup 3"
+      "note": "Setup 3",
+      "tipId": "mission-the-missing-link-meet-andrea"
     },
     {
       "name": "Hidden Charges",
       "time": "1:22",
-      "note": "Setup 4 – plant all three tower bombs"
+      "note": "Setup 4 – plant all three tower bombs",
+      "tipId": "mission-hidden-charges"
     },
     {
       "name": "Gather The Hostages",

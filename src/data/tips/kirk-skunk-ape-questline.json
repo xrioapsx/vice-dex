@@ -23,16 +23,19 @@
     },
     {
       "name": "Search for the Skunk Ape (Skunk Apeology 101)",
-      "time": "1:26"
+      "time": "1:26",
+      "tipId": "mission-search-for-the-skunk-ape"
     },
     {
       "name": "Search for Tree Effigies",
-      "time": "11:04"
+      "time": "11:04",
+      "tipId": "mission-search-for-tree-effigies-locations"
     },
     {
       "name": "Help Kirk Find Mr. Mangrove (Advanced Skunk Apeonomics)",
       "time": "12:33",
-      "note": "Lucia only"
+      "note": "Lucia only",
+      "tipId": "mission-help-kirk-find-mr-mangrove"
     },
     {
       "name": "Ending 1: Shooting Mr. Mangrove",
@@ -90,5 +93,10 @@
     "laird 350",
     "rifle"
   ],
-  "dateAdded": "2026-11-29"
+  "dateAdded": "2026-11-29",
+  "related": [
+    "mission-search-for-the-skunk-ape",
+    "mission-search-for-tree-effigies-locations",
+    "mission-help-kirk-find-mr-mangrove"
+  ]
 }

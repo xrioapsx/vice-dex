@@ -65,5 +65,7 @@ export interface Tip {
   order?: number;
   /** Optional (side) mission rather than a required one */
   optional?: boolean;
+  /** Ids of other tips covering the same quest or topic */
+  related?: string[];
   dateAdded: string;
 }

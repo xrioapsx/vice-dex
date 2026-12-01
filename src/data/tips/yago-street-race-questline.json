@@ -25,19 +25,23 @@
   "items": [
     {
       "name": "Join a Street Race",
-      "time": "0:00"
+      "time": "0:00",
+      "tipId": "mission-join-a-street-race"
     },
     {
       "name": "Bumper to Bumper (Mentor Yago)",
-      "time": "5:38"
+      "time": "5:38",
+      "tipId": "mission-bumper-to-bumper-mentor-yago"
     },
     {
       "name": "Race Against Yago (timed)",
-      "time": "16:31"
+      "time": "16:31",
+      "tipId": "mission-race-against-yago"
     },
     {
       "name": "Brother to Brother (Back Up Yago)",
-      "time": "20:21"
+      "time": "20:21",
+      "tipId": "mission-brother-to-brother-back-up-yago"
     },
     {
       "name": "Yago’s Elegy",
@@ -101,5 +105,11 @@
     "missable",
     "strangers and freaks"
   ],
-  "dateAdded": "2026-11-29"
+  "dateAdded": "2026-11-29",
+  "related": [
+    "mission-join-a-street-race",
+    "mission-bumper-to-bumper-mentor-yago",
+    "mission-race-against-yago",
+    "mission-brother-to-brother-back-up-yago"
+  ]
 }

@@ -26,7 +26,13 @@
     "stamina",
     "strangers and freaks",
     "poster",
-    "side quest"
+    "side quest",
+    "dr. merle",
+    "no flushers",
+    "final flush",
+    "don’t flush",
+    "qr code",
+    "frank’s waffles"
   ],
   "sources": [
     {
@@ -41,9 +47,47 @@
       "url": "https://www.youtube.com/watch?v=uyQhJ9dpJ8o",
       "platform": "youtube",
       "published": "2026-12-01"
+    },
+    {
+      "creator": "Badinfos",
+      "title": "GTA VI :: THE FINAL FLUSH :: TRUE Walkthrough [4k PS5 Pro]",
+      "url": "https://www.youtube.com/watch?v=1AylNuTwYXw",
+      "platform": "youtube",
+      "published": "2026-11-27"
+    },
+    {
+      "creator": "rotar",
+      "title": "Get Permanent Stat Boosts in GTA 6",
+      "url": "https://www.youtube.com/watch?v=GGObv0LxSLo",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "Tanzoid",
+      "title": "GTA 6 Says DON'T Flush… Here's Why 🚽  #gta6",
+      "url": "https://www.youtube.com/watch?v=ysCmF9jNfK0",
+      "platform": "youtube",
+      "published": "2026-11-28"
+    },
+    {
+      "creator": "PhillyBeatzGames",
+      "title": "Side Quests You SKIPPED in GTA 6 (And Shouldn’t Have)",
+      "url": "https://www.youtube.com/watch?v=vjp9QbLZFuE",
+      "platform": "youtube",
+      "published": "2026-11-24"
+    },
+    {
+      "creator": "Nuredin23",
+      "title": "GTA 6 – The Final Flush | Dr. Merle's Crazy Conspiracy",
+      "url": "https://www.youtube.com/watch?v=f_GW_5AKtw0",
+      "platform": "youtube",
+      "published": "2026-11-27"
     }
   ],
   "video": {
     "id": "uyQhJ9dpJ8o"
-  }
+  },
+  "related": [
+    "every-permanent-stat-boost"
+  ]
 }

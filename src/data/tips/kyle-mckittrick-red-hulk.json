@@ -26,15 +26,18 @@
     },
     {
       "name": "Quest 1: Check Out McKittrick Farm",
-      "time": "0:17"
+      "time": "0:17",
+      "tipId": "mission-check-out-mckittrick-farm"
     },
     {
       "name": "Quest 2: Collect Chemicals for Kyle",
-      "time": "4:37"
+      "time": "4:37",
+      "tipId": "mission-collect-chemicals-for-kyle"
     },
     {
       "name": "Quest 3: Buddy? / Check on Kyle",
-      "time": "11:13"
+      "time": "11:13",
+      "tipId": "mission-buddy-check-on-kyle"
     },
     {
       "name": "Secret Red Hulk encounter & Final Chapter compound safe",
@@ -90,5 +93,10 @@
     "crop duster",
     "starlet motel"
   ],
-  "dateAdded": "2026-11-29"
+  "dateAdded": "2026-11-29",
+  "related": [
+    "mission-check-out-mckittrick-farm",
+    "mission-collect-chemicals-for-kyle",
+    "mission-buddy-check-on-kyle"
+  ]
 }

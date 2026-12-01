@@ -21,7 +21,8 @@
     {
       "name": "Overnight Charges",
       "time": "0:00",
-      "note": "Linda"
+      "note": "Linda",
+      "tipId": "mission-overnight-charges-see-linda-the-manager"
     },
     {
       "name": "Got Pills? / Play Nurse",
@@ -31,22 +32,26 @@
     {
       "name": "Pick Up a Gun",
       "time": "3:55",
-      "note": "Lucia"
+      "note": "Lucia",
+      "tipId": "mission-pick-up-a-gun"
     },
     {
       "name": "New Look",
       "time": "5:03",
-      "note": "Lucia"
+      "note": "Lucia",
+      "tipId": "mission-new-look"
     },
     {
       "name": "How Do I Look?",
       "time": "6:26",
-      "note": "Lucia"
+      "note": "Lucia",
+      "tipId": "mission-how-do-i-look"
     },
     {
       "name": "Behind on Payments",
       "time": "8:32",
-      "note": "Linda"
+      "note": "Linda",
+      "tipId": "mission-behind-on-payments"
     },
     {
       "name": "Play Nurse",
@@ -56,17 +61,20 @@
     {
       "name": "Hit Kingpin Bowling",
       "time": "13:43",
-      "note": "Jason + Lucia"
+      "note": "Jason + Lucia",
+      "tipId": "mission-hit-kingpin-bowling"
     },
     {
       "name": "Hit Avery Pawn",
       "time": "18:33",
-      "note": "Jason + Lucia"
+      "note": "Jason + Lucia",
+      "tipId": "mission-hit-avery-pawn"
     },
     {
       "name": "Impounded Vehicle",
       "time": "21:31",
-      "note": "Jason + Lucia"
+      "note": "Jason + Lucia",
+      "tipId": "mission-impounded-vehicle"
     }
   ],
   "sources": [

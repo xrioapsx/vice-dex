@@ -66,7 +66,8 @@
     {
       "group": "Stamina",
       "name": "The Final Flush (Dr. Merle)",
-      "note": "About +4% max stamina."
+      "note": "About +4% max stamina.",
+      "tipId": "mission-the-final-flush-meet-at-franks-waffles"
     },
     {
       "group": "Stamina",
@@ -179,5 +180,8 @@
     "kyle",
     "gym"
   ],
-  "dateAdded": "2026-11-29"
+  "dateAdded": "2026-11-29",
+  "related": [
+    "mission-the-final-flush-meet-at-franks-waffles"
+  ]
 }

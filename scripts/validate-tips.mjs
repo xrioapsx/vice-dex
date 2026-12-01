@@ -66,11 +66,12 @@ for (const f of fs.readdirSync(tipsDir).filter((f) => f.endsWith('.json')).sort(
     if (it.time && !t.video) err(`item ${i} has a time but the tip has no video`);
     if (it.tipId) links.push([f, it.tipId]);
   });
+  for (const r of t.related || []) links.push([f, r]);
   counts[t.category] = (counts[t.category] || 0) + 1;
 }
 for (const [f, id] of links) if (!ids.has(id)) {
   errors++;
-  console.log(`✗ ${f}: item links to missing tip "${id}"`);
+  console.log(`✗ ${f}: links to missing tip "${id}"`);
 }
 console.log(`\n${ids.size} tips · ${errors} problem(s)`);
 console.log(Object.entries(counts).map(([k, v]) => `${k}: ${v}`).join(' · '));

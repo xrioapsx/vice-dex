@@ -107,7 +107,8 @@
     {
       "group": "Side characters",
       "name": "Spin On This!",
-      "note": "Final mission for Tyrone"
+      "note": "Final mission for Tyrone",
+      "tipId": "mission-spin-on-this-shut-down-the-labs"
     },
     {
       "group": "Side characters",

@@ -40,7 +40,8 @@
       "name": "Moses",
       "time": "1:50",
       "group": "Chapter 2: Port Gellhorn",
-      "note": "Cars only"
+      "note": "Cars only",
+      "tipId": "mission-moses-take-a-vehicle-to-moses"
     },
     {
       "name": "Tyrone",

@@ -156,6 +156,20 @@ export function TipPage() {
           {tip.character && <Row label="Character" value={tip.character} />}
           <Row label="Added" value={tip.dateAdded} />
         </dl>
+        {!!tip.related?.length && (
+          <div className="rounded-2xl border border-white/10 bg-night-900/70 p-4">
+            <h2 className="mb-2 text-sm font-semibold uppercase tracking-wider text-zinc-400">Related guides</h2>
+            <ul className="space-y-1">
+              {tip.related.map(tipById).filter(Boolean).map((r) => (
+                <li key={r!.id}>
+                  <Link to={`/tip/${r!.id}`} className="block rounded-xl p-2 text-sm font-medium text-white transition hover:bg-white/5 hover:text-neon-pink">
+                    {r!.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         <div className="rounded-2xl border border-white/10 bg-night-900/70 p-4">
           <h2 className="mb-2 text-sm font-semibold uppercase tracking-wider text-zinc-400">Sources & credit</h2>
           <ul className="space-y-2">
