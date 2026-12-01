@@ -3,6 +3,8 @@ import { CATEGORIES } from '../data/categories';
 import { TIPS } from '../data/tips';
 import { resetAll, tipProgress, useProgress } from '../lib/progress';
 import { Check, ProgressBar } from '../components/ui';
+import { groupByChapter } from '../lib/group';
+import type { Tip } from '../types';
 
 export function ChecklistPage() {
   const { isDone, toggle } = useProgress();
@@ -43,33 +45,56 @@ export function ChecklistPage() {
             <h2 className="mb-2 font-display text-2xl tracking-wide">
               {c.icon} {c.name}
             </h2>
-            <ul className="divide-y divide-white/5 rounded-2xl border border-white/10 bg-night-900/60">
-              {tips.map((t) => {
-                const p = tipProgress(t, isDone);
+            <div className="space-y-4">
+              {groupByChapter(tips, c.id === 'story' || c.id === 'side').map((g) => {
+                const gp = g.tips.map((t) => tipProgress(t, isDone));
+                const gd = gp.reduce((a, p) => a + p.done, 0);
+                const gt = gp.reduce((a, p) => a + p.total, 0);
                 return (
-                  <li key={t.id} className="flex items-center gap-3 px-3 py-3">
-                    {t.items ? (
-                      <span className="grid h-6 w-6 shrink-0 place-items-center text-xs text-zinc-500">{p.done === p.total ? '✓' : '•'}</span>
-                    ) : (
-                      <Check checked={p.done === 1} onChange={() => toggle(t.id)} label={`Mark ${t.title} as done`} />
+                  <div key={g.label}>
+                    {g.label && (
+                      <h3 className="mb-1 mt-2 flex items-center justify-between text-sm font-semibold uppercase tracking-wider text-neon-orange">
+                        {g.label}
+                        <span className="font-normal normal-case tabular-nums text-zinc-500">{gd}/{gt}</span>
+                      </h3>
                     )}
-                    <Link to={`/tip/${t.id}`} className="min-w-0 flex-1 text-sm hover:text-neon-pink">
-                      {t.title}
-                      {t.missable && <span className="ml-2 text-xs text-neon-pink">⏳ missable</span>}
-                    </Link>
-                    {t.items && (
-                      <div className="flex w-32 shrink-0 items-center gap-2 text-xs tabular-nums text-zinc-400">
-                        <ProgressBar done={p.done} total={p.total} />
-                        {p.done}/{p.total}
-                      </div>
-                    )}
-                  </li>
+                    <TipRows tips={g.tips} isDone={isDone} toggle={toggle} />
+                  </div>
                 );
               })}
-            </ul>
+            </div>
           </section>
         );
       })}
     </div>
+  );
+}
+
+function TipRows({ tips, isDone, toggle }: { tips: Tip[]; isDone: (k: string) => boolean; toggle: (k: string) => void }) {
+  return (
+    <ul className="divide-y divide-white/5 rounded-2xl border border-white/10 bg-night-900/60">
+      {tips.map((t) => {
+        const p = tipProgress(t, isDone);
+        return (
+          <li key={t.id} className="flex items-center gap-3 px-3 py-3">
+            {t.items ? (
+              <span className="grid h-6 w-6 shrink-0 place-items-center text-xs text-zinc-500">{p.done === p.total ? '✓' : '•'}</span>
+            ) : (
+              <Check checked={p.done === 1} onChange={() => toggle(t.id)} label={`Mark ${t.title} as done`} />
+            )}
+            <Link to={`/tip/${t.id}`} className="min-w-0 flex-1 text-sm hover:text-neon-pink">
+              {t.title}
+              {t.missable && <span className="ml-2 text-xs text-neon-pink">⏳ missable</span>}
+            </Link>
+            {t.items && (
+              <div className="flex w-32 shrink-0 items-center gap-2 text-xs tabular-nums text-zinc-400">
+                <ProgressBar done={p.done} total={p.total} />
+                {p.done}/{p.total}
+              </div>
+            )}
+          </li>
+        );
+      })}
+    </ul>
   );
 }

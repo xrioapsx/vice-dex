@@ -4,23 +4,8 @@ import { categoryById } from '../data/categories';
 import { TIPS } from '../data/tips';
 import { TipCard } from '../components/TipCard';
 import { tipProgress, useProgress } from '../lib/progress';
-import { REGIONS, type Tip } from '../types';
-
-/** Story: one section per chapter, overview tips (no `order`) first, then missions in story order. */
-function groupByChapter(tips: Tip[], enabled: boolean) {
-  if (!enabled) return [{ label: '', tips }];
-  const byCh = new Map<number, Tip[]>();
-  for (const t of tips) {
-    const c = t.chapter ?? 99;
-    byCh.set(c, [...(byCh.get(c) ?? []), t]);
-  }
-  return [...byCh.entries()]
-    .sort(([a], [b]) => a - b)
-    .map(([c, list]) => ({
-      label: c === 99 ? 'Any chapter' : c === 0 ? 'Prologue' : `Chapter ${c}`,
-      tips: list.sort((a, b) => (a.order ?? -1) - (b.order ?? -1) || a.title.localeCompare(b.title)),
-    }));
-}
+import { groupByChapter } from '../lib/group';
+import { REGIONS } from '../types';
 
 const select ='rounded-lg border border-white/10 bg-night-900 px-3 py-1.5 text-sm focus:border-neon-pink/60 focus:outline-none';
 
