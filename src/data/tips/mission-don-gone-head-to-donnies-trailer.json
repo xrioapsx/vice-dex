@@ -47,5 +47,14 @@
   ],
   "video": {
     "id": "9KwTkHEm28o"
-  }
+  },
+  "miss": {
+    "what": [
+      "Donnie’s H&L .38, a unique weapon in the trunk of Donnie’s car."
+    ],
+    "tip": "After you drive the car out of Key Lento, open the trunk and take the gun first. Only then burn or sink the car."
+  },
+  "related": [
+    "donnie-hl-revolver"
+  ]
 }

@@ -50,5 +50,14 @@
   ],
   "video": {
     "id": "_Y2RGEFQQDY"
-  }
+  },
+  "miss": {
+    "what": [
+      "Monty’s 1992 Pistol, a gold pistol lying on the floor of the photo room."
+    ],
+    "tip": "After you knock Monty out, defeat the first enemy, then go back into the photo room and pick the pistol up off the floor before you fight your way out."
+  },
+  "related": [
+    "monty-1992-gold-pistol"
+  ]
 }

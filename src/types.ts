@@ -53,6 +53,8 @@ export interface Tip {
   /** Highest chapter you can be in and still get it */
   missableBefore?: string;
   missable?: boolean;
+  /** For missables: exactly what you lose, and a short plan to avoid losing it */
+  miss?: { what: string[]; tip: string };
   character?: 'Jason' | 'Lucia' | 'Both';
   /** YouTube video id to embed */
   video?: { id: string; start?: string };

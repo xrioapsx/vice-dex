@@ -99,5 +99,13 @@
     "unique weapons",
     "unique cars"
   ],
-  "dateAdded": "2026-11-29"
+  "dateAdded": "2026-11-29",
+  "miss": {
+    "what": [
+      "Chapter 1: the personal necklace, Shirley’s questline (a permanent Focus boost), and Donnie’s H&L Revolver + aviators.",
+      "Chapter 2: two collectible cards and Lucia’s necklace from “Pay Your Rent”.",
+      "Chapter 3: the secret garage + Pfister Growler, Gil’s Kalinga .50, Monty’s 1992 gold pistol, the custom Balsero and the custom Vapid ’32 Hustler."
+    ],
+    "tip": "Before you start the last mission of a chapter, open this list and tick everything for that chapter. Many rows have their own guide (Guide →), so you don’t need the video."
+  }
 }

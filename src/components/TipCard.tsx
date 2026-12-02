@@ -38,6 +38,11 @@ export function TipCard({ tip }: { tip: Tip }) {
         {complete && <span className="text-lg text-neon-pink" aria-label="Done">✓</span>}
       </div>
       <p className="line-clamp-2 text-sm text-zinc-400">{tip.summary}</p>
+      {tip.missable && tip.miss && (
+        <p className="line-clamp-2 text-xs text-neon-pink/90">
+          <span className="font-semibold">Can miss:</span> {tip.miss.what.join(' · ')}
+        </p>
+      )}
       <TipBadges tip={tip} />
       {tip.items && (
         <div className="flex items-center gap-2 text-xs text-zinc-400">

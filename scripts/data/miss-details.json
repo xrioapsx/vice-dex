@@ -1,0 +1,195 @@
+{
+  "custom-balsero": {
+    "what": [
+      "The custom Balsero tuner car, a unique pre-tuned version of the Balsero (the creator rates it the best tuner car in the game)."
+    ],
+    "tip": "Grab it on any Chapter 3 night: drive there, take the car and park it in your own garage straight away so it is saved. The spot is only shown in the video (13:50)."
+  },
+  "donnie-hl-revolver": {
+    "what": [
+      "Donnie’s H&L Revolver, a unique revolver.",
+      "Donnie’s aviator sunglasses, which go into your wardrobe."
+    ],
+    "tip": "The revolver (Donnie’s H&L .38) is in the trunk of Donnie’s car during Don Gone: open the trunk before you burn or sink the car. The aviators’ spot is only shown in the video (4:08)."
+  },
+  "gil-kalinga-50": {
+    "what": [
+      "Gil’s Kalinga .50, a custom version of the .50-calibre pistol (like a Desert Eagle)."
+    ],
+    "tip": "Pick it up during Chapter 3, before the last Chapter 3 mission. The spot is only shown in the video (11:27)."
+  },
+  "missables-chapter-1-extras": {
+    "what": [
+      "5 books in Jason’s house in Key Lento. The house is gone for good once you start Tourist Trap.",
+      "The cigars you can grab during Mandy’s mission Pipework. They are only there during that mission.",
+      "Cal’s extra content at the Rusty Anchor, which ends at Tourist Trap.",
+      "The first meditation with Lucia. It is not a real loss: a backup meditation spot appears in Chapter 2."
+    ],
+    "tip": "Do the books and the Rusty Anchor visit in one short session before you start Tourist Trap. Grab the cigars while you play Pipework."
+  },
+  "missables-chapter-1-optional-missions": {
+    "what": [
+      "Lucia’s errands: Pick Up Groceries, Buy Flowers, Get The Chop and Get Lucia’s Clothes.",
+      "The BuckMe savings tasks: Deposit Cash Into BuckMe and Save for the Future.",
+      "Building a Life, Clock Out, and Donnie’s Lost Drugs (for Brian).",
+      "They don’t count towards 100% completion. You only lose the scenes, small rewards and story bits."
+    ],
+    "tip": "Most of these are short errands, so you can do 2–3 in one evening. Finish them all before you start Tourist Trap."
+  },
+  "missables-chapter-2-optional-missions": {
+    "what": [
+      "Linda’s jobs: Overnight Charges and Behind on Payments. Behind on Payments is how you get the necklace back.",
+      "Lucia’s tasks: Got Pills? / Play Nurse, Pick Up a Gun, New Look and How Do I Look?",
+      "The Jason + Lucia jobs Hit Kingpin Bowling, Hit Avery Pawn and Impounded Vehicle. Those are robberies, so you lose their cash.",
+      "They don’t count towards 100% completion."
+    ],
+    "tip": "Do them as they appear. Don’t start Checking Out, the last Chapter 2 mission, until this list is ticked."
+  },
+  "missables-chapter-3-extras": {
+    "what": [
+      "Magazines in your new apartment.",
+      "A missable pistol you can grab during the mission Safe Word. It is only there during that mission.",
+      "A missable bat you can grab during the mission Cooties. It is only there during that mission.",
+      "A choice about Monty. The guide marks it as important but doesn’t say what it changes."
+    ],
+    "tip": "Grab the magazines the moment you move in. Before you play Safe Word or Cooties, look up the item spot in the video so you don’t walk past it. Make a manual save before the Monty choice."
+  },
+  "missables-chapter-4": {
+    "what": [
+      "A free Impaler car from Bad Driver (Felipe). This mission is gone once you start Power Play.",
+      "Shayna’s call and mission, for Lucia only. It is on a timer and disappears if you wait too long.",
+      "Pete’s unique rifle from Passing the Torch.",
+      "Francisco’s LMG during the VCIA Takedown. You have to grab it before you reach the van.",
+      "There is no mission replay in Chapter 4, so once you miss something you can’t go back."
+    ],
+    "tip": "Do Bad Driver before Power Play. Answer Shayna as soon as her message arrives. Make a manual save at the start of every session and one more before Sunset."
+  },
+  "missables-chapters-1-3": {
+    "what": [
+      "Chapter 1: the personal necklace, Shirley’s questline (a permanent Focus boost), and Donnie’s H&L Revolver + aviators.",
+      "Chapter 2: two collectible cards and Lucia’s necklace from “Pay Your Rent”.",
+      "Chapter 3: the secret garage + Pfister Growler, Gil’s Kalinga .50, Monty’s 1992 gold pistol, the custom Balsero and the custom Vapid ’32 Hustler."
+    ],
+    "tip": "Before you start the last mission of a chapter, open this list and tick everything for that chapter. Many rows have their own guide (Guide →), so you don’t need the video."
+  },
+  "mission-bad-driver-find-felipe": {
+    "what": [
+      "The whole mission and its reward: $20,000 if you kill Felipe, or his vehicle (via Collect Felipe’s Gift) if you spare him."
+    ],
+    "tip": "It is short: a bar in Millport, a chase and a choice. Do it as soon as Andrea calls after Party Hard, and always before you start Power Play."
+  },
+  "mission-bricked-up-return-to-the-apartment": {
+    "what": [
+      "Boobie’s drugs, the red bag of bricks worth $3,500."
+    ],
+    "tip": "In the first room you enter at Venture Apartments, take the red bag near the end of the table before you leave the room. You can’t go back for it once the fight starts."
+  },
+  "mission-don-gone-head-to-donnies-trailer": {
+    "what": [
+      "Donnie’s H&L .38, a unique weapon in the trunk of Donnie’s car."
+    ],
+    "tip": "After you drive the car out of Key Lento, open the trunk and take the gun first. Only then burn or sink the car."
+  },
+  "mission-dubious-provenance-visit-the-antique-store": {
+    "what": [
+      "The Crowex Octane “Bobby Ambrose” watch, if you don’t give Halifax the statue in Part 1.",
+      "Parts 2 and 3 of the quest, including about $2,500 in jewelry and cash. A ’32 Hustler car sits by the storage container in Part 3."
+    ],
+    "tip": "In Part 1, agree to give Halifax the statue to get the watch on the spot. If you declined, call Halifax before Chapter 3 ends. In Part 2, choose to trust him so Part 3 unlocks."
+  },
+  "mission-get-shirleys-rum": {
+    "what": [
+      "A permanent Focus increase.",
+      "A boost to your professional criminal rating."
+    ],
+    "tip": "It is a quick errand (one liquor store run). Walk near Shirley’s house in Key Lento after Unwanted Attention and do it before you start Tourist Trap."
+  },
+  "mission-gone-fishing": {
+    "what": [
+      "Your cash in the white-and-red trailer on the way to the plane, plus the professional reputation boost for taking it."
+    ],
+    "tip": "During the fight back to the plane, step into the white-and-red trailer on the left and grab the cash before you board."
+  },
+  "mission-race-against-yago": {
+    "what": [
+      "The race and its prize money ($3,800 for 1st)."
+    ],
+    "tip": "When Yago texts you (a few in-game days after Bumper to Bumper), the marker has an hourglass. Do the race in the same session. It takes about one race."
+  },
+  "mission-steal-the-scooter": {
+    "what": [
+      "The second Shirley mission. It gives no reward, only story."
+    ],
+    "tip": "It shows up about one in-game day after Get Shirley’s Rum. It is short, so do it before you start Tourist Trap."
+  },
+  "mission-the-missing-link-meet-andrea": {
+    "what": [
+      "Monty’s 1992 Pistol, a gold pistol lying on the floor of the photo room."
+    ],
+    "tip": "After you knock Monty out, defeat the first enemy, then go back into the photo room and pick the pistol up off the floor before you fight your way out."
+  },
+  "mission-this-is-a-free-call-from-pick-up-shayna": {
+    "what": [
+      "The whole mission. It is worth up to about $6,500 in items and cash."
+    ],
+    "tip": "Shayna texts when Lucia is in or near Hamlet (after Lawyer Up). Do it in the same session. Loot the kitchen table and bedroom, then split the bag with her."
+  },
+  "mission-tourist-trap-take-up-mattias-offer": {
+    "what": [
+      "All the cash in your pocket (cash in Family Savings is kept).",
+      "Jason’s house in Key Lento, gone for good.",
+      "Shirley’s side missions and any Chapter 1 optional errands you haven’t done.",
+      "Other side quests come back later, so they are not lost."
+    ],
+    "tip": "Before you talk to Lucia on the south beach: put at least $5,000 into Family Savings, finish the Chapter 1 missables, and make a permanent save. This is a point of no return, so start it at the beginning of a session, not right before bed."
+  },
+  "mission-yasmani-steal-the-gold-blammer": {
+    "what": [
+      "This mission and its $15,000 payout. It doesn’t affect completion."
+    ],
+    "tip": "Ask Yasmani for tips as early as you can after his Payday Loan Jobs, before you finish That’s Where the Money Is… in Chapter 4. The necklace is at Vice City Gun & Pawn."
+  },
+  "mission-yasmanis-atm-jobs": {
+    "what": [
+      "The free tip’s 3 full ATMs, about $30,000–$40,000. Later tips can still be paid for."
+    ],
+    "tip": "The ATMs are only full for one in-game day. Have a winch vehicle ready (Yasmani’s ’86 Rancher behind his shop) and hit all three in the same session."
+  },
+  "mission-yasmanis-bank-jobs": {
+    "what": [
+      "The bank safe jobs, around $20,000 per safe. They don’t affect completion."
+    ],
+    "tip": "Pay Yasmani for the bank tip before you finish That’s Where the Money Is… in Chapter 4."
+  },
+  "monty-1992-gold-pistol": {
+    "what": [
+      "Monty’s 1992 Pistol, a gold variant of the pistol."
+    ],
+    "tip": "It is in The Missing Link. After you knock Monty out and beat the first enemy, go back into the photo room and pick it up off the floor."
+  },
+  "pay-your-rent-lucia-necklace": {
+    "what": [
+      "Lucia’s unique necklace. Linda at the Starlet Motel keeps it as collateral for unpaid rent."
+    ],
+    "tip": "After Overnight Charges, save up $900 (selling stolen cars to Moses or robbing a till is quick), then pay Linda at the Starlet Motel reception as Lucia. Do it before Checking Out, the last Chapter 2 mission."
+  },
+  "secret-garage-pfister-growler": {
+    "what": [
+      "A secret garage and the Pfister Growler inside it."
+    ],
+    "tip": "Get it on any Chapter 3 evening and store the car in your own garage right away. The garage location is only shown in the video (8:40)."
+  },
+  "shirley-secret-questline": {
+    "what": [
+      "A permanent Focus increase, which helps for the rest of the game."
+    ],
+    "tip": "There are two short missions: Get Shirley’s Rum, then Steal the Scooter. Walk near Shirley’s house in Key Lento and do both before you start Tourist Trap."
+  },
+  "yago-street-race-questline": {
+    "what": [
+      "Race Against Yago and its prize money ($3,800 for 1st), if the hourglass timer runs out.",
+      "The rest of Yago’s story, ending in Yago’s Elegy, a unique street racer."
+    ],
+    "tip": "Save after Bumper to Bumper. When Yago texts and the hourglass marker appears, do the race in that same session in a fast, tuned car."
+  }
+}

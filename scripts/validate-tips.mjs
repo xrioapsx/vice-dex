@@ -43,6 +43,7 @@ for (const f of fs.readdirSync(tipsDir).filter((f) => f.endsWith('.json')).sort(
   if (t.id && `${t.id}.json` !== f) err(`id "${t.id}" does not match filename`);
   if (ids.has(t.id)) err(`duplicate id ${t.id}`);
   ids.add(t.id);
+  if (t.missable && !(Array.isArray(t.miss?.what) && t.miss.what.length && t.miss.tip)) err('missable tip needs miss.what[] and miss.tip');
   if (!CATEGORIES.includes(t.category)) err(`bad category "${t.category}"`);
   if (t.region && !REGIONS.includes(t.region)) err(`bad region "${t.region}"`);
   if (!['full', 'video'].includes(t.detail)) err(`bad detail "${t.detail}"`);

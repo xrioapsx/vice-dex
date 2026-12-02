@@ -70,5 +70,14 @@
     "rusty anchor",
     "positive mental attitude"
   ],
-  "dateAdded": "2026-11-29"
+  "dateAdded": "2026-11-29",
+  "miss": {
+    "what": [
+      "5 books in Jason’s house in Key Lento. The house is gone for good once you start Tourist Trap.",
+      "The cigars you can grab during Mandy’s mission Pipework. They are only there during that mission.",
+      "Cal’s extra content at the Rusty Anchor, which ends at Tourist Trap.",
+      "The first meditation with Lucia. It is not a real loss: a backup meditation spot appears in Chapter 2."
+    ],
+    "tip": "Do the books and the Rusty Anchor visit in one short session before you start Tourist Trap. Grab the cigars while you play Pipework."
+  }
 }

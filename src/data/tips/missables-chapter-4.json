@@ -75,5 +75,15 @@
     "vcia takedown",
     "bad driver"
   ],
-  "dateAdded": "2026-11-29"
+  "dateAdded": "2026-11-29",
+  "miss": {
+    "what": [
+      "A free Impaler car from Bad Driver (Felipe). This mission is gone once you start Power Play.",
+      "Shayna’s call and mission, for Lucia only. It is on a timer and disappears if you wait too long.",
+      "Pete’s unique rifle from Passing the Torch.",
+      "Francisco’s LMG during the VCIA Takedown. You have to grab it before you reach the van.",
+      "There is no mission replay in Chapter 4, so once you miss something you can’t go back."
+    ],
+    "tip": "Do Bad Driver before Power Play. Answer Shayna as soon as her message arrives. Make a manual save at the start of every session and one more before Sunset."
+  }
 }

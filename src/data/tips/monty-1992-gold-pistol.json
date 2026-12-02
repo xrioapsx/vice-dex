@@ -33,5 +33,14 @@
   "video": {
     "id": "XnE5QzxPlkQ",
     "start": "12:40"
-  }
+  },
+  "miss": {
+    "what": [
+      "Monty’s 1992 Pistol, a gold variant of the pistol."
+    ],
+    "tip": "It is in The Missing Link. After you knock Monty out and beat the first enemy, go back into the photo room and pick it up off the floor."
+  },
+  "related": [
+    "mission-the-missing-link-meet-andrea"
+  ]
 }

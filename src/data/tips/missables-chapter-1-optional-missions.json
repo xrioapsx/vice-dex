@@ -91,5 +91,14 @@
     "groceries",
     "flowers"
   ],
-  "dateAdded": "2026-11-29"
+  "dateAdded": "2026-11-29",
+  "miss": {
+    "what": [
+      "Lucia’s errands: Pick Up Groceries, Buy Flowers, Get The Chop and Get Lucia’s Clothes.",
+      "The BuckMe savings tasks: Deposit Cash Into BuckMe and Save for the Future.",
+      "Building a Life, Clock Out, and Donnie’s Lost Drugs (for Brian).",
+      "They don’t count towards 100% completion. You only lose the scenes, small rewards and story bits."
+    ],
+    "tip": "Most of these are short errands, so you can do 2–3 in one evening. Finish them all before you start Tourist Trap."
+  }
 }

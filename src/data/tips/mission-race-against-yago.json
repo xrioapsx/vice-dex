@@ -46,5 +46,11 @@
   },
   "related": [
     "yago-street-race-questline"
-  ]
+  ],
+  "miss": {
+    "what": [
+      "The race and its prize money ($3,800 for 1st)."
+    ],
+    "tip": "When Yago texts you (a few in-game days after Bumper to Bumper), the marker has an hourglass. Do the race in the same session. It takes about one race."
+  }
 }

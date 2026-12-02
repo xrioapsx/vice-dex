@@ -103,5 +103,14 @@
     "avery pawn",
     "impounded vehicle"
   ],
-  "dateAdded": "2026-11-29"
+  "dateAdded": "2026-11-29",
+  "miss": {
+    "what": [
+      "Linda’s jobs: Overnight Charges and Behind on Payments. Behind on Payments is how you get the necklace back.",
+      "Lucia’s tasks: Got Pills? / Play Nurse, Pick Up a Gun, New Look and How Do I Look?",
+      "The Jason + Lucia jobs Hit Kingpin Bowling, Hit Avery Pawn and Impounded Vehicle. Those are robberies, so you lose their cash.",
+      "They don’t count towards 100% completion."
+    ],
+    "tip": "Do them as they appear. Don’t start Checking Out, the last Chapter 2 mission, until this list is ticked."
+  }
 }

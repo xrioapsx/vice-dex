@@ -54,5 +54,14 @@
     "safe word",
     "cooties"
   ],
-  "dateAdded": "2026-11-29"
+  "dateAdded": "2026-11-29",
+  "miss": {
+    "what": [
+      "Magazines in your new apartment.",
+      "A missable pistol you can grab during the mission Safe Word. It is only there during that mission.",
+      "A missable bat you can grab during the mission Cooties. It is only there during that mission.",
+      "A choice about Monty. The guide marks it as important but doesn’t say what it changes."
+    ],
+    "tip": "Grab the magazines the moment you move in. Before you play Safe Word or Cooties, look up the item spot in the video so you don’t walk past it. Make a manual save before the Monty choice."
+  }
 }

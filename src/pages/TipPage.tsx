@@ -46,6 +46,27 @@ export function TipPage() {
           </div>
         </div>
 
+        {tip.missable && tip.miss && (
+          <section className="rounded-2xl border border-neon-pink/40 bg-neon-pink/5 p-4">
+            <h2 className="font-display text-2xl tracking-wide text-neon-pink">⏳ What you can miss</h2>
+            <ul className="mt-2 list-disc space-y-1 pl-5 text-zinc-200">
+              {tip.miss.what.map((w, i) => (
+                <li key={i}>{w}</li>
+              ))}
+            </ul>
+            {tip.missableBefore && (
+              <p className="mt-3 text-sm">
+                <span className="font-semibold text-neon-pink">Gone after: </span>
+                <span className="text-zinc-200">{tip.missableBefore}</span>
+              </p>
+            )}
+            <p className="mt-1 text-sm">
+              <span className="font-semibold text-neon-pink">Don’t miss it: </span>
+              <span className="text-zinc-200">{tip.miss.tip}</span>
+            </p>
+          </section>
+        )}
+
         {tip.video && (
           <div id="video" className="aspect-video overflow-hidden rounded-2xl border border-white/10 bg-black">
             <iframe

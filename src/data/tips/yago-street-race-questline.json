@@ -111,5 +111,12 @@
     "mission-bumper-to-bumper-mentor-yago",
     "mission-race-against-yago",
     "mission-brother-to-brother-back-up-yago"
-  ]
+  ],
+  "miss": {
+    "what": [
+      "Race Against Yago and its prize money ($3,800 for 1st), if the hourglass timer runs out.",
+      "The rest of Yago’s story, ending in Yago’s Elegy, a unique street racer."
+    ],
+    "tip": "Save after Bumper to Bumper. When Yago texts and the hourglass marker appears, do the race in that same session in a fast, tuned car."
+  }
 }

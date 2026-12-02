@@ -47,5 +47,12 @@
   },
   "related": [
     "shirley-secret-questline"
-  ]
+  ],
+  "miss": {
+    "what": [
+      "A permanent Focus increase.",
+      "A boost to your professional criminal rating."
+    ],
+    "tip": "It is a quick errand (one liquor store run). Walk near Shirley’s house in Key Lento after Unwanted Attention and do it before you start Tourist Trap."
+  }
 }

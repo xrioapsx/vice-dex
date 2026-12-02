@@ -35,5 +35,14 @@
   "video": {
     "id": "XnE5QzxPlkQ",
     "start": "6:56"
-  }
+  },
+  "miss": {
+    "what": [
+      "Lucia’s unique necklace. Linda at the Starlet Motel keeps it as collateral for unpaid rent."
+    ],
+    "tip": "After Overnight Charges, save up $900 (selling stolen cars to Moses or robbing a till is quick), then pay Linda at the Starlet Motel reception as Lucia. Do it before Checking Out, the last Chapter 2 mission."
+  },
+  "related": [
+    "mission-behind-on-payments"
+  ]
 }

@@ -34,5 +34,15 @@
   "video": {
     "id": "XnE5QzxPlkQ",
     "start": "4:08"
-  }
+  },
+  "miss": {
+    "what": [
+      "Donnie’s H&L Revolver, a unique revolver.",
+      "Donnie’s aviator sunglasses, which go into your wardrobe."
+    ],
+    "tip": "The revolver (Donnie’s H&L .38) is in the trunk of Donnie’s car during Don Gone: open the trunk before you burn or sink the car. The aviators’ spot is only shown in the video (4:08)."
+  },
+  "related": [
+    "mission-don-gone-head-to-donnies-trailer"
+  ]
 }
