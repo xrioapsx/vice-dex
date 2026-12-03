@@ -28,6 +28,9 @@ export function Layout() {
             <NavLink to="/checklist" className={nav}>
               Checklist
             </NavLink>
+            <NavLink to="/endings" className={nav}>
+              Endings
+            </NavLink>
           </nav>
           <form onSubmit={submit} className="order-last w-full sm:order-none sm:ml-auto sm:w-72">
             <input
