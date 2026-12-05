@@ -1,4 +1,5 @@
 import { useState, type FormEvent } from 'react';
+import { Account } from './Account';
 import { Link, NavLink, Outlet, useNavigate, useSearchParams } from 'react-router-dom';
 
 export function Layout() {
@@ -42,6 +43,9 @@ export function Layout() {
               className="w-full rounded-xl border border-white/10 bg-night-900 px-3 py-2 text-sm placeholder:text-zinc-500 focus:border-neon-pink/60 focus:outline-none"
             />
           </form>
+          <div className="ml-auto sm:ml-0">
+            <Account />
+          </div>
         </div>
       </header>
       <main className="mx-auto max-w-6xl px-4 py-6 sm:py-8">

@@ -4,3 +4,6 @@ dist
 
 # Copies of third-party guide pages: research notes only, never publish
 research/web/
+*.tsbuildinfo
+.firebase/
+firebase-debug.log

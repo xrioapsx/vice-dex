@@ -1,7 +1,7 @@
 import { useCallback, useSyncExternalStore } from 'react';
 import type { Tip } from '../types';
 
-// Progress is kept in this browser only. Keys: "<tipId>" for the tip itself, "<tipId>#<index>" for checklist items.
+// Progress is kept in this browser, and synced to your account when signed in (see sync.ts). Keys: "<tipId>" for the tip itself, "<tipId>#<index>" for checklist items.
 // Storage key keeps its pre-rename name so existing checklist progress is not lost.
 const KEY = 'leonida-guide-progress-v1';
 type Progress = Record<string, true>;
@@ -44,6 +44,17 @@ export function setMany(keys: string[], value: boolean) {
 export function resetAll() {
   state = {};
   save();
+}
+
+/** Used by sync.ts */
+export const getProgress = () => state;
+export function replaceProgress(p: Progress) {
+  state = { ...p };
+  save();
+}
+export function subscribeLocal(cb: () => void) {
+  listeners.add(cb);
+  return () => listeners.delete(cb);
 }
 
 export function useProgress() {

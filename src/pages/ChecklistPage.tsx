@@ -4,6 +4,7 @@ import { TIPS } from '../data/tips';
 import { resetAll, tipProgress, useProgress } from '../lib/progress';
 import { Check, ProgressBar } from '../components/ui';
 import { groupByChapter } from '../lib/group';
+import { syncEnabled } from '../lib/sync';
 import type { Tip } from '../types';
 
 export function ChecklistPage() {
@@ -17,7 +18,7 @@ export function ChecklistPage() {
       <div className="flex flex-wrap items-end justify-between gap-4">
         <div>
           <h1 className="font-display text-5xl tracking-wide">Your checklist</h1>
-          <p className="text-zinc-400">Saved in this browser only.</p>
+          <p className="text-zinc-400">{syncEnabled ? 'Saved in this browser. Sign in to sync it across your devices.' : 'Saved in this browser only.'}</p>
         </div>
         <button
           onClick={() => confirm('Clear all your ticks? This cannot be undone.') && resetAll()}
