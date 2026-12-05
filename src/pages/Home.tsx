@@ -54,7 +54,7 @@ export function Home() {
               All missables →
             </Link>
           </div>
-          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
             {missables.map((t) => (
               <TipCard key={t.id} tip={t} />
             ))}
@@ -64,7 +64,7 @@ export function Home() {
 
       <section>
         <h2 className="mb-4 font-display text-3xl tracking-wide">Recently added</h2>
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {recent.map((t) => (
             <TipCard key={t.id} tip={t} />
           ))}

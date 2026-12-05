@@ -77,7 +77,7 @@ export function CategoryPage() {
           {groupByChapter(tips, id === 'story' || id === 'side').map((g) => (
             <section key={g.label}>
               {g.label && <h2 className="mb-3 font-display text-3xl tracking-wide text-neon-orange">{g.label}</h2>}
-              <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
                 {g.tips.map((t) => (
                   <TipCard key={t.id} tip={t} />
                 ))}

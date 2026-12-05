@@ -24,7 +24,7 @@ export function TipCard({ tip }: { tip: Tip }) {
   return (
     <Link
       to={`/tip/${tip.id}`}
-      className={`group flex flex-col gap-3 rounded-2xl border border-white/10 bg-night-900/70 p-4 transition hover:-translate-y-0.5 hover:border-neon-pink/50 hover:bg-night-800/80 ${
+      className={`group flex min-w-0 flex-col gap-3 break-words rounded-2xl border border-white/10 bg-night-900/70 p-4 transition hover:-translate-y-0.5 hover:border-neon-pink/50 hover:bg-night-800/80 ${
         complete ? 'opacity-60' : ''
       }`}
     >

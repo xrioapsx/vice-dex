@@ -9,7 +9,7 @@ export function Badge({ children, tone = 'zinc' }: { children: ReactNode; tone?:
     orange: 'bg-neon-orange/10 text-neon-orange ring-neon-orange/30',
   };
   return (
-    <span className={`inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-xs font-medium ring-1 ring-inset ${tones[tone]}`}>
+    <span className={`inline-flex max-w-full items-center gap-1 rounded-full px-2 py-0.5 text-xs font-medium ring-1 ring-inset ${tones[tone]}`}>
       {children}
     </span>
   );

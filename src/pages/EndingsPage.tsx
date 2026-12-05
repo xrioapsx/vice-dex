@@ -88,7 +88,7 @@ function Group({ g, showAll, big }: { g: EndingGroup; showAll: boolean; big?: bo
         )}
       </div>
       <p className="mt-2 text-sm leading-relaxed text-zinc-300">{g.intro}</p>
-      <div className={`mt-3 grid gap-3 ${g.outcomes.length > 2 ? 'md:grid-cols-3' : 'md:grid-cols-2'}`}>
+      <div className={`mt-3 grid grid-cols-1 gap-3 ${g.outcomes.length > 2 ? 'md:grid-cols-3' : 'md:grid-cols-2'}`}>
         {g.outcomes.map((o) => (
           <OutcomeCard key={o.name} o={o} showAll={showAll} />
         ))}

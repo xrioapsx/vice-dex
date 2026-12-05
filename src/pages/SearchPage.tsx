@@ -12,7 +12,7 @@ export function SearchPage() {
         {q ? <>Results for “{q}”</> : 'All tips'} <span className="text-zinc-500">({results.length})</span>
       </h1>
       {results.length ? (
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {results.map((t) => (
             <TipCard key={t.id} tip={t} />
           ))}

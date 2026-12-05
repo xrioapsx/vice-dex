@@ -17,7 +17,8 @@ export function Layout() {
 
   return (
     <div className="min-h-screen">
-      <header className="sticky top-0 z-20 border-b border-white/10 bg-night-950/80 backdrop-blur">
+      {/* pt-safe: in the home-screen app the page runs under the iPhone status bar */}
+      <header className="sticky top-0 z-20 border-b border-white/10 bg-night-950/80 pt-[env(safe-area-inset-top)] backdrop-blur">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-3 px-4 py-3">
           <Link to="/" className="font-display text-2xl tracking-wide">
             <span className="neon-text">VICE</span><span className="text-white">DEX</span>
