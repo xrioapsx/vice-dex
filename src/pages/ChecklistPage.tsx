@@ -7,6 +7,14 @@ import { groupByChapter } from '../lib/group';
 import { syncEnabled } from '../lib/sync';
 import type { Tip } from '../types';
 
+/** Smooth-scrolls to a section, leaving room for the sticky header. */
+function jumpTo(id: string) {
+  const el = document.getElementById(id);
+  if (!el) return;
+  const header = document.querySelector('header')?.getBoundingClientRect().height ?? 0;
+  window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - header - 12, behavior: 'smooth' });
+}
+
 export function ChecklistPage() {
   const { isDone, toggle } = useProgress();
   const all = TIPS.map((t) => tipProgress(t, isDone));
@@ -38,13 +46,40 @@ export function ChecklistPage() {
         <ProgressBar done={done} total={total} className="mt-2 h-2.5" />
       </div>
 
+      <nav aria-label="Jump to section" className="flex flex-wrap gap-2">
+        {CATEGORIES.map((c) => {
+          const cp = TIPS.filter((t) => t.category === c.id).map((t) => tipProgress(t, isDone));
+          if (!cp.length) return null;
+          const cd = cp.reduce((a, p) => a + p.done, 0);
+          const ct = cp.reduce((a, p) => a + p.total, 0);
+          return (
+            <button
+              key={c.id}
+              onClick={() => jumpTo(`sec-${c.id}`)}
+              className="flex items-center gap-1.5 rounded-full border border-white/10 bg-night-900/70 px-3 py-1.5 text-sm hover:border-neon-pink/60 hover:text-white"
+            >
+              <span>{c.icon}</span>
+              <span className="font-medium">{c.name}</span>
+              <span className={`tabular-nums text-xs ${cd === ct ? 'text-emerald-300' : 'text-zinc-500'}`}>
+                {cd}/{ct}
+              </span>
+            </button>
+          );
+        })}
+      </nav>
+
       {CATEGORIES.map((c) => {
         const tips = TIPS.filter((t) => t.category === c.id);
         if (!tips.length) return null;
         return (
-          <section key={c.id}>
-            <h2 className="mb-2 font-display text-2xl tracking-wide">
-              {c.icon} {c.name}
+          <section key={c.id} id={`sec-${c.id}`}>
+            <h2 className="mb-2 flex items-center justify-between font-display text-2xl tracking-wide">
+              <span>
+                {c.icon} {c.name}
+              </span>
+              <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="font-sans text-xs font-normal tracking-normal text-zinc-500 hover:text-white">
+                ↑ Top
+              </button>
             </h2>
             <div className="space-y-4">
               {groupByChapter(tips, c.id === 'story' || c.id === 'side').map((g) => {
