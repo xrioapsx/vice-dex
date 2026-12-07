@@ -7,6 +7,7 @@ import { TipPage } from './pages/TipPage';
 import { SearchPage } from './pages/SearchPage';
 import { ChecklistPage } from './pages/ChecklistPage';
 import { EndingsPage } from './pages/EndingsPage';
+import { InstallPage } from './pages/InstallPage';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -28,6 +29,7 @@ export default function App() {
           <Route path="search" element={<SearchPage />} />
           <Route path="checklist" element={<ChecklistPage />} />
           <Route path="endings" element={<EndingsPage />} />
+          <Route path="install" element={<InstallPage />} />
           <Route path="*" element={<p>Page not found. <Link to="/" className="text-neon-pink">Go home</Link></p>} />
         </Route>
       </Routes>

@@ -1,6 +1,7 @@
 import { useState, type FormEvent } from 'react';
 import { Account } from './Account';
 import { Link, NavLink, Outlet, useNavigate, useSearchParams } from 'react-router-dom';
+import { isInstalled } from '../lib/install';
 
 export function Layout() {
   const navigate = useNavigate();
@@ -33,6 +34,11 @@ export function Layout() {
             <NavLink to="/endings" className={nav}>
               Endings
             </NavLink>
+            {!isInstalled() && (
+              <NavLink to="/install" className={nav}>
+                📲 Install
+              </NavLink>
+            )}
           </nav>
           <form onSubmit={submit} className="order-last w-full sm:order-none sm:ml-auto sm:w-72">
             <input
