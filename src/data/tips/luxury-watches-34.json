@@ -6,7 +6,7 @@
   "description": "There are 34 hidden luxury watches in Leonida. Each one you find becomes a permanent accessory and gives you a cash bonus, which depends on where you found it. You need all 34 for the “A Long Road” trophy.\n\nThe in-game brands are parodies: Crowex is Rolex, Novak Laurent is Patek Philippe and B&G is Audemars Piguet. The creator suggests having a fast supercar ready, because the watches are spread far apart.",
   "steps": [
     "Get a fast car before you start. The watches are spread all over the map.",
-    "Work down the checklist and tap ▶ to see where each watch is.",
+    "Work down the checklist. Tap 🗺 Map to see the spot on the in-game map, or ▶ to watch that part of the video.",
     "Pick up each watch. It goes into your wardrobe and you get a cash bonus.",
     "Collect all 34 for the “A Long Road” trophy."
   ],
@@ -19,139 +19,269 @@
   "items": [
     {
       "name": "Novak Laurent Alcazar - Steel & Opaline Salmon (Patek Philippe)",
-      "time": "0:00"
+      "time": "0:00",
+      "images": [
+        "/img/watches/01-a.jpg",
+        "/img/watches/01-b.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Quantum - Black (Audemars Piguet)",
-      "time": "0:53"
+      "time": "0:53",
+      "images": [
+        "/img/watches/02-a.jpg",
+        "/img/watches/02-b.jpg"
+      ]
     },
     {
       "name": "Crowex Octane 'Elite' 'Bobby Ambrose' - Gold (Rolex)",
-      "time": "1:21"
+      "time": "1:21",
+      "images": [
+        "/img/watches/03-a.jpg",
+        "/img/watches/03-b.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Ashore Chronograph - Navy",
-      "time": "2:12"
+      "time": "2:12",
+      "images": [
+        "/img/watches/04-a.jpg",
+        "/img/watches/04-b.jpg"
+      ]
     },
     {
       "name": "Novak Laurent Argonaut - Steel (Patek Philippe)",
-      "time": "3:08"
+      "time": "3:08",
+      "images": [
+        "/img/watches/05-a.jpg",
+        "/img/watches/05-b.jpg"
+      ]
     },
     {
       "name": "Crowex Ambassador - Diamonds & Platinum",
-      "time": "3:52"
+      "time": "3:52",
+      "images": [
+        "/img/watches/06-a.jpg",
+        "/img/watches/06-b.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Ashore 'Croc-O-Dial' - Seafoam (Audemars Piguet)",
-      "time": "4:43"
+      "time": "4:43",
+      "images": [
+        "/img/watches/07-a.jpg",
+        "/img/watches/07-b.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Ashore - Navy (Audemars Piguet)",
-      "time": "5:28"
+      "time": "5:28",
+      "images": [
+        "/img/watches/08-a.jpg",
+        "/img/watches/08-b.jpg"
+      ]
     },
     {
       "name": "Crowex Octane 'Orca' - Platinum (Rolex)",
-      "time": "6:28"
+      "time": "6:28",
+      "images": [
+        "/img/watches/09-a.jpg",
+        "/img/watches/09-b.jpg"
+      ]
     },
     {
       "name": "Crowex Ambassador 'Sprunk' - Platinum",
-      "time": "6:54"
+      "time": "6:54",
+      "images": [
+        "/img/watches/10-a.jpg",
+        "/img/watches/10-b.jpg"
+      ]
     },
     {
       "name": "Novak Laurent Haute Grandeur - Platinum & Lacquered Blue",
-      "time": "7:51"
+      "time": "7:51",
+      "images": [
+        "/img/watches/11-a.jpg",
+        "/img/watches/11-b.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Ashore 'Titanic' - Black Rose",
-      "time": "10:34"
+      "time": "10:34",
+      "images": [
+        "/img/watches/12-a.jpg",
+        "/img/watches/12-b.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Quantum - Navy",
-      "time": "11:03"
+      "time": "11:03",
+      "images": [
+        "/img/watches/13-a.jpg",
+        "/img/watches/13-b.jpg"
+      ]
     },
     {
       "name": "Crowex Octane 'Kaleidoscope' - Sapphires & Gold",
-      "time": "11:36"
+      "time": "11:36",
+      "images": [
+        "/img/watches/14-a.jpg",
+        "/img/watches/14-b.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Ashore Chronograph - Rose",
-      "time": "12:18"
+      "time": "12:18",
+      "images": [
+        "/img/watches/15-a.jpg",
+        "/img/watches/15-b.jpg"
+      ]
     },
     {
       "name": "Crowex Ambassador - Diamonds & Gold",
-      "time": "13:04"
+      "time": "13:04",
+      "images": [
+        "/img/watches/16-a.jpg",
+        "/img/watches/16-b.jpg"
+      ]
     },
     {
       "name": "Crowex Submerge 'Ratface' - Steel & Black",
-      "time": "13:46"
+      "time": "13:46",
+      "images": [
+        "/img/watches/17-a.jpg",
+        "/img/watches/17-b.jpg"
+      ]
     },
     {
       "name": "Novak Laurent Haute Grandeur - Platinum & Lacquered Green",
-      "time": "14:53"
+      "time": "14:53",
+      "images": [
+        "/img/watches/18-a.jpg",
+        "/img/watches/18-b.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Ashore Chronograph 'Charlie' - Ocean Fog",
-      "time": "15:47"
+      "time": "15:47",
+      "images": [
+        "/img/watches/19-a.jpg"
+      ]
     },
     {
       "name": "Crowex Ambassador - Rose Gold",
-      "time": "16:20"
+      "time": "16:20",
+      "images": [
+        "/img/watches/20-a.jpg"
+      ]
     },
     {
       "name": "Crowex Ambassador 'Breakfast' - Platinum",
-      "time": "17:13"
+      "time": "17:13",
+      "images": [
+        "/img/watches/21-a.jpg",
+        "/img/watches/21-b.jpg"
+      ]
     },
     {
       "name": "Novak Laurent Argonaut - Rose Gold",
-      "time": "19:23"
+      "time": "19:23",
+      "images": [
+        "/img/watches/22-a.jpg"
+      ]
     },
     {
       "name": "Crowex Ambassador - Gold",
-      "time": "20:05"
+      "time": "20:05",
+      "images": [
+        "/img/watches/23-a.jpg",
+        "/img/watches/23-b.jpg"
+      ]
     },
     {
       "name": "Novak Laurent Haute Grandeur - Yellow Gold & Opaline White",
-      "time": "21:04"
+      "time": "21:04",
+      "images": [
+        "/img/watches/24-a.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Ashore 'Crystal Meth' - Crystal Seas",
-      "time": "21:53"
+      "time": "21:53",
+      "images": [
+        "/img/watches/25-a.jpg",
+        "/img/watches/25-b.jpg"
+      ]
     },
     {
       "name": "Crowex Submerge - Yellow Gold & Green",
-      "time": "22:49"
+      "time": "22:49",
+      "images": [
+        "/img/watches/26-a.jpg",
+        "/img/watches/26-b.jpg"
+      ]
     },
     {
       "name": "Crowex Octane 'Midas' - Diamonds & Gold",
-      "time": "24:28"
+      "time": "24:28",
+      "images": [
+        "/img/watches/27-a.jpg",
+        "/img/watches/27-b.jpg"
+      ]
     },
     {
       "name": "Crowex Octane 'Plutus' - Platinum",
-      "time": "25:31"
+      "time": "25:31",
+      "images": [
+        "/img/watches/28-a.jpg"
+      ]
     },
     {
       "name": "Ark Royal Ashore Commodore - Battleship",
-      "time": "26:33"
+      "time": "26:33",
+      "images": [
+        "/img/watches/29-a.jpg",
+        "/img/watches/29-b.jpg"
+      ]
     },
     {
       "name": "Novak Laurent Argonaut - Bijoux Fantaisie",
-      "time": "27:19"
+      "time": "27:19",
+      "images": [
+        "/img/watches/30-a.jpg",
+        "/img/watches/30-b.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Ashore - Rose",
-      "time": "27:44"
+      "time": "27:44",
+      "images": [
+        "/img/watches/31-a.jpg"
+      ]
     },
     {
       "name": "Novak Laurent Argonaut - Haute Fantaisie",
-      "time": "28:11"
+      "time": "28:11",
+      "images": [
+        "/img/watches/32-a.jpg",
+        "/img/watches/32-b.jpg"
+      ]
     },
     {
       "name": "B&G Ark Royal Quantum - Red",
-      "time": "28:55"
+      "time": "28:55",
+      "images": [
+        "/img/watches/33-a.jpg"
+      ],
+      "note": "Random spawn: it appears in a VR gamer’s house in Key Lento, and that house doesn’t always spawn. Keep checking back if it isn’t there."
     },
     {
       "name": "Novak Laurent Haute Grandeur - Platinum & Lacquered Red",
-      "time": "29:41"
+      "time": "29:41",
+      "images": [
+        "/img/watches/34-a.jpg",
+        "/img/watches/34-b.jpg"
+      ]
     }
   ],
   "sources": [

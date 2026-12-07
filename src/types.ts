@@ -37,6 +37,8 @@ export interface ChecklistItem {
   note?: string;
   /** Links this row to another tip, e.g. a mission's walkthrough */
   tipId?: string;
+  /** Pictures for this row (map spot, item), paths under public/, e.g. "/img/watches/01-a.jpg" */
+  images?: string[];
 }
 
 export interface Tip {

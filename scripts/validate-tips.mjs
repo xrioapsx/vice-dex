@@ -66,6 +66,7 @@ for (const f of fs.readdirSync(tipsDir).filter((f) => f.endsWith('.json')).sort(
     if (it.time && !TIME.test(it.time)) err(`item ${i} bad time "${it.time}"`);
     if (it.time && !t.video) err(`item ${i} has a time but the tip has no video`);
     if (it.tipId) links.push([f, it.tipId]);
+    for (const img of it.images || []) if (!fs.existsSync(path.join(root, 'public', img))) err(`item ${i} image missing: ${img}`);
   });
   for (const r of t.related || []) links.push([f, r]);
   counts[t.category] = (counts[t.category] || 0) + 1;

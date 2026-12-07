@@ -13,10 +13,21 @@ export function TipPage() {
   const tip = tipById(id);
   const { isDone, toggle } = useProgress();
   const [start, setStart] = useState<{ s: number; play: boolean }>({ s: toSeconds(tip?.video?.start), play: false });
+  const [openPics, setOpenPics] = useState<Set<number>>(new Set());
 
   if (!tip) return <p>Tip not found. <Link to="/" className="text-neon-pink">Go home</Link></p>;
   const cat = categoryById(tip.category);
   const p = tipProgress(tip, isDone);
+
+  const togglePics = (i: number) =>
+    setOpenPics((prev) => {
+      const next = new Set(prev);
+      if (next.has(i)) next.delete(i);
+      else next.add(i);
+      return next;
+    });
+  // Pictures are frames from the tip's own video, so credit that video's creator.
+  const picCredit = tip.sources.find((s) => tip.video && s.url.includes(tip.video.id))?.creator;
 
   const jump = (t?: string) => {
     if (!t) return;
@@ -131,7 +142,8 @@ export function TipPage() {
                       const k = itemKey(tip.id, i);
                       const done = isDone(k);
                       return (
-                        <li key={k} className="flex items-center gap-3 px-3 py-2.5">
+                        <li key={k} className="px-3 py-2.5">
+                          <div className="flex items-center gap-3">
                           <Check checked={done} onChange={() => toggle(k)} label={`Mark ${item.name} as found`} />
                           <div className={`min-w-0 flex-1 text-sm ${done ? 'text-zinc-500 line-through' : 'text-zinc-200'}`}>
                             {item.name}
@@ -142,10 +154,32 @@ export function TipPage() {
                               Guide →
                             </Link>
                           )}
+                          {item.images?.length ? (
+                            <button
+                              onClick={() => togglePics(i)}
+                              aria-expanded={openPics.has(i)}
+                              className={`shrink-0 rounded-md px-2 py-1 text-xs hover:bg-neon-yellow/15 ${openPics.has(i) ? 'bg-neon-yellow/15 text-neon-yellow' : 'bg-white/5 text-neon-yellow'}`}
+                            >
+                              🗺 Map
+                            </button>
+                          ) : null}
                           {item.time && tip.video && (
                             <button onClick={() => jump(item.time)} className="shrink-0 rounded-md bg-white/5 px-2 py-1 text-xs tabular-nums text-neon-cyan hover:bg-neon-cyan/15">
                               ▶ {item.time}
                             </button>
+                          )}
+                          </div>
+                          {openPics.has(i) && item.images && (
+                            <div className="mt-2 space-y-1 pl-10">
+                              <div className="grid gap-2 sm:grid-cols-2">
+                                {item.images.map((src) => (
+                                  <a key={src} href={src} target="_blank" rel="noreferrer">
+                                    <img src={src} alt={`Map for ${item.name}`} loading="lazy" className="aspect-video w-full rounded-lg border border-white/10 object-cover" />
+                                  </a>
+                                ))}
+                              </div>
+                              {picCredit && <p className="text-[11px] text-zinc-500">Frames from {picCredit}’s video. Tap a picture to open it full size.</p>}
+                            </div>
                           )}
                         </li>
                       );
