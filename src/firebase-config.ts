@@ -10,4 +10,6 @@ export const firebaseConfig = {
   storageBucket: 'vice-dex.firebasestorage.app',
   messagingSenderId: '426700771556',
   appId: '1:426700771556:web:06776238d81a9150fcdcf1',
+  // Google Analytics (visitor counts). Empty = no tracking.
+  measurementId: 'G-ZMMBRDBW2S',
 };

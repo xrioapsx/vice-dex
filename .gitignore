@@ -7,3 +7,6 @@ research/web/
 *.tsbuildinfo
 .firebase/
 firebase-debug.log
+
+# Firebase user exports (private)
+users.json

@@ -47,6 +47,13 @@ const app = syncEnabled ? initializeApp(firebaseConfig) : null;
 const auth = app ? getAuth(app) : null;
 const db = app ? getFirestore(app) : null;
 
+// Visitor statistics (Firebase Console → Analytics). Live site only; page changes are counted automatically.
+if (app && firebaseConfig.measurementId && import.meta.env.PROD) {
+  import('firebase/analytics').then(async ({ getAnalytics, isSupported }) => {
+    if (await isSupported()) getAnalytics(app);
+  });
+}
+
 export async function signIn() {
   if (!auth) return;
   const provider = new GoogleAuthProvider();
