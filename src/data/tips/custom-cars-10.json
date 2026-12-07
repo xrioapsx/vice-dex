@@ -1,0 +1,129 @@
+{
+  "id": "custom-cars-10",
+  "title": "10 Custom Car Locations (Checklist)",
+  "category": "vehicles",
+  "summary": "Ten one-off custom cars with unique paint and parts, from a flame-painted Hermes to a supercharged Ruiner, with map pictures.",
+  "description": "CROWNED shows where to find ten custom versions of normal cars. Each one has its own paint, livery or engine parts that you can't buy in a shop. Most are hidden in garages, barns or shipping containers.\n\nSome cars don't appear the first time you get there. If the spot is empty, save, reload and come back. It can take a few tries. DWNPLY’s Schutzen belongs to a story character, so it only shows up in free roam after you've done certain missions.",
+  "steps": [
+    "Pick a car and tap 📷 Pics to see the map spot and the car.",
+    "Tap ▶ if you want to watch that part of the video.",
+    "If the car isn't there, save, reload the game and check again.",
+    "Register the ones you want to keep so they don't get lost."
+  ],
+  "detail": "video",
+  "video": {
+    "id": "RmuvXUffzPM"
+  },
+  "items": [
+    {
+      "name": "Albany Cuban Hermes",
+      "time": "0:00",
+      "images": [
+        "/img/cars/c01-car.jpg",
+        "/img/cars/c01-map.jpg"
+      ],
+      "note": "’50 Hermes with flame decals, inside a shipping container on Draper Island"
+    },
+    {
+      "name": "Bravado Revenant Gauntlet",
+      "time": "0:57",
+      "images": [
+        "/img/cars/c02-car.jpg",
+        "/img/cars/c02-map.jpg"
+      ],
+      "note": "’69 Gauntlet half-restored in a barn west of Ambrosia, with a supercharger"
+    },
+    {
+      "name": "Maibatsu Blue Drake Penumbra",
+      "time": "2:01",
+      "images": [
+        "/img/cars/c03-car.jpg",
+        "/img/cars/c03-map.jpg"
+      ],
+      "note": "Track-ready Penumbra at the Ambrosia raceway garages"
+    },
+    {
+      "name": "Progen Seaspray Emerus",
+      "time": "2:48",
+      "images": [
+        "/img/cars/c04-car.jpg",
+        "/img/cars/c04-map.jpg"
+      ],
+      "note": "Race-livery Emerus in a garage in Capri"
+    },
+    {
+      "name": "Annis Chameleon Elegy",
+      "time": "4:02",
+      "images": [
+        "/img/cars/c05-car.jpg",
+        "/img/cars/c05-map.jpg"
+      ],
+      "note": "Colour-shifting ’90 Elegy parked behind condos in Ocean Beach"
+    },
+    {
+      "name": "Maibatsu Penumbra FF",
+      "time": "4:58",
+      "images": [
+        "/img/cars/c06-car.jpg",
+        "/img/cars/c06-map.jpg"
+      ],
+      "note": "Lime-green Penumbra in a garage on the Vice Beach islands"
+    },
+    {
+      "name": "Benefactor DWNPLY’s Schutzen",
+      "time": "6:04",
+      "images": [
+        "/img/cars/c07-car.jpg",
+        "/img/cars/c07-map.jpg"
+      ],
+      "note": "Pink convertible outside the Pay ’n’ Spray in Stockyard. Only shows up in free roam after certain story missions"
+    },
+    {
+      "name": "Annis Pixel Elegy",
+      "time": "6:51",
+      "images": [
+        "/img/cars/c08-car.jpg",
+        "/img/cars/c08-map.jpg"
+      ],
+      "note": "Custom ’90 Elegy in a shipping container on the south side of Capri"
+    },
+    {
+      "name": "Classique Apocalypse Stallion",
+      "time": "8:15",
+      "images": [
+        "/img/cars/c09-car.jpg",
+        "/img/cars/c09-map.jpg"
+      ],
+      "note": "Demolition-derby ’68 Stallion in a garage near Mount Kalaga, Lummox County"
+    },
+    {
+      "name": "Imponte Turbo Ruiner",
+      "time": "9:27",
+      "images": [
+        "/img/cars/c10-car.jpg",
+        "/img/cars/c10-map.jpg"
+      ],
+      "note": "’82 Ruiner with a big supercharger, in a yard in Key Lento"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "CROWNED",
+      "title": "GTA 6 - 10 Custom Car Locations",
+      "url": "https://www.youtube.com/watch?v=RmuvXUffzPM",
+      "platform": "youtube",
+      "published": "2026-11-25"
+    }
+  ],
+  "tags": [
+    "custom cars",
+    "rare cars",
+    "hidden cars",
+    "elegy",
+    "penumbra",
+    "gauntlet",
+    "ruiner",
+    "stallion"
+  ],
+  "dateAdded": "2026-12-07"
+}

@@ -160,7 +160,7 @@ export function TipPage() {
                               aria-expanded={openPics.has(i)}
                               className={`shrink-0 rounded-md px-2 py-1 text-xs hover:bg-neon-yellow/15 ${openPics.has(i) ? 'bg-neon-yellow/15 text-neon-yellow' : 'bg-white/5 text-neon-yellow'}`}
                             >
-                              🗺 Map
+                              {item.images.some((src) => src.includes('-car')) ? '📷 Pics' : '🗺 Map'}
                             </button>
                           ) : null}
                           {item.time && tip.video && (
@@ -174,7 +174,7 @@ export function TipPage() {
                               <div className="grid gap-2 sm:grid-cols-2">
                                 {item.images.map((src) => (
                                   <a key={src} href={src} target="_blank" rel="noreferrer">
-                                    <img src={src} alt={`Map for ${item.name}`} loading="lazy" className="aspect-video w-full rounded-lg border border-white/10 object-cover" />
+                                    <img src={src} alt={`${item.name}: ${src.includes('-car') ? 'the car' : 'map'}`} loading="lazy" className="aspect-video w-full rounded-lg border border-white/10 object-cover" />
                                   </a>
                                 ))}
                               </div>
