@@ -62,6 +62,20 @@ export const PIN_TYPE: Record<string, PinType & { group: PinGroup }> = Object.fr
   PIN_GROUPS.flatMap((g) => g.types.map((ty) => [ty.id, { ...ty, group: g }])),
 );
 
+/**
+ * Pin types that count on the Checklist (things you collect or complete). Shops, ATMs, bus stops and
+ * other plain places stay map-only. Left out to avoid double counting: unique weapons (they may be the
+ * same guns as the legendary weapons list under other names) and standout vehicles (the Checklist
+ * already has the 25 vehicle sets).
+ */
+export const CHECKLIST_GROUPS = ['collectibles', 'places', 'cards', 'racing'];
+export const CHECKLIST_EXTRA = ['safe'];
+export const NOT_ON_CHECKLIST = ['weapon-pickup'];
+export const countsOnChecklist = (type: string) => {
+  const g = PIN_TYPE[type]?.group.id;
+  return !NOT_ON_CHECKLIST.includes(type) && (CHECKLIST_EXTRA.includes(type) || (!!g && CHECKLIST_GROUPS.includes(g)));
+};
+
 /** Checklist guide each linked pin type opens */
 export const PIN_TIP: Record<string, string> = {
   'randy-vehicle': 'mission-randys-wish-list-car-locations',

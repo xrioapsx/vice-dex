@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent as RPointerEvent } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
+import { tipById } from '../data/tips';
 import RAW from '../data/map.json';
-import { FACT_LABEL, PIN_GROUPS, PIN_TIP, PIN_TYPE, factText } from '../data/mapCategories';
+import { FACT_LABEL, PIN_GROUPS, PIN_TIP, PIN_TYPE, countsOnChecklist, factText } from '../data/mapCategories';
 import { useProgress } from '../lib/progress';
 
 // Pin data is built by scripts/build-map-data.mjs: x/y are pixels on the map picture, k is the tick key
@@ -38,7 +39,12 @@ function save(key: string, v: unknown) {
 
 export function MapPage() {
   const { isDone, toggle } = useProgress();
-  const [on, setOn] = useState<string[]>(() => saved('vicedex-map-filters-v2', ['luxury-watch', 'meteorite', 'landmark', 'curiosity', 'sculpture', 'mural']));
+  // "/map?show=meteorite" (from the Checklist) opens the map with just that pin type.
+  const [params] = useSearchParams();
+  const show = params.get('show');
+  const [on, setOn] = useState<string[]>(() =>
+    show && PIN_TYPE[show] ? [show] : saved('vicedex-map-filters-v2', ['luxury-watch', 'meteorite', 'landmark', 'curiosity', 'sculpture', 'mural']),
+  );
   const [style, setStyle] = useState<StyleId>(() => saved<StyleId>('vicedex-map-style', 'neon'));
   const [q, setQ] = useState('');
   const [hideFound, setHideFound] = useState(false);
@@ -217,6 +223,13 @@ function PinCard({ pin, done, onToggle, onClose }: { pin: Pin; done: boolean; on
           </Link>
         )}
       </div>
+      <p className="mt-2 text-xs text-zinc-500">
+        {pin.t
+          ? `✓ Same tick as “${tipById(pin.t)?.title ?? 'its list'}” on your Checklist.`
+          : countsOnChecklist(pin.c)
+            ? '✓ Counts on your Checklist under Map spots.'
+            : 'Just a place: ticking it marks it on the map only.'}
+      </p>
     </div>
   );
 }

@@ -1,7 +1,9 @@
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { PIN_GROUPS, countsOnChecklist } from '../data/mapCategories';
 import { CATEGORIES } from '../data/categories';
 import { TIPS } from '../data/tips';
-import { keysProgress, resetAll, tipProgress, useProgress } from '../lib/progress';
+import { keysProgress, resetAll, tipKeys, tipProgress, useProgress } from '../lib/progress';
 import { Check, ProgressBar } from '../components/ui';
 import { groupByChapter } from '../lib/group';
 import { syncEnabled } from '../lib/sync';
@@ -19,7 +21,12 @@ export function ChecklistPage() {
   const { isDone, toggle } = useProgress();
   // Roundup tips repeat things that have their own tips, so they are left out; shared rows count once.
   const LIST = TIPS.filter((t) => t.checklist !== false);
-  const { done, total } = keysProgress(LIST, isDone);
+  const pins = useMapPins();
+  // Overall counts every tick key once: tip rows plus map spots (a spot that matches a row shares its key).
+  const allKeys = new Set([...LIST.flatMap(tipKeys), ...(pins ?? []).map((p) => p.k)]);
+  let done = 0;
+  allKeys.forEach((k) => isDone(k) && done++);
+  const total = allKeys.size;
 
   return (
     <div className="space-y-8">
@@ -65,6 +72,16 @@ export function ChecklistPage() {
             </button>
           );
         })}
+        {pins && (
+          <button
+            onClick={() => jumpTo('sec-map')}
+            className="flex items-center gap-1.5 rounded-full border border-white/10 bg-night-900/70 px-3 py-1.5 text-sm hover:border-neon-pink/60 hover:text-white"
+          >
+            <span>🗺️</span>
+            <span className="font-medium">Map spots</span>
+            <MapCount pins={sectionPins(pins)} isDone={isDone} />
+          </button>
+        )}
       </nav>
 
       {CATEGORIES.map((c) => {
@@ -99,7 +116,85 @@ export function ChecklistPage() {
           </section>
         );
       })}
+      {pins && <MapSection pins={pins} isDone={isDone} />}
     </div>
+  );
+}
+
+interface MapPin { c: string; k: string; t?: string }
+
+/** Map pins that count on the Checklist, loaded only when this page opens (the file is large). */
+function useMapPins() {
+  const [pins, setPins] = useState<MapPin[] | null>(null);
+  useEffect(() => {
+    let live = true;
+    import('../data/map.json').then((m) => live && setPins((m.default as MapPin[]).filter((p) => countsOnChecklist(p.c))));
+    return () => {
+      live = false;
+    };
+  }, []);
+  return pins;
+}
+
+/** Pins of the types the Map spots section lists (types already fully covered by a list above are left out) */
+const sectionPins = (pins: MapPin[]) => {
+  const full = new Set(PIN_GROUPS.flatMap((g) => g.types.map((t) => t.id)).filter((id) => {
+    const ps = pins.filter((p) => p.c === id);
+    return ps.length > 0 && ps.every((p) => p.t);
+  }));
+  return pins.filter((p) => !full.has(p.c));
+};
+
+function MapCount({ pins, isDone }: { pins: MapPin[]; isDone: (k: string) => boolean }) {
+  const d = pins.filter((p) => isDone(p.k)).length;
+  return <span className={`tabular-nums text-xs ${d === pins.length ? 'text-emerald-300' : 'text-zinc-500'}`}>{d}/{pins.length}</span>;
+}
+
+/** One row per map pin type. Types whose every pin is already a checklist row above are not repeated here. */
+function MapSection({ pins, isDone }: { pins: MapPin[]; isDone: (k: string) => boolean }) {
+  return (
+    <section id="sec-map">
+      <h2 className="mb-1 flex items-center justify-between font-display text-2xl tracking-wide">
+        <span>🗺️ Map spots</span>
+        <button onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} className="font-sans text-xs font-normal tracking-normal text-zinc-500 hover:text-white">
+          ↑ Top
+        </button>
+      </h2>
+      <p className="mb-3 text-sm text-zinc-400">Tick these off on the map. Spots that are already in a list above share the same tick.</p>
+      <div className="space-y-4">
+        {PIN_GROUPS.map((g) => {
+          const rows = g.types
+            .map((ty) => ({ ty, ps: pins.filter((p) => p.c === ty.id) }))
+            .filter(({ ps }) => ps.length && !ps.every((p) => p.t));
+          if (!rows.length) return null;
+          return (
+            <div key={g.id}>
+              <h3 className="mb-1 mt-2 text-sm font-semibold uppercase tracking-wider" style={{ color: g.color }}>
+                {g.label}
+              </h3>
+              <ul className="divide-y divide-white/5 rounded-2xl border border-white/10 bg-night-900/60">
+                {rows.map(({ ty, ps }) => {
+                  const d = ps.filter((p) => isDone(p.k)).length;
+                  return (
+                    <li key={ty.id} className="flex items-center gap-3 px-3 py-3">
+                      <span className="grid h-6 w-6 shrink-0 place-items-center">{ty.icon}</span>
+                      <Link to={`/map?show=${encodeURIComponent(ty.id)}`} className="min-w-0 flex-1 text-sm hover:text-neon-pink">
+                        {ty.label}
+                        {ps.some((p) => p.t) && <span className="ml-2 text-xs text-zinc-500">some also in a list above</span>}
+                      </Link>
+                      <div className="flex w-32 shrink-0 items-center gap-2 text-xs tabular-nums text-zinc-400">
+                        <ProgressBar done={d} total={ps.length} />
+                        {d}/{ps.length}
+                      </div>
+                    </li>
+                  );
+                })}
+              </ul>
+            </div>
+          );
+        })}
+      </div>
+    </section>
   );
 }
 

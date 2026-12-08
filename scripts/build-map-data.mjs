@@ -24,7 +24,7 @@ const LISTS = {
   'collectible-card': ['liberty-city-wrath-cards-24', 'jack-of-hearts-dancers-cards-36', 'hamlet-collectible-cards-15'],
 };
 const words = (s) =>
-  s.toLowerCase().replace(/[’']/g, '').replace(/centre/g, 'center').replace(/statue/g, 'status').replace(/^b&g /, '')
+  s.toLowerCase().replace(/[’']s\b/g, '').replace(/[’']/g, '').replace(/centre/g, 'center').replace(/\bdracy\b/g, 'dravy').replace(/statue/g, 'status').replace(/^b&g /, '')
     .split(/[^a-z0-9$]+/).filter(Boolean);
 const rowsFor = {};
 for (const ids of Object.values(LISTS)) for (const id of ids) {
@@ -38,7 +38,7 @@ for (const ids of Object.values(LISTS)) for (const id of ids) {
     return { id, key, w: words(name), used: false };
   });
 }
-function link(cat, name, set) {
+function link(cat, name, set, gx, gz) {
   const pw = words(name + (set ? '' : ''));
   for (const id of LISTS[cat] ?? []) {
     if (cat === 'collectible-card' && id !== 'hamlet-collectible-cards-15') {
@@ -50,11 +50,17 @@ function link(cat, name, set) {
     for (const r of rowsFor[id]) {
       if (r.used) continue;
       if (id === 'hamlet-collectible-cards-15') {
+        // Every card on this list is found in Hamlet (about 2,800, -9,900 in game units)
+        if (Math.hypot(gx - 2800, gz + 9900) > 2500) continue;
         const row = tip(id).items[rowsFor[id].indexOf(r)].name.toLowerCase();
-        if (!row.startsWith(set.toLowerCase())) continue;
+        // Same set? Compare the first two words of the set name ("The" ignored), e.g. "Right Wing"
+        const sw = words(set).filter((x) => x !== 'the').slice(0, 2);
+        const rw = words(row).filter((x) => x !== 'the');
+        if (!sw.every((x, k) => rw[k] === x)) continue;
       }
       const [a, b] = r.w.length <= pw.length ? [r.w, pw] : [pw, r.w];
-      if (!a.every((x) => b.includes(x)) || a.length < Math.min(2, b.length)) continue;
+      // One-word names (e.g. "Nicole") only match inside an already-checked card set
+      if (!a.every((x) => b.includes(x)) || (a.length < Math.min(2, b.length) && cat !== 'collectible-card')) continue;
       if (b.length - a.length < extra) { best = r; extra = b.length - a.length; }
     }
     if (best) { best.used = true; return best; }
@@ -77,11 +83,13 @@ for (const [ci, rawName, x, z, pi, facts = {}] of out) {
   for (const k of FACTS) if (facts[k] != null && k !== 'set') f[k] = facts[k];
   if (typeof f.codes === 'string') try { f.codes = JSON.parse(f.codes).join(' / '); } catch { /* keep as text */ }
   if (Object.keys(f).length) m.f = f;
-  const row = name && link(cats[ci], name, facts.set || '');
+  const row = name && link(cats[ci], name, facts.set || '', x, z);
   if (row) { m.k = row.key; m.t = row.id; linked++; }
   else {
-    let k = `map:${c}:${slug(name) || 'spot'}`;
-    for (let n = 2; keys.has(k); n++) k = `map:${c}:${slug(name) || 'spot'}-${n}`;
+    // Keyed by name and game position, so a tick stays on its spot even when pins are added later
+    const base = `map:${c}:${slug(name) || 'spot'}@${x},${z}`;
+    let k = base;
+    for (let n = 2; keys.has(k); n++) k = `${base}-${n}`;
     m.k = k;
   }
   keys.add(m.k);
