@@ -4,7 +4,7 @@ import { TIPS, tipById } from '../data/tips';
 import { categoryById } from '../data/categories';
 import { TipBadges } from '../components/TipCard';
 import { Check, ProgressBar } from '../components/ui';
-import { itemKey, setMany, tipProgress, useProgress } from '../lib/progress';
+import { rowKey, setMany, tipProgress, useProgress } from '../lib/progress';
 import { toSeconds } from '../lib/time';
 import type { ChecklistItem } from '../types';
 
@@ -124,10 +124,10 @@ export function TipPage() {
                 Checklist <span className="text-zinc-500">{p.done}/{p.total}</span>
               </h2>
               <div className="flex gap-2 text-xs">
-                <button className="rounded-lg border border-white/10 px-2 py-1 hover:border-neon-pink/50" onClick={() => setMany(tip.items!.map((_, i) => itemKey(tip.id, i)), true)}>
+                <button className="rounded-lg border border-white/10 px-2 py-1 hover:border-neon-pink/50" onClick={() => setMany(tip.items!.map((_, i) => rowKey(tip, i)), true)}>
                   Tick all
                 </button>
-                <button className="rounded-lg border border-white/10 px-2 py-1 hover:border-neon-pink/50" onClick={() => setMany(tip.items!.map((_, i) => itemKey(tip.id, i)), false)}>
+                <button className="rounded-lg border border-white/10 px-2 py-1 hover:border-neon-pink/50" onClick={() => setMany(tip.items!.map((_, i) => rowKey(tip, i)), false)}>
                   Clear
                 </button>
               </div>
@@ -139,7 +139,7 @@ export function TipPage() {
                   {g.name && <h3 className="mb-1 mt-2 text-sm font-semibold uppercase tracking-wider text-zinc-400">{g.name}</h3>}
                   <ul className="divide-y divide-white/5 rounded-2xl border border-white/10 bg-night-900/60">
                     {g.rows.map(({ item, i }) => {
-                      const k = itemKey(tip.id, i);
+                      const k = rowKey(tip, i);
                       const done = isDone(k);
                       return (
                         <li key={k} className="px-3 py-2.5">
@@ -149,8 +149,8 @@ export function TipPage() {
                             {item.name}
                             {item.note && <div className="text-xs text-zinc-500 no-underline">{item.note}</div>}
                           </div>
-                          {item.tipId && tipById(item.tipId) && (
-                            <Link to={`/tip/${item.tipId}`} className="shrink-0 rounded-md bg-white/5 px-2 py-1 text-xs text-neon-pink hover:bg-neon-pink/15">
+                          {item.tipId && tipById(item.tipId.split('#')[0]) && (
+                            <Link to={`/tip/${item.tipId.split('#')[0]}`} className="shrink-0 rounded-md bg-white/5 px-2 py-1 text-xs text-neon-pink hover:bg-neon-pink/15">
                               Guide →
                             </Link>
                           )}

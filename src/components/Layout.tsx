@@ -14,7 +14,7 @@ export function Layout() {
   };
 
   const nav = ({ isActive }: { isActive: boolean }) =>
-    `rounded-lg px-3 py-1.5 text-sm font-medium transition ${isActive ? 'bg-white/10 text-white' : 'text-zinc-400 hover:text-white'}`;
+    `whitespace-nowrap rounded-lg px-2 py-1.5 text-sm font-medium transition sm:px-3 ${isActive ? 'bg-white/10 text-white' : 'text-zinc-400 hover:text-white'}`;
 
   return (
     <div className="min-h-screen">
@@ -30,6 +30,9 @@ export function Layout() {
             </NavLink>
             <NavLink to="/checklist" className={nav}>
               Checklist
+            </NavLink>
+            <NavLink to="/map" className={nav}>
+              Map
             </NavLink>
             <NavLink to="/endings" className={nav}>
               Endings

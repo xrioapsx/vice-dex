@@ -98,5 +98,6 @@
     "mission-check-out-mckittrick-farm",
     "mission-collect-chemicals-for-kyle",
     "mission-buddy-check-on-kyle"
-  ]
+  ],
+  "checklist": false
 }

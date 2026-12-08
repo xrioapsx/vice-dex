@@ -98,5 +98,6 @@
     "mission-search-for-the-skunk-ape",
     "mission-search-for-tree-effigies-locations",
     "mission-help-kirk-find-mr-mangrove"
-  ]
+  ],
+  "checklist": false
 }

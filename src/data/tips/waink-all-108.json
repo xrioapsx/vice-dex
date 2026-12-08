@@ -54,12 +54,14 @@
     {
       "name": "Fatal Incursion Plaque",
       "time": "3:12",
-      "note": "Landmark"
+      "note": "Landmark",
+      "tipId": "waink-sculptures-23#0"
     },
     {
       "name": "The Wonder Whale",
       "time": "3:30",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#1"
     },
     {
       "name": "Plunge Masters Deep Sea Chalet",
@@ -79,12 +81,14 @@
     {
       "name": "Triangler Sculpture",
       "time": "4:50",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#3"
     },
     {
       "name": "Grassrivers Visitor Centre Statue",
       "time": "5:08",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#2"
     },
     {
       "name": "Vibrant Pond",
@@ -149,7 +153,8 @@
     {
       "name": "Monument Of Leonida",
       "time": "9:09",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#20"
     },
     {
       "name": "Howe Dairy Farm's Big Udder",
@@ -164,7 +169,8 @@
     {
       "name": "Thrillbilly Mascot",
       "time": "10:08",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#19"
     },
     {
       "name": "Old Goliath",
@@ -209,12 +215,14 @@
     {
       "name": "Buckskin Swamp Totem",
       "time": "13:36",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#22"
     },
     {
       "name": "The Grand Turkey Of Capri",
       "time": "14:00",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#21"
     },
     {
       "name": "Halloween House",
@@ -234,7 +242,8 @@
     {
       "name": "Colossus",
       "time": "15:37",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#4"
     },
     {
       "name": "Courtland Park Stadium",
@@ -259,7 +268,8 @@
     {
       "name": "Large Lure",
       "time": "18:03",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#13"
     },
     {
       "name": "No Flusher Tag 1",
@@ -319,7 +329,8 @@
     {
       "name": "Vice Museum Of Art Sculpture",
       "time": "21:57",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#12"
     },
     {
       "name": "No Flusher Tag 11",
@@ -329,7 +340,8 @@
     {
       "name": "Princess Robot Bubblegum Statue",
       "time": "22:37",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#11"
     },
     {
       "name": "No Flusher Tag 12",
@@ -354,22 +366,26 @@
     {
       "name": "Neptune Rises",
       "time": "24:26",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#10"
     },
     {
       "name": "Blanco Memorial",
       "time": "24:47",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#14"
     },
     {
       "name": "Pixel Fountain",
       "time": "25:12",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#5"
     },
     {
       "name": "Leonida Snow",
       "time": "25:32",
-      "note": "Landmark"
+      "note": "Landmark",
+      "tipId": "waink-sculptures-23#6"
     },
     {
       "name": "Downtown Periscope",
@@ -394,17 +410,20 @@
     {
       "name": "Flam Gummies",
       "time": "27:14",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#7"
     },
     {
       "name": "Catalan Blvd Garden",
       "time": "27:32",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#8"
     },
     {
       "name": "Gimme All Your Oil",
       "time": "27:50",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#9"
     },
     {
       "name": "Fleeca Field",
@@ -439,7 +458,8 @@
     {
       "name": "Mother Rushwood",
       "time": "30:13",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#15"
     },
     {
       "name": "Intriguing Substance",
@@ -454,7 +474,8 @@
     {
       "name": "Junkyard T-Rex",
       "time": "31:20",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#16"
     },
     {
       "name": "Outlaw’s Cabin",
@@ -484,7 +505,8 @@
     {
       "name": "Chariot To Valhalla",
       "time": "33:30",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#17"
     },
     {
       "name": "Peewee Billboard 4",
@@ -524,7 +546,8 @@
     {
       "name": "Monument Of Leonidan Supremacy",
       "time": "36:21",
-      "note": "Sculpture"
+      "note": "Sculpture",
+      "tipId": "waink-sculptures-23#18"
     },
     {
       "name": "Farmer Scrumpy’s Apple Orchard",

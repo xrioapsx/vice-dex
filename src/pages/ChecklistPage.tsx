@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { CATEGORIES } from '../data/categories';
 import { TIPS } from '../data/tips';
-import { resetAll, tipProgress, useProgress } from '../lib/progress';
+import { keysProgress, resetAll, tipProgress, useProgress } from '../lib/progress';
 import { Check, ProgressBar } from '../components/ui';
 import { groupByChapter } from '../lib/group';
 import { syncEnabled } from '../lib/sync';
@@ -17,9 +17,9 @@ function jumpTo(id: string) {
 
 export function ChecklistPage() {
   const { isDone, toggle } = useProgress();
-  const all = TIPS.map((t) => tipProgress(t, isDone));
-  const done = all.reduce((a, p) => a + p.done, 0);
-  const total = all.reduce((a, p) => a + p.total, 0);
+  // Roundup tips repeat things that have their own tips, so they are left out; shared rows count once.
+  const LIST = TIPS.filter((t) => t.checklist !== false);
+  const { done, total } = keysProgress(LIST, isDone);
 
   return (
     <div className="space-y-8">
@@ -48,10 +48,9 @@ export function ChecklistPage() {
 
       <nav aria-label="Jump to section" className="flex flex-wrap gap-2">
         {CATEGORIES.map((c) => {
-          const cp = TIPS.filter((t) => t.category === c.id).map((t) => tipProgress(t, isDone));
-          if (!cp.length) return null;
-          const cd = cp.reduce((a, p) => a + p.done, 0);
-          const ct = cp.reduce((a, p) => a + p.total, 0);
+          const ctips = LIST.filter((t) => t.category === c.id);
+          if (!ctips.length) return null;
+          const { done: cd, total: ct } = keysProgress(ctips, isDone);
           return (
             <button
               key={c.id}
@@ -69,7 +68,7 @@ export function ChecklistPage() {
       </nav>
 
       {CATEGORIES.map((c) => {
-        const tips = TIPS.filter((t) => t.category === c.id);
+        const tips = LIST.filter((t) => t.category === c.id);
         if (!tips.length) return null;
         return (
           <section key={c.id} id={`sec-${c.id}`}>
@@ -83,9 +82,7 @@ export function ChecklistPage() {
             </h2>
             <div className="space-y-4">
               {groupByChapter(tips, c.id === 'story' || c.id === 'side').map((g) => {
-                const gp = g.tips.map((t) => tipProgress(t, isDone));
-                const gd = gp.reduce((a, p) => a + p.done, 0);
-                const gt = gp.reduce((a, p) => a + p.total, 0);
+                const { done: gd, total: gt } = keysProgress(g.tips, isDone);
                 return (
                   <div key={g.label}>
                     {g.label && (

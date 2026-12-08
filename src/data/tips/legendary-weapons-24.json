@@ -137,7 +137,8 @@
         "/img/weapons/w15-gun.jpg",
         "/img/weapons/w15-map.jpg"
       ],
-      "note": "Vice City"
+      "note": "Vice City",
+      "tipId": "cockroach-xtreme-556"
     },
     {
       "name": "Clunker 556 (assault rifle)",
@@ -189,7 +190,8 @@
         "/img/weapons/w21-gun.jpg",
         "/img/weapons/w21-map.jpg"
       ],
-      "note": "Swamp west of Hamlet. Needs the Crab Shack code"
+      "note": "Swamp west of Hamlet. Needs the Crab Shack code",
+      "tipId": "crabshack-vf5-smg"
     },
     {
       "name": "Double Cross Vatra (SMG)",

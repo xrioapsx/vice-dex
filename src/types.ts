@@ -35,7 +35,7 @@ export interface ChecklistItem {
   time?: string;
   group?: string;
   note?: string;
-  /** Links this row to another tip, e.g. a mission's walkthrough */
+  /** Links this row to another tip (e.g. a mission's walkthrough) or to a row of one ("tip-id#3"); the row then shares that tick */
   tipId?: string;
   /** Pictures for this row (map spot, item), paths under public/, e.g. "/img/watches/01-a.jpg" */
   images?: string[];
@@ -55,6 +55,8 @@ export interface Tip {
   /** Highest chapter you can be in and still get it */
   missableBefore?: string;
   missable?: boolean;
+  /** false = a roundup of things that have their own tips; it stays a guide but is left off the Checklist */
+  checklist?: false;
   /** For missables: exactly what you lose, and a short plan to avoid losing it */
   miss?: { what: string[]; tip: string };
   character?: 'Jason' | 'Lucia' | 'Both';

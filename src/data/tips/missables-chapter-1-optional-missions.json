@@ -100,5 +100,6 @@
       "They don’t count towards 100% completion. You only lose the scenes, small rewards and story bits."
     ],
     "tip": "Most of these are short errands, so you can do 2–3 in one evening. Finish them all before you start Tourist Trap."
-  }
+  },
+  "checklist": false
 }

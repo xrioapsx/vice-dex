@@ -112,5 +112,6 @@
       "They don’t count towards 100% completion."
     ],
     "tip": "Do them as they appear. Don’t start Checking Out, the last Chapter 2 mission, until this list is ticked."
-  }
+  },
+  "checklist": false
 }
