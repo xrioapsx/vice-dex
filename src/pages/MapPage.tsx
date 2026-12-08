@@ -72,27 +72,25 @@ export function MapPage() {
 
   return (
     <div className="space-y-3">
-      <div>
-        <h1 className="font-display text-4xl tracking-wide">
-          <span className="neon-text">Leonida</span> map
-        </h1>
-        <p className="text-sm text-zinc-400">
-          {PINS.length.toLocaleString()} spots. Tap a pin for details and tick it off. Watches, WAiNK spots and some card sets tick your Checklist too.
-        </p>
-      </div>
+      <h1 className="font-display text-4xl tracking-wide">
+        <span className="neon-text">Leonida</span> map
+      </h1>
 
-      {/* Quick filters: one tap shows or hides a whole group */}
-      <div className="-mx-4 flex gap-1.5 overflow-x-auto px-4 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
-        {PIN_GROUPS.map((g) => {
-          const ids = g.types.map((t) => t.id);
+      {/* Quick filters: one tap shows or hides a whole group; all visible, no sideways scrolling */}
+      <div className="flex flex-wrap gap-1.5">
+        {/* Collectibles get one chip per type; other groups one chip each */}
+        {PIN_GROUPS.flatMap((g) =>
+          g.id === 'collectibles' ? g.types.map((t) => ({ key: t.id, icon: t.icon, label: t.label, color: g.color, ids: [t.id] })) : [{ key: g.id, icon: g.icon, label: g.label, color: g.color, ids: g.types.map((t) => t.id) }],
+        ).map((g) => {
+          const ids = g.ids;
           const n = ids.filter((id) => onSet.has(id)).length;
           const state = n === 0 ? 'off' : n === ids.length ? 'on' : 'some';
           return (
             <button
-              key={g.id}
+              key={g.key}
               onClick={() => flipGroup(ids)}
               aria-pressed={state === 'on'}
-              className={`flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 py-1.5 text-xs transition sm:text-sm ${
+              className={`flex items-center gap-1 whitespace-nowrap rounded-full border px-2.5 py-1.5 text-xs transition sm:gap-1.5 sm:px-3 sm:text-sm ${
                 state === 'off' ? 'border-white/10 bg-night-900/70 text-zinc-500' : 'border-white/25 bg-white/10 text-white'
               }`}
               style={state === 'off' ? undefined : { boxShadow: `inset 0 -2px 0 ${g.color}` }}
@@ -112,7 +110,7 @@ export function MapPage() {
           type="search"
           placeholder="Find a spot or area…"
           aria-label="Find a spot on the map"
-          className="min-w-0 flex-1 rounded-xl border border-white/10 bg-night-900 px-3 py-2 text-sm placeholder:text-zinc-500 focus:border-neon-pink/60 focus:outline-none sm:max-w-xs"
+          className="w-full rounded-xl border border-white/10 bg-night-900 px-3 py-2 text-sm placeholder:text-zinc-500 focus:border-neon-pink/60 focus:outline-none sm:w-auto sm:min-w-0 sm:max-w-xs sm:flex-1"
         />
         <button onClick={() => setAllFilters((v) => !v)} aria-expanded={allFilters} className="rounded-xl border border-white/10 bg-night-900 px-3 py-2 text-sm hover:border-neon-pink/60">
           {allFilters ? 'Hide list' : 'All filters'}
